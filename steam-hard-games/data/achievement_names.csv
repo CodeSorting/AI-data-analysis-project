@@ -1,0 +1,743 @@
+appid,name,displayName,description,hidden
+374320,ACH00,The Dark Soul,Complete all achievements.,False
+374320,ACH01,To Link the First Flame,"Reach ""To Link the First Flame"" ending.",True
+374320,ACH02,The End of Fire,"Reach ""The End of Fire"" ending.",True
+374320,ACH03,The Usurpation of Fire,"Reach ""The Usurpation of Fire"" ending.",True
+374320,ACH04,Lords of Cinder: Abyss Watchers,"Defeat the Abyss Watchers, Lords of Cinder.",True
+374320,ACH05,Lord of Cinder: Yhorm the Giant,"Defeat Yhorm the Giant, Lord of Cinder.",True
+374320,ACH06,"Lord of Cinder: Aldrich, Devourer of Gods","Defeat Aldrich, Devourer of Gods, Lord of Cinder.",True
+374320,ACH07,"Lord of Cinder: Lothric, Younger Prince","Defeat Lothric, Younger Prince, Lord of Cinder.",True
+374320,ACH08,Supreme Weapon Reinforcement,Reinforce any weapon to the highest level.,False
+374320,ACH09,Master of Infusion,Perform all forms of infusion.,False
+374320,ACH10,Master of Sorceries,Acquire all sorceries.,False
+374320,ACH11,Master of Pyromancies,Acquire all pyromancies.,False
+374320,ACH12,Master of Miracles,Acquire all miracles.,False
+374320,ACH13,Master of Rings,Acquire all rings.,False
+374320,ACH14,Master of Expression,Learn all gestures.,False
+374320,ACH15,Ultimate Bonfire,Reinforce a bonfire to the highest level.,False
+374320,ACH16,Ultimate Estus,Reinforce the Estus Flask to the highest level.,False
+374320,ACH17,Covenant: Warrior of Sunlight,Discover Warrior of Sunlight covenant.,True
+374320,ACH18,Covenant: Way of Blue,Discover Way of Blue covenant.,True
+374320,ACH19,Covenant: Blue Sentinels,Discover Blue Sentinels covenant.,True
+374320,ACH20,Covenant: Blade of the Darkmoon,Discover Blade of the Darkmoon covenant.,True
+374320,ACH21,Covenant: Rosaria's Fingers,Discover Rosaria's Fingers covenant.,True
+374320,ACH22,Covenant: Mound-makers,Discover Mound-makers covenant.,True
+374320,ACH23,Covenant: Watchdogs of Farron,Discover Watchdogs of Farron covenant.,True
+374320,ACH24,Covenant: Aldrich Faithful,Discover Aldrich Faithful covenant.,True
+374320,ACH25,Untended Graves,Reach the Untended Graves.,True
+374320,ACH26,Archdragon Peak,Reach Archdragon Peak.,True
+374320,ACH27,Iudex Gundyr,Defeat Iudex Gundyr.,True
+374320,ACH28,Vordt of the Boreal Valley,Defeat Vordt of the Boreal Valley.,True
+374320,ACH29,Curse-rotted Greatwood,Defeat the Curse-rotted Greatwood.,True
+374320,ACH30,Crystal Sage,Defeat Crystal Sage.,True
+374320,ACH31,Deacons of the Deep,Defeat the Deacons of the Deep.,True
+374320,ACH32,High Lord Wolnir,Defeat High Lord Wolnir.,True
+374320,ACH33,Pontiff Sulyvahn,Defeat Pontiff Sulyvahn.,True
+374320,ACH34,Dancer of the Boreal Valley,Defeat Dancer of the Boreal Valley.,True
+374320,ACH35,Dragonslayer Armour,Defeat Dragonslayer Armour.,True
+374320,ACH36,Old Demon King,Defeat Old Demon King.,True
+374320,ACH37,"Oceiros, the Consumed King","Defeat Oceiros, the Consumed King.",True
+374320,ACH38,Champion Gundyr,Defeat Champion Gundyr.,True
+374320,ACH39,Ancient Wyvern,Defeat Ancient Wyvern.,True
+374320,ACH40,The Nameless King,Defeat Nameless King.,True
+374320,ACH41,Enkindle,Light a bonfire flame for the first time.,False
+374320,ACH42,Embrace the Flame,Become a Host of Embers for the first time.,False
+814380,ACH00,Sekiro,All achievements have been unlocked.,False
+814380,ACH01,Man Without Equal,Defeated all bosses,True
+814380,ACH02,Ashina Traveler,Traveled to all areas of the game,False
+814380,ACH03,Master of the Prosthetic,Upgraded all Prosthetic Tools to their limit,False
+814380,ACH04,Height of Technique,Acquired all skills,True
+814380,ACH05,All Prosthetic Tools,Acquired all Prosthetic Tools,False
+814380,ACH06,All Ninjutsu Techniques,Acquired all Ninjutsu Techniques,False
+814380,ACH07,Peak Physical Strength,Upgraded Vitality and Posture to their limit,False
+814380,ACH08,Ultimate Healing Gourd,"Fully upgraded the ""Healing Gourd""",False
+814380,ACH09,Immortal Severance,"Attained the ""Immortal Severance"" ending",True
+814380,ACH10,Purification,"Attained the ""Purification"" ending",True
+814380,ACH11,Dragon's Homecoming,"Attained the ""Return"" ending",True
+814380,ACH12,Shura,"Attained the ""Shura"" ending",True
+814380,ACH13,"Sword Saint, Isshin Ashina","Defeated ""Sword Saint Isshin Ashina""",True
+814380,ACH14,Master of the Arts,Grasped the inner mysteries of any combat style,True
+814380,ACH15,Lazuline Upgrade,Used Lapis Lazuli to upgrade any tool to its limit,True
+814380,ACH16,Revered Blade,"Received the ""Kusabimaru"" from Kuro",False
+814380,ACH17,Shinobi Prosthetic,Acquired the Shinobi Prosthetic,False
+814380,ACH18,Memorial Mob,Encountered the Memorial Mob,False
+814380,ACH19,Resurrection,"Returned from the dead using ""Resurrection"" for the first time",False
+814380,ACH20,Gyoubu Masataka Oniwa,"Defeated ""Gyoubu Masataka Oniwa""",True
+814380,ACH21,The Phantom Lady Butterfly,"Defeated ""Lady Butterfly""",True
+814380,ACH22,Genichiro Ashina,"Defeated ""Genichiro Ashina""",True
+814380,ACH23,Guardian Ape,"Defeated the ""Guardian Ape""",True
+814380,ACH24,Guardian Ape Immortality Severed,Used the Mortal Blade to sever the Guardian Ape's undying,True
+814380,ACH25,Folding Screen Monkeys,Caught the Folding Screen Monkeys,True
+814380,ACH26,Great Shinobi - Owl,"Defeated ""Great Shinobi - Owl""",True
+814380,ACH27,Father Surpassed,"Defeated ""Great Shinobi - Owl"" at the Hirata Estate",True
+814380,ACH28,Corrupted Monk,"Defeated the ""Corrupted Monk""",True
+814380,ACH29,Gracious Gift of Tears,"Defeated the ""Divine Dragon"" and obtained the ""Divine Dragon's Tears""",True
+814380,ACH30,Isshin Ashina,"Defeated ""Isshin Ashina""",True
+814380,ACH31,Demon of Hatred,"Defeated the ""Demon of Hatred""",True
+814380,ACH32,Great Serpent,"Defeated the ""Great Serpent"".",True
+814380,ACH33,Great Colored Carp,"Defeated the ""Great Colored Carp"".",True
+1245620,ACH00,Elden Ring,Obtained all achievements,False
+1245620,ACH01,Elden Lord,"Achieved the ""Elden Lord"" ending",True
+1245620,ACH02,Age of the Stars,"Achieved the ""Age of the Stars"" ending",True
+1245620,ACH03,Lord of Frenzied Flame,"Achieved the ""Lord of Frenzied Flame"" ending",True
+1245620,ACH04,Shardbearer Godrick,Defeated Shardbearer Godrick,True
+1245620,ACH05,Shardbearer Radahn,Defeated Shardbearer Radahn,True
+1245620,ACH06,Shardbearer Morgott,Defeated Shardbearer Morgott,True
+1245620,ACH07,Shardbearer Rykard,Defeated Shardbearer Rykard,True
+1245620,ACH08,Shardbearer Malenia,Defeated Shardbearer Malenia,True
+1245620,ACH09,Shardbearer Mohg,Defeated Shardbearer Mohg,True
+1245620,ACH10,Maliketh the Black Blade,Defeated Maliketh the Black Blade,True
+1245620,ACH11,"Hoarah Loux, Warrior","Defeated Hoarah Loux, Warrior",True
+1245620,ACH12,Dragonlord Placidusax,Defeated Dragonlord Placidusax,True
+1245620,ACH13,God-Slaying Armament,Upgraded any armament to its highest stage,False
+1245620,ACH14,Legendary Armaments,Acquired all legendary armaments,False
+1245620,ACH15,Legendary Ashen Remains,Acquired all legendary ashen remains,False
+1245620,ACH16,Legendary Sorceries and Incantations,Acquired all legendary sorceries and incantations,False
+1245620,ACH17,Legendary Talismans,Acquired all legendary talismans,False
+1245620,ACH18,"Rennala, Queen of the Full Moon","Defeated Rennala, Queen of the Full Moon",True
+1245620,ACH19,Lichdragon Fortissax,Defeated Lichdragon Fortissax,True
+1245620,ACH20,Godskin Duo,Defeated Godskin Duo,True
+1245620,ACH21,Fire Giant,Defeated Fire Giant,True
+1245620,ACH22,Dragonkin Soldier of Nokstella,Defeated Dragonkin Soldier of Nokstella,True
+1245620,ACH23,Regal Ancestor Spirit,Defeated Regal Ancestor Spirit,True
+1245620,ACH24,Valiant Gargoyles,Defeated Valiant Gargoyles,True
+1245620,ACH25,"Margit, the Fell Omen","Defeated Margit, the Fell Omen",True
+1245620,ACH26,Red Wolf of Radagon,Defeated the Red Wolf of Radagon,True
+1245620,ACH27,Godskin Noble,Defeated Godskin Noble,True
+1245620,ACH28,Magma Wyrm Makar,Defeated Magma Wyrm Makar,True
+1245620,ACH29,"Godfrey, First Elden Lord","Defeated Godfrey, First Elden Lord",True
+1245620,ACH30,"Mohg, the Omen","Defeated Mohg, the Omen",True
+1245620,ACH31,Mimic Tear,Defeated Mimic Tear,True
+1245620,ACH32,"Loretta, Knight of the Haligtree","Defeated Loretta, Knight of the Haligtree",True
+1245620,ACH33,"Astel, Naturalborn of the Void","Defeated Astel, Naturalborn of the Void",True
+1245620,ACH34,Leonine Misbegotten,Defeated the Leonine Misbegotten,True
+1245620,ACH35,Royal Knight Loretta,Defeated Royal Knight Loretta,True
+1245620,ACH36,Elemer of the Briar,Defeated Elemer of the Briar,True
+1245620,ACH37,Ancestor Spirit,Defeated Ancestor Spirit,True
+1245620,ACH38,Commander Niall,Defeated Commander Niall,True
+1245620,ACH39,Roundtable Hold,Arrived at Roundtable Hold,True
+1245620,ACH40,Great Rune,Restored the power of a Great Rune,True
+1245620,ACH41,Erdtree Aflame,Used kindling to set the Erdtree aflame,True
+1627720,LOP_102,Real boy : They all lived happily ever after,[Real boy: They all lived happily ever after] Reach the ending.,True
+1627720,LOP_103,Free from the puppet string,[Free from the puppet string] Reach the ending.,True
+1627720,LOP_104,Rise of P,[Rise of P] Reach the ending.,True
+1627720,LOP_105,The First Puppet,Kill the Nameless Puppet.,True
+1627720,LOP_106,Strongest Normal Weapon,Strengthen a normal weapon to its max level.,False
+1627720,LOP_107,Strongest Special Weapon,Strengthen a special weapon to its max level.,False
+1627720,LOP_108,Strongest Legion Arm,Modify a Legion Arm to its max level.,False
+1627720,LOP_109,Extreme Potential,Activate P-Organ to Phase 5.,False
+1627720,LOP_110,Pianist of Krat,Play a perfect tune on the piano at Hotel Krat.,False
+1627720,LOP_111,Legion Arm Collector,Collect all Legion Arms.,False
+1627720,LOP_112,Special Weapon Collector,Collect all special weapons.,False
+1627720,LOP_113,Normal Weapon Collector,Collect all normal weapons.,False
+1627720,LOP_114,Golden Melody,Collect and play all records.,False
+1627720,LOP_115,Learning about Emotions,Learn all gestures.,False
+1627720,LOP_116,Veteran Explorer,Decipher all cryptic vessels and claim the rewards.,False
+1627720,LOP_117,End of Riddles,Discover all Trinity Sanctums.,False
+1627720,LOP_118,First Lie,Tell a lie in front of Hotel Krat Entrance.,True
+1627720,LOP_119,Stargazer’s Guide,Repair a Stargazer.,False
+1627720,LOP_120,Exploring Possibilities,Try to assemble a weapon.,False
+1627720,LOP_121,The Ultimate Defense Technique,Destroy an enemy’s weapon with a perfect guard.,False
+1627720,LOP_122,Fatal Blow,Deliver a successful Fatal Attack.,False
+1627720,LOP_123,The Bastards and the Sweepers,Kill a Stalker.,False
+1627720,LOP_124,Parade Master,Kill the Parade Master.,True
+1627720,LOP_125,Scrapped Watchman,Kill the Scrapped Watchman.,True
+1627720,LOP_126,King's Flame,"Kill King’s Flame, Fuoco.",True
+1627720,LOP_127,Fallen Archbishop,Kill the Fallen Archbishop Andreus.,True
+1627720,LOP_128,The Delayed Match,Kill the Eldest of the Black Rabbit Brotherhood.,True
+1627720,LOP_129,King of Puppets,"Kill Romeo, King of Puppets.",True
+1627720,LOP_130,The Champion of Evolution,Kill Champion Victor.,True
+1627720,LOP_131,Puppet-Devouring Green Monster,Kill the Puppet-Devouring Green Monster.,True
+1627720,LOP_132,Corrupted Parade Master,Kill the Corrupted Parade Master.,True
+1627720,LOP_133,Revenge of Black,Kill the Black Rabbit Brotherhood.,True
+1627720,LOP_134,The Complete One,Kill Laxasia the Complete.,True
+1627720,LOP_135,The Awakened God,Kill the Awakened God Simon Manus.,True
+1627720,LOP_136,Bear Gold Coin Fruit,Harvest Gold Coin Fruit.,True
+1627720,LOP_137,From Across the Rift,Kill all types of Dimensional Butterflies.,False
+1627720,LOP_138,The Story of the Prince,Find out about the last story of Venigni.,False
+1627720,LOP_139,The Story of the Refined Old Lady,Find out about the last story of Antonia.,False
+1627720,LOP_140,The Story of the One Who Dreamed,Find out about the last story of Simon Manus.,True
+1627720,LOP_141,The Story of One Father,Find out about the last story of Geppetto.,False
+1627720,LOP_142,The Story of a Stranger Girl,Find out about the last story of Eugénie.,False
+1627720,LOP_143,The Story of the Blue Butterfly,Find out about the last story of Sophia.,False
+1627720,LOP_144,The Rose's Memory,[The Rose's Memory] Reach the ending.,True
+1627720,LOP_145,Enduring Resolve,Listen to the Legend's last recording.,True
+1627720,LOP_146,True Combat Gear Collector,Collect all weapons and Legion Arms in the Forgotten Time.,False
+1627720,LOP_147,Beyond Limitless Potential,Further upgrade the abilities of the P-Organ.,False
+1627720,LOP_148,Memory's Melody,Collect and listen to all records from the Forgotten Time.,False
+1627720,LOP_149,To Be Human,Learn all gestures from the Forgotten Time.,False
+1627720,LOP_150,Tracker of Dark Secrets,Decrypt all clues hidden inside the cipher machines and claim the rewards.,False
+1627720,LOP_151,Puppeteer of Death,"Kill Markiona, the Puppeteer of Death.",True
+1627720,LOP_152,Anguished Guardian,Kill the Anguished Guardian of the Ruins.,True
+1627720,LOP_153,The Blood Artist,Kill the Blood Artist.,True
+1627720,LOP_154,Honor and Revenge,Kill the Leader of the Bastards and the Leader of the Sweepers.,True
+1325200,TROPHY_PLATINUM,You Are Nioh,You have unlocked all achievements!,False
+1325200,TROPHY_ACHIEVE_LEVEL_A,The Beginning of a Samurai,Reached level 10.,False
+1325200,TROPHY_ACHIEVE_LEVEL_B,Full-fledged Samurai,Reached level 100.,False
+1325200,TROPHY_MISSION_01,Dawn of a Dream,Befriended Tokichiro.,False
+1325200,TROPHY_MISSION_02,An Electrifying Triumph,Defeated Imagawa Yoshimoto and was made a samurai.,False
+1325200,TROPHY_MISSION_03,Hideyoshi,Decided to share a name with Tokichiro.,False
+1325200,TROPHY_MISSION_04,The Paths We Tread,Parted ways with Tokichiro.,False
+1325200,TROPHY_MISSION_05,Dream's Toll,Defeated Tokichiro.,False
+1325200,TROPHY_MISSION_06,Mother and Child,Reunited with your mother in the Interim.,False
+1325200,TROPHY_MISSION_07,What is Written,Fulfilled your ultimate destiny.,False
+1325200,TROPHY_MISSION_08,Dream Within a Dream,Saw Tokichiro off on his final departure.,False
+1325200,TROPHY_SPIRIT_WEAPON_MAX,A Weapon's Mind,Listened to the innermost thoughts of a Yokai Weapon.,False
+1325200,TROPHY_SKILL_HIDDEN_KATANA,Sword Master,Acquired mystic art for the sword.,False
+1325200,TROPHY_SKILL_HIDDEN_NITOU,Dual Sword Master,Acquired mystic art for the dual swords.,False
+1325200,TROPHY_SKILL_HIDDEN_YARI,Spear Master,Acquired mystic art for the spear.,False
+1325200,TROPHY_SKILL_HIDDEN_ONO,Axe Master,Acquired mystic art for the axe.,False
+1325200,TROPHY_SKILL_HIDDEN_KAMA,Kusarigama Master,Acquired mystic art for the kusarigama.,False
+1325200,TROPHY_SKILL_HIDDEN_ODACHI,Odachi Master,Acquired mystic art for the odachi.,False
+1325200,TROPHY_SKILL_HIDDEN_TONFA,Tonfa Master,Acquired mystic art for the tonfa.,False
+1325200,TROPHY_SKILL_HIDDEN_TEONO,Hatchet Master,Acquired mystic art for the hatchets.,False
+1325200,TROPHY_SKILL_HIDDEN_NAGIGAMA,Switchglaive Master,Acquired mystic art for the switchglaive.,False
+1325200,TROPHY_SKILL_HIDDEN_NIN,Ninjutsu Master,Acquired mystic art for Ninjutsu.,False
+1325200,TROPHY_SKILL_HIDDEN_ONMYOU,Onmyo Magic Master,Acquired mystic art for Onmyo Magic.,False
+1325200,TROPHY_SPIRIT_ACTION_ATTACK,Burst Breaker,"Used the Brute, Feral, and Phantom Burst Counters five times each to counter a Burst Attack.",False
+1325200,TROPHY_FIRST_FUSION,Match Made in Heaven,Performed a Soul Match.,False
+1325200,TROPHY_FIRST_FORGING,Latest Masterpiece,Forged an item.,False
+1325200,TROPHY_FIRST_REMODELING,Remodeling Novice,Remodeled a piece of equipment.,False
+1325200,TROPHY_APPRAISAL_TEASET,Tea Connoisseur,Appraised your tea utensils 50 times.,False
+1325200,TROPHY_FIRST_SET_KAKEJIKU,Lover of Letters,Displayed a calligraphy scroll in your hut.,False
+1325200,TROPHY_FIRST_KODAMA_SHOP,Trinket Triumph,Used the Kodama Bazaar.,False
+1325200,TROPHY_ACHIEVE_COOP,Teamwork,Completed 10 missions with NPCs or as Expeditions with other users. (Does not include Acolytes.),False
+1325200,TROPHY_USE_GIJINDUKA,Help Wanted,Summoned an Acolyte from a Benevolent Grave 10 times.,False
+1325200,TROPHY_FIRST_OUMA,Twilight Walker,Completed your first Twilight mission.,False
+1325200,TROPHY_FIRST_SPA,Spa Healer,Bathed in first hot spring.,False
+1325200,TROPHY_COMPLETE_SPA,Spa Lover,Bathed in every hot spring.,False
+1325200,TROPHY_COMPLETE_ENEMY,Yokai Quelling Master,Defeated all types of yokai.,False
+1325200,TROPHY_COMPLETE_KODAMA,Kodama Leader,Collected all Kodama.,False
+1325200,TROPHY_COMPLETE_GUARDIAN,Friend of Guardians,Collected all Guardian Spirits.,False
+1325200,TROPHY_FIRST_SUDAMA_TRADE,Sudama Swapper,Exchanged gifts with a Sudama for the first time.,False
+1325200,TROPHY_FIRST_GET_TAMASHIRO,Core Score,Obtained your first Soul Core.,False
+1325200,TROPHY_KODAMA_TAMASHIRO,Friend to the Kodama,Obtained a Kodama's Soul Core.,False
+1325200,TROPHY_COMPLETE_TAMASHIRO,Soul Searcher,Obtained all Soul Cores.,False
+1325200,TROPHY_TAMASHIRO_RANK,Fuse It or Lose It,Fused any Soul Core until it reached rank 9.,False
+1325200,TROPHY_COMPLETE_MAP_ITEM,Seasoned Traveler,Discovered 10 hidden items on the map.,False
+1325200,TROPHY_COMPLETE_TOKOYAMI,Let There Be Light,Dispelled every instance of the Dark Realm in the main missions.,False
+1325200,TROPHY_GOZUMEZU,Grazer Eraser,Defeated Mezuki and Gozuki in the same mission. ,False
+1325200,TROPHY_COMPLETE_KUSO,Dungball Roller,Became Ryunojo the Dung Lover's best friend and received the Coiled Snake Helmet smithing text.,False
+1325200,TROPHY_COMPLETE_USURABI,Hidden Hopes,"Encountered all the Usura-Hicho in ""The Frenzied Blaze"".",False
+1325200,TROPHY_COMPLETE_KUSABI,Clean Sweep,"Destroyed every Amrita shard in ""The High-spirited Demon"".",False
+1325200,TROPHY_SHIRAHEBI_STATUE,Devout Believer,"Defeated the boss of ""The Viper's Sanctum"" without breaking the statue of Shirohami. ",False
+1325200,TROPHY_COMPLETE_7YARI,Seven Wonders,"Defeated each of the Seven Spears in ""Cherry Blossom Viewing in Daigo"".",False
+1325200,TROPHY_COMPLETE_TATARIMOKKE,Feather Buster,"Drove back every Tatarimokke along the journey in ""A Way Out"".",False
+1325200,TROPHY_DEFEAT_CH1_GOZUKI,Bold Wrangler,"Defeated Gozuki in ""The Village of Cursed Blossoms"".",False
+1325200,TROPHY_GYUKI_HIT_SEKI,Schemer,"Got Gyuki to attack the dam in ""Pervading Waters"".",False
+1325200,TROPHY_COMPLETE_BELL,Peal of Ten Thousand Bells,"Rang all the bells in ""Ruin Draws Near"".",False
+1325200,TROPHY_DLC1_MISSION_01,A Kindred Light,"Completed ""A Song to Calm the Storm"".",False
+1325200,TROPHY_DLC1_MISSION_02,The Will to Fight,"Completed ""Eternal Rivals"".",False
+1325200,TROPHY_DLC1_MISSION_03,Casting Out the Shadows,"Completed ""Shadows Creep in Kurama"".",False
+1325200,TROPHY_DLC1_COMPLETE_KODAMA,Kodama General,"Collected all Kodama in ""The Tengu's Disciple"".",False
+1325200,TROPHY_DLC1_HIDDEN_SANSETSU,Splitstaff Master,Acquired mystic art for the splitstaff.,False
+1325200,TROPHY_DLC1_UTAHUDA_COMPLETE,Poetry in Motion,Collected all of Saigyo's poetry cards.,False
+1325200,TROPHY_DLC1_COMPLETE_SPA,Spa Addict,"Bathed in every hot spring found in ""The Tengu's Disciple"".",False
+1325200,TROPHY_DLC1_COMPLETE_BIG_BOW,Sundering Arrows,"Used all the giant bows in ""A Song to Calm the Storm"".",False
+1325200,TROPHY_DLC1_COMPLETE_GOLDEN_AMRITA,Heretical Glow,"Destroyed 150 of the golden Amrita shards found in the gold mine in ""Eternal Rivals"".",False
+1325200,TROPHY_DLC1_KNOCK_OFF_YOSHITSUNE,Tengu Crusher,"Used an attack to knock Yoshitsune off his perch on the bridge in ""Eternal Rivals"".",False
+1325200,TROPHY_DLC1_EMAKI_CLEAR_10,Demonic Parade-Goer,Completed picture scroll missions 10 times.,False
+1325200,TROPHY_DLC2_MISSION_01,The Demon and the Phoenix,"Completed ""Suzune in the Flames"".",False
+1325200,TROPHY_DLC2_MISSION_02,Guardian of the Gate,"Completed ""The Blighted Gate"".",False
+1325200,TROPHY_DLC2_MISSION_03,What Must Be Done,"Completed ""Palace of the Damned"".",False
+1325200,TROPHY_DLC2_COMPLETE_KODAMA,Kodama Pathfinder,"Collected all Kodama in ""Darkness in the Capital"".",False
+1325200,TROPHY_DLC2_HIDDEN_TEKKOU,Fist Master,Acquired mystic art for the fists.,False
+1325200,TROPHY_DLC2_GOMA_FIRE_COMPLETE,The Flame That Lights the Darkness,"Lit all fire altars in ""Palace of the Damned"".",False
+1325200,TROPHY_DLC2_COMPLETE_SPA,Spa Fanatic,"Bathed in every hot spring found in ""Darkness in the Capital"".",False
+1325200,TROPHY_DLC2_MISSION_04,The Ultimate Recognition,"Completed ""The Dragon's Kin"".",False
+1325200,TROPHY_DLC2_TSUCHIGUMO,Tsuchigumo Exterminated,"Defeated Tsuchigumo while equipped with at least one piece of gear with the special effect ""Dragon Ninja"".",False
+1325200,TROPHY_DLC2_OBOROGURUMA_AMRITA,Behind the Bamboo Blinds,Caused Oboroguruma to release Amrita from its carriage at least 10 times.,False
+1325200,TROPHY_DLC2_COMPLETE_NANGYOU,True Atonement,Attained 100% Penitence on a Stone of Penance.,False
+1325200,TROPHY_DLC3_MISSION_01,All Things Begin,"Completed ""Dawn of the Demon"".",False
+1325200,TROPHY_DLC3_MISSION_02,A Dream of Peace,"Completed ""A Distant Dream"".",False
+1325200,TROPHY_DLC3_COMPLETE_KODAMA,Spirit Guide,"Collected all Kodama in ""The First Samurai"".",False
+1325200,TROPHY_DLC3_SHINSUI,Cleansing Caskmaster,"Used a cask of holy water in ""Dawn of the Demon"" to damage an enemy's Ki.",False
+1325200,TROPHY_DLC3_MISSION_03,Scent of Danger,"Completed ""The Alluring Ancient"".",False
+1325200,TROPHY_DLC3_COMPLETE_SPA,Spa Connoisseur,"Bathed in every hot spring found in ""The First Samurai"".",False
+1325200,TROPHY_DLC3_MUJINA_COMPLETE,A Friend Indeed,"Saved all the Mujina in ""A Distant Dream"".",False
+1325200,TROPHY_DLC3_SHIKI_COMPLETE,The Demons' Den,"Defeated the four demons in ""A Distant Dream"".",False
+1325200,TROPHY_DLC3_MISSION_04,Way of the Vanquisher,"Completed ""Against All Comers"" on Dream of the Demon or higher.",False
+1325200,TROPHY_DLC3_FUDE_COMPLETE,Honoring the Dead,"Collected all of Kukai's brushes in ""Words of Respite"".",False
+1325200,TROPHY_DLC3_COMPLETE_SUB92_GIJINDUKA,The Path We've Taken,"Obtained the aid of Tokichiro, Minamoto no Yoshitsune, and Minamoto no Yorimitsu from a Benevolent Grave in ""A Familiar Glow"".",False
+367520,CHARMED,Charmed,Acquire your first Charm,False
+367520,ENCHANTED,Enchanted,Acquire half of Hallownest's Charms,False
+367520,BLESSED,Blessed,Acquire all Charms and receive Salubra's blessing,False
+367520,PROTECTED,Protected,Acquire 4 Mask Shards,False
+367520,MASKED,Masked,Acquire all Mask Shards,False
+367520,SOULFUL,Soulful,Acquire 3 Vessel Fragments,False
+367520,WORLDSOUL,Worldsoul,Acquire all Vessel Fragments,False
+367520,FK_DEFEAT,Falsehood,Defeat the False Knight,False
+367520,DREAM_FK,Strength,Defeat the Failed Champion,True
+367520,HORNET_1,Test of Resolve,Defeat Hornet in Greenpath,False
+367520,HORNET_2,Proof of Resolve,Defeat Hornet in Kingdom's Edge,True
+367520,SOUL_MASTER_DEFEAT,Illumination,Defeat the Soul Master,False
+367520,BROKEN_VESSEL,Release,Defeat the Broken Vessel,False
+367520,DREAM_BROKEN_VESSEL,Peace,Defeat the Lost Kin,True
+367520,DUNG_DEFENDER,Honour,Defeat the Dung Defender,False
+367520,MANTIS_LORDS,Respect,Defeat the Mantis Lords,False
+367520,COLLECTOR,Obsession,Defeat the Collector,True
+367520,ZOTE,Rivalry,Defeat Zote in the Colosseum of Fools,True
+367520,ATTUNEMENT,Attunement,Collect 600 Essence,False
+367520,AWAKENING,Awakening,Collect 1800 Essence and awaken the Dream Nail,False
+367520,ASCENSION,Ascension,Collect 2400 Essence and hear the Seer's final words,False
+367520,GRUBFRIEND,Grubfriend,Rescue half of the imprisoned grubs,False
+367520,METAMORPHOSIS,Metamorphosis,Rescue all of the imprisoned grubs,False
+367520,NEGLECT,Neglect,Leave Zote to die,False
+367520,NAILSMITH_KILL,Purity,Slay the Nailsmith with the Pure Nail,True
+367520,NAILSMITH_SPARE,Happy Couple,Allow the Nailsmith to find a new calling,True
+367520,QUIRREL_EPILOGUE,Witness,Spend a final moment with Quirrel,True
+367520,MOURNER,Solace,Bring peace to the Grey Mourner,False
+367520,TRAITOR_LORD,Execution,Defeat the Traitor Lord,False
+367520,STAG_STATION_HALF,Connection,Open half of Hallownest's Stag Stations,False
+367520,STAG_STATION_ALL,Hope,Open all of Hallownest's Stag Stations and discover the Stag Nest,False
+367520,TEACHER,Teacher,Destroy Monomon the Teacher,False
+367520,WATCHER,Watcher,Destroy Lurien the Watcher,False
+367520,BEAST,Beast,Destroy Herrah the Beast,False
+367520,MAP,Cartographer,Acquire a map of each area,False
+367520,COLOSSEUM_1,Warrior,Complete the Trial of the Warrior,False
+367520,COLOSSEUM_2,Conqueror,Complete the Trial of the Conqueror,False
+367520,COLOSSEUM_3,Fool,Complete the Trial of the Fool,False
+367520,ENDING_A,The Hollow Knight,Defeat the Hollow Knight and become the Vessel,True
+367520,ENDING_B,Sealed Siblings,Defeat the Hollow Knight with Hornet by your side,True
+367520,ENDING_C,Dream No More,Defeat the Radiance and consume the light,True
+367520,VOID,Void,Remember the past and unite the Abyss,True
+367520,SPEEDRUN_1,Speedrun 1,Complete the game in under 10 hours,False
+367520,SPEEDRUN_2,Speedrun 2,Complete the game in under 5 hours,False
+367520,COMPLETION,Completion,Achieve 100% game completion and finish the game,False
+367520,SPEED_COMPLETION,Speed Completion,Achieve 100% game completion and finish the game in under 20 hours,False
+367520,STEELSOUL,Steel Soul,Finish the game in Steel Soul mode,False
+367520,STEELSOUL_COMPLETION,Steel Heart,Achieve 100% game completion and finish the game in Steel Soul mode,False
+367520,HUNTER_1,Keen Hunter,Record all of Hallownest's creatures in the Hunter's Journal,False
+367520,HUNTER_2,True Hunter,Receive the Hunter's Mark,False
+367520,MR_MUSHROOM,Passing of the Age,Aid the Herald in moving on,True
+367520,DREAM_SOUL_MASTER_DEFEAT,Mortality,Defeat the Soul Tyrant,True
+367520,WHITE_DEFENDER,Memory,Defeat White Defender,True
+367520,GREY_PRINCE,Dark Romance,Defeat Grey Prince Zote,True
+367520,GRIMM,Grand Performance,Defeat Troupe Leader Grimm,True
+367520,NIGHTMARE_GRIMM,Ritual,Defeat the Nightmare King and complete the Ritual,True
+367520,BANISHMENT,Banishment,Banish the Grimm Troupe from Hallownest,True
+367520,PANTHEON1,Brotherhood,Complete the Pantheon of the Master,True
+367520,PANTHEON2,Inspiration,Complete the Pantheon of the Painter,True
+367520,PANTHEON3,Focus,Complete the Pantheon of the Sage,True
+367520,PANTHEON4,Soul \u0026 Shade,Complete the Pantheon of the Knight,True
+367520,ENDINGD,Embrace the Void,Ascend the Pantheon of Hallownest and take your place at its peak,True
+367520,COMPLETIONGG,Pure Completion,Achieve 112% game completion and finish the game.,False
+504230,CH7,Celeste,Climb Celeste Mountain,False
+504230,CH1,Forsaken,Complete Chapter 1,True
+504230,CH2,Archaeology,Complete Chapter 2,True
+504230,CH3,Checking Out,Complete Chapter 3,True
+504230,CH4,Breathe,Complete Chapter 4,True
+504230,CH5,In the Mirror,Complete Chapter 5,True
+504230,CH6,Reflection,Complete Chapter 6,True
+504230,STRB1,Strawberry Badge,Collect 30 Strawberries,True
+504230,STRB2,Strawberry Medal,Collect 80 Strawberries,True
+504230,STRB3,Impress Your Friends,Collect 175 Strawberries,True
+504230,CASS,Gateway,Collect a Cassette,True
+504230,ONEUP,1UP!,Get a 1UP,False
+504230,PICO8,Real Gamer,Complete Celeste for PICO-8,True
+504230,HEART1,Pointless Machines,Collect the Crystal Heart in Chapter 1,True
+504230,BSIDE1,Sever the Skyline,Complete Chapter 1 B-Side,True
+504230,HEART2,Resurrections,Collect the Crystal Heart in Chapter 2,True
+504230,BSIDE2,Black Moonrise,Complete Chapter 2 B-Side,True
+504230,HEART3,Scattered and Lost,Collect the Crystal Heart in Chapter 3,True
+504230,BSIDE3,Good Karma,Complete Chapter 3 B-Side,True
+504230,HEART4,Eye of the Storm,Collect the Crystal Heart in Chapter 4,True
+504230,BSIDE4,Golden Feather,Complete Chapter 4 B-Side,True
+504230,HEART5,Quiet and Falling,Collect the Crystal Heart in Chapter 5,True
+504230,BSIDE5,Mirror Magic,Complete Chapter 5 B-Side,True
+504230,HEART6,Heavy and Frail,Collect the Crystal Heart in Chapter 6,True
+504230,BSIDE6,Center of the Earth,Complete Chapter 6 B-Side,True
+504230,HEART7,Pink Sunrise,Collect the Crystal Heart in Chapter 7,True
+504230,BSIDE7,No More Running,Complete Chapter 7 B-Side,True
+504230,HEART8,Heart of the Mountain,Collect the Crystal Heart in Chapter 8,True
+504230,BSIDE8,Say Goodbye,Complete Chapter 8 B-Side,True
+504230,CSIDES,Thanks For Playing,Complete all C-Sides,True
+504230,FAREWELL,Farewell,Complete Chapter 9,True
+504230,WOW,Wow,Find the moon berry,True
+268910,DefeatBoss,Taking Names,Defeat a boss,False
+268910,CompleteWorld1,A Walk in the Park,Defeat every boss in Inkwell Isle I,False
+268910,CompleteWorld2,A Day at the Fair,Defeat every boss in Inkwell Isle II,False
+268910,CompleteWorld3,A Trip Downtown,Defeat every boss in Inkwell Isle III,False
+268910,CompleteDicePalace,Casino Night,Complete the Casino,False
+268910,CompleteDevil,Swing You Sinner,Defeat the Devil,True
+268910,BadEnding,Selling Out,Give in to the Devil,True
+268910,SRank,Put On a Show,Get an S-Rank,False
+268910,ARankWorld1,Sheriff,Obtain an A-Rank or higher on all bosses in Inkwell Isle I,False
+268910,ARankWorld2,Boss,Obtain an A-Rank or higher on all bosses in Inkwell Isle II,False
+268910,ARankWorld3,Mayor,Obtain an A-Rank or higher on all bosses in Inkwell Isle III,False
+268910,ARankWorld4,King,Obtain an A-Rank or higher on all bosses in Inkwell Hell,False
+268910,GoodEnding,Souls Saved,Complete the game on Normal,False
+268910,NewGamePlus,Beat The Devil At His Own Game,Complete the game on Expert,False
+268910,BoughtAllItems,Butter-and-Egg Man,Buy everything in Porkrind's Shop,False
+268910,FoundSecretPassage,Cutting Corners,Find a shortcut,True
+268910,ExWin,Ceramic Strike,Defeat a boss with an Extra Special move,False
+268910,SuperWin,Porcelain Power,Defeat a boss with a Super Art,False
+268910,SmallPlaneOnlyWin,Bravo Zulu P-26,Defeat a boss using only the mini-plane bullets,True
+268910,UnlockedAllSupers,Magician Lord,Obtain all Super Arts,False
+268910,NoHitsTaken,Perfect Run,Complete a level without getting hit,False
+268910,FoundAllLevelMoney,Coffers Full,Get every coin in all of the levels,False
+268910,ParryChain,Bouncing Ball,Parry five times before hitting the ground,False
+268910,ParryApprentice,Parry Persistance,Complete 20 parries,False
+268910,ParryMaster,Parry Performance,Complete 100 parries,False
+268910,NoHitsTakenDicePalace,Rolling Sixes,Defeat King Dice without taking a hit,True
+268910,FoundAllMoney,High Roller,Get every coin in the game,True
+268910,PacifistRun,Pacifist,Complete all levels without killing an enemy,True
+268910,CompleteWorldDLC,A Vacation in the Wilds,Defeat every boss in Inkwell Isle IV,False
+268910,ARankWorldDLC,Ranger,Obtain an A-Rank or Higher on all bosses in Inkwell Isle IV,False
+268910,DefeatBossAsChalice,Alive and Kicking,Defeat a boss with Ms. Chalice,False
+268910,DefeatXBossesAsChalice,Decadent,Defeat 10 bosses with Ms. Chalice,False
+268910,ChaliceSuperWin,The Golden Touch,Defeat a boss with one of Ms. Chalice's Super Arts,False
+268910,DefeatBossDLCWeapon,The Latest Sensation,Defeat a boss with one of Porkrind's new weapons,False
+268910,DefeatAllKOG,Checkmate,Defeat all of the King of Games' Champions,False
+268910,DefeatKOGGauntlet,A King's Admiration,Defeat the King's Gauntlet,False
+268910,DefeatSaltbaker,Compliments to the Chef,Complete your quest on Inkwell Isle IV,False
+268910,SRankAnyDLC,Cooked to Perfection,Get an S-Rank on a stage of Inkwell Isle IV,False
+268910,DefeatBossNoMinions,The High Hat,Defeat a boss on Inkwell Isle IV without killing any of its minions,False
+268910,HP9,Hearty,Have 9HP at one time,False
+268910,DefeatDevilPhase2,A Horrible Night To Have a Curse,Survive the nightmare,True
+268910,Paladin,Paladin,Obtain great power,True
+588650,BIOME_REACHED_COURTYARD,Love the serenity...,Reach the Promenade of the Condemned for the first time.,False
+588650,BIOME_REACHED_PRISONROOF,A room with a view!,Reach the Ramparts for the first time.,False
+588650,BIOME_REACHED_BRIDGE,"Finally, a moment of rest...",Reach the Black Bridge for the first time.,False
+588650,BIOME_REACHED_OSSUARY,Smells like burned flesh,Reach the Ossuary for the first time.,False
+588650,BIOME_REACHED_SEWERS,What's that funky smell?,Reach the Toxic Sewers for the first time.,False
+588650,BIOME_REACHED_SEWERSDEPTH,Who needs an Italian plumber?,Reach the Ancient Sewers for the first time.,False
+588650,BIOME_REACHED_STILTVILLAGE,My fish is fresh!,Reach the Stilt Village for the first time.,False
+588650,BIOME_REACHED_CEMETERY,The dead center of the island...,Reach the Graveyard for the first time.,False
+588650,BIOME_REACHED_PRISONDEPTH,It rubs the lotion on its skin!,Reach the Prison Depths for the first time.,False
+588650,EXPLO_GETRUNE_VINE,Quit tickling!,Absorb the Vine Rune.,False
+588650,EXPLO_GETRUNE_TELEPORT,What are you rubbing at anyway?,Absorb the Teleportation rune.,False
+588650,FEAT_KILLWITH_ELEVATOR,Going down!,Kill an enemy with an elevator.,False
+588650,FEAT_KILLYOURSELF_ELEVATOR,They came from behind!,Suicide by elevator.,True
+588650,FEAT_KILLYOURSELF_NOPE,YOLO! Or not?,Cheat Death…,False
+588650,FEAT_DEATH_LOST_100_CELLS,Ohhhhhh! That hurt!,Die while carrying at least 100 cells. Burn.,True
+588650,FIGHT_BEAT_BEHEMOTH,The Fat and The Furious,"You beat ""The Concierge""!",False
+588650,FIGHT_BEAT_BEHOLDER,Is there something in your eye?,"You beat ""Conjunctivius""!",False
+588650,FIGHT_BEAT_100_ELITES,Not so tough,You slayed 100 elites. Badman.,False
+588650,FIGHT_BEAT_BEHEMOTH_NODAMAGE,Steam rolled.,"You beat ""The Concierge"" without taking a single hit!",True
+588650,FIGHT_BEAT_BEHOLDER_NODAMAGE,Flawless victory.,"You beat ""Conjunctivius"" without taking a single hit!",True
+588650,EQUIP_UNLOCK_10_WEAPONS,Slash! Slash! Roll!,Unlock 10 weapons.,False
+588650,EQUIP_UNLOCK_10_ACTIVES,Pimp my ride.,Unlock 10 skills.,False
+588650,BIOME_REACHED_CRYPT,Afraid of the dark?,Reach the Forgotten Sepulcher for the first time!,False
+588650,FEAT_DIVE_SPIKES,We've all been there before...,A downward smash attack... right into some deadly spikes!,True
+588650,FEAT_ENDGAME_STARTWEAPON,What? There's nothing wrong with these...,"Finish the game with the starter sword, bow or shield.",True
+588650,FEAT_SURVIVE_CURSE,Absolution,Be cursed... Survive.,False
+588650,EXPLO_FIRST_TIMEDDOOR,"¡Arriba, arriba! ¡Ándale, ándale!",Open your first timed door.,False
+588650,EXPLO_FIRST_RIFTCHALLENGE,"See, that wasn't so hard now, was it?",Successfully complete a Challenge Rift.,False
+588650,EXPLO_FIRST_SECRETZONE,Shrewd sleuth,Find your first secret zone.,False
+588650,FEAT_COMPLETE_1_DAILYRUN,Faster than light!,You finished a daily challenge. Well done!,False
+588650,EXPLO_GETRUNE_SCORING,Here comes a new challenger!,Absorb the Challenger Rune!,False
+588650,FIGHT_BEAT_BERSERK,Blade Master,"You have beaten the ""Time Keeper""!",False
+588650,FIGHT_BEAT_BERSERK_NODAMAGE,The Dance,"You beat the ""Time Keeper"" without taking a single hit.",True
+588650,BIOME_REACHED_CLOCKTOWER,Tic… Toc…,Reach the Clock Tower for the first time!,False
+588650,BIOME_REACHED_TOPCLOCKTOWER,High drama,Reach the Clock Room for the first time!,False
+588650,BIOME_REACHED_ANCIENTTEMPLE,"Fortune and glory, kid. Fortune and Glory...",Reach the Slumbering Sanctuary for the first time!,False
+588650,EXPLO_GETRUNE_WALLGRAB,Incy Wincy…,Absorb the Spider's Rune!,False
+588650,EQUIP_ENDGAME_YOLO,Never fallen,"Finish the game with ""Ygdar Orus Li Ox"" in your possession!",True
+588650,EQUIP_ENDGAME_CURSEDSWORD,I like to live dangerously…,"Against all odds, you finished the game with the Cursed Sword!",True
+588650,EXPLO_GETRUNE_BREAKGROUND,La Brute,Absorb the Ram's Rune.,False
+588650,EXPLO_GETBOSSRUNE_FIRST,Surgical extraction,Absorb your first Boss Stem Cell,True
+588650,EXPLO_GETBOSSRUNE_SECOND,Masterful extraction,Absorb your second Boss Stem Cell,True
+588650,EXPLO_GETBOSSRUNE_THIRD,Artful extraction,Absorb your third Boss Stem Cell,True
+588650,FEAT_ENDGAME_BOSSRUNE_1,"Up, Guards, and at them again!",Finish the game with a Boss Stem Cell active.,True
+588650,FEAT_ENDGAME_BOSSRUNE_2,"Finished, without fear.",Finish the game with two Boss Stem Cells active,True
+588650,FEAT_ENDGAME_BOSSRUNE_3,Harder Better Faster Stronger,Finish the game with three Boss Stem Cells active,True
+588650,FIGHT_BEAT_KINGSHAND,The last rampart falls...,Beat the Hand of the King.,False
+588650,FIGHT_BEAT_KINGSHAND_NODAMAGE,Do you need... A hand?? Bahaha!,Beat the Hand of the King without taking a single hit.,True
+588650,EXPLO_GETBOSSRUNE_FOURTH,Deft extraction,Absorb your fourth Boss Stem Cell,True
+588650,FEAT_ENDGAME_BOSSRUNE_4,Let's get down to the nitty gritty...,Finish the game with four Boss Stem Cells active,True
+588650,BIOME_REACHED_CASTLE,Please leave your shoes at the entrance.,Reach the Castle for the first time.,False
+588650,BIOME_REACHED_THRONE,Bend the knee? I think not…,Reach the Throne Room for the first time.,False
+588650,BIOME_REACHED_BEHOLDERPIT,Even the rats avoid the place...,Reach the Insufferable Crypt for the first time.,False
+588650,EXPLO_GETBOSSRUNE_FIFTH,Perfect extraction,Absorb your fifth Boss Stem Cell,True
+588650,FIGHT_BEAT_GIANT,Size doesn't matter,You beat the Giant!,False
+588650,FIGHT_BEAT_COLLECTOR,I don't step on toes...,You beat the Collector!,True
+588650,BIOME_REACHED_CAVERN,You dig,Reach the Cavern for the first time.,False
+588650,BIOME_REACHED_GIANT,Hot and cold,Reach the Guardian's Haven for the first time.,False
+588650,BIOME_REACHED_ASTROLAB,Life on the edge,Reach the Astrolab for the first time.,True
+588650,BIOME_REACHED_OBSERVATORY,Stargazing,Reach the Observatory for the first time.,True
+588650,FIGHT_BEAT_GIANT_NODAMAGE,David and Goliath...,"You beat ""The Giant"" without taking a single hit!",True
+588650,FIGHT_BEAT_COLLECTOR_NODAMAGE,Nothing left to... collect.,"You beat ""The Collector"" without taking a single hit!",True
+588650,FIGHT_BEAT_MAMATICK,I've got my eyes on you...,"You beat ""Mama Tick""!",True
+588650,FIGHT_BEAT_MAMATICK_NODAMAGE,"Take that, sucker!","You beat ""Mama Tick"" without taking a single hit!",True
+588650,FEAT_ENDGAME_NOKILL_MUSHROOM_BOI,Who's a good boi?,Finish the game without sacrificing the Mushroom Boi!,False
+588650,FEAT_EXPLODE_MUSHROOM_BOI,Bound for Hell,Sacrifice the Mushroom Boi.,True
+588650,FEAT_SACRIFICE_MUSHROOM_BOI,Pact with the devil,"Appease ""Mama Tick's"" anger.",True
+588650,FEAT_PRISON_NOBREAK_DOOR,Gentleman,Finish the first level without breaking a door.,True
+588650,BIOME_REACHED_GREENHOUSE,Go play outside!,Reach the Arboretum for the first time.,False
+588650,BIOME_REACHED_SWAMP,"The mud is getting warm, so you might as well swim.",Reach the Morass of the Banished for the first time.,False
+588650,BIOME_REACHED_SWAMPHEART,Knee deep in mud...,Reach the Nest for the first time.,False
+588650,BIOME_REACHED_PRISONCORRUPT,Don't. Touch. Anything!,Reach the Corrupted Prison for the first time.,False
+588650,BIOME_REACHED_DISTILLERY,Cheers!,Reach the Derelict Distillery for the first time!,False
+588650,FEAT_FINISHLEVEL_NOLAUNCHER,Born sapper,You completed the Derelict Distillery without using the Barrel Launcher!,False
+588650,FEAT_KILLWITH_BARREL,Return to sender,You killed an Infected Worker with his own barrel!,False
+588650,BIOME_REACHED_GARDENER,Blades N' Roses,Reach the Mausoleum for the first time.,False
+588650,BIOME_REACHED_CLIFF,Beware the step!,Reach the Undying Shores for the first time.,False
+588650,BIOME_REACHED_TUMULUS,Sky Fall,Reach the Fractured Shrines for the first time.,False
+588650,FIGHT_BEAT_GARDENER_NOBOUNCE,"In mushroom, we trust.",Defeat the Scarecrow without bouncing on any mushrooms.,False
+588650,FIGHT_BEAT_GARDENER,Watering Time!,You beat the Scarecrow!,False
+588650,FIGHT_BEAT_GARDENER_NODAMAGE,Green thumbs,You beat the Scarecrow without taking a single hit!,False
+588650,FEAT_NECROMANT_REVIVE_3_MOBS,First aid,Let an Apostate revive at least 3 souls.,False
+588650,FEAT_FLYINGSWORD_JEALOUSY,"Me, jealous?",Try using Serenade and another pet at the same time...,True
+588650,FEAT_LIGHTNING_WATER_KILL,Pool Party,Electrify an enemy with the Lightning Rods while they are in water.,False
+588650,FEAT_COMBO_SICKLES,A cut above,Defeat at least 5 enemies in a row with the Scarecrow's Sickles.,False
+588650,FEAT_PENDULO_TRAP_KILL,Trapped Trapper,Trap an enemy using the Fractured Shrines environment!,False
+588650,FEAT_COSTUME_REQUIRED,The cowl does not make the monk,Wear the Cultist outfit to access the Undying Shores.,True
+588650,BIOME_REACHED_SHIPWRECK,Iceberg right ahead!,Reach the Shipwreck for the first time!,False
+588650,BIOME_REACHED_LIGHTHOUSE,8th wonder,Reach the Lighthouse for the first time!,False
+588650,BIOME_REACHED_QUEENARENA,A sparkle in the night,Reach the Crown for the first time!,False
+588650,FIGHT_BEAT_QUEEN,Her Majesty,You beat the Queen!,False
+588650,FIGHT_BEAT_QUEEN_NODAMAGE,Lilibet,You beat the Queen without taking a single hit!,False
+588650,FIGHT_BEAT_QUEEN_FALL,Long live the Queen,Beat the Queen by pushing her into the void,False
+588650,FIGHT_BEAT_QUEEN_CARDS,Full house,Beat the Queen with the Killing Deck,False
+588650,FIGHT_BEAT_QUEEN_COSTUME,On Her Majesty's Secret Service,Beat the Queen with a Queen outfit,False
+588650,FEAT_STAPHY_EVOLVE,Oh how fast they grow!,Get the Leghugger to evolve,False
+588650,FEAT_KILL_PIRATE_CANNON,Black flag,Kill a Pirate Captain with the Scavenged Bombard,False
+588650,FEAT_WRECKINGBALL_STRIKE,Spare!,Kill five enemies with a single throw and recall of the Wrecking Ball,False
+588650,FEAT_HANDHOOK_SPIKES,Plank walk,Throw an enemy into spikes using the Hand Hook,False
+588650,FEAT_SHARK_WATER,Put that thing back where it came from or so help me,Help the shark get back to the water,False
+588650,FEAT_SERVANT_COSTUME,Infiltration,Finish the Lighthouse while wearing a Servant outfit,False
+588650,FEAT_TWO_PETS,Herder,Have 2 pets active at the same time,False
+588650,FEAT_STAPHY_KILL_STAPHY,You're not my family,Get the Leghugger to kill an Armored Shrimp,False
+588650,FIGHT_BEAT_AMAZONS,Firefighter,You finished the Lighthouse!,False
+588650,FIGHT_BEAT_AMAZONS_NODAMAGE,Unwavering loyalty,You finished the Lighthouse without taking any damage!,True
+588650,BIOME_REACHED_BANK,The Bank always wins in the end,Reach the Bank for the first time.,False
+588650,FEAT_DEBT,Up to the eyeball in debt,Beat the game with the maximum debt remaining.,False
+588650,FIGHT_BEAT_MIMIC,Bag of Tricks,Kill the Vendor Mimic.,True
+588650,BIOME_REACHED_PGARDEN,Am I still on the island?,Reach the Castle's Outskirts for the first time.,False
+588650,BIOME_REACHED_PCASTLE,Into the vampire's den,Reach Dracula's Castle for the first time.,False
+588650,BIOME_REACHED_DEATH,Don't fear the Reaper,Reach the Defiled Necropolis for the first time.,False
+588650,BIOME_REACHED_DOOKU,What is a man?,Reach the Master's Keep for the first time.,False
+588650,FIGHT_BEAT_DEATH,Death comes for us all... but not you!,You beat Death!,False
+588650,FIGHT_BEAT_DEATH_NODAMAGE,Dodge Death!,You beat Death without taking a single hit!,True
+588650,FIGHT_BEAT_DOOKU,You don't belong in this world!,You beat Dracula!,False
+588650,FIGHT_BEAT_DOOKU_BEAST,See you in 100 years,You beat the last encounter of Castlevania!,True
+588650,FIGHT_BEAT_DOOKU_NODAMAGE,Honorary Belmont,You beat the last encounter of Castlevania without taking a single hit!,True
+588650,FEAT_CAT_KILL_DEATH,I still have 8 lives,Have Maria's Cat deal the last hit to Death.,False
+588650,FEAT_AXE_KILL_WWOLF,Can you stop moving please?!,Kill a Werewolf with a Throwing Axe,False
+588650,FEAT_VKILLER_KILL_DOOKU,Does what it says on the tin,You beat the last encounter of Castlevania with the Vampire Killer.,True
+588650,FEAT_BIBLE_MULTI_HIT,Knowledge is power,Hit the same enemy with 5 orbiting Bibles in short succession.,False
+40800,ACH_IRONMAN_FOREST,Wood Boy ,Complete the Forest without dying ,False
+40800,ACH_IRONMAN_HOSPITAL,Needle Boy ,Complete the Hospital without dying ,False
+40800,ACH_IRONMAN_SALTFACTORY,Salt Boy ,Complete the Salt Factory without dying ,False
+40800,ACH_IRONMAN_HELL,Brimstone Boy ,Complete Hell without dying ,False
+40800,ACH_IRONMAN_RAPTURE,Maggot Boy ,Complete the Rapture without dying ,False
+40800,ACH_IRONMAN_THEEND,Dead Boy ,Complete The End without dying ,False
+40800,ACH_IRONMAN_COTTONALLEY,Girl Boy ,Complete the Cotton Alley without dying ,False
+40800,ACH_WARP_1,Nostalgia ,Unlock a single retro warp zone ,False
+40800,ACH_WARP_5,Living In the Past ,Complete 5 retro warp zones ,False
+40800,ACH_WARP_10,Old School ,Complete 10 retro warp zones ,False
+40800,ACH_WARP_20,Retro Rampage ,Complete all retro warp zones ,False
+40800,ACH_THEEND,The End ,Beat the light world ,False
+40800,ACH_THEREALEND,The Real End ,Beat the dark world ,False
+40800,ACH_100%,Golden God ,100% the game ,False
+40800,ACH_CH7LIGHT,Suffragette ,Complete the light world of the Cotton Alley ,True
+40800,ACH_CH7DARK,Seneca Falls ,Complete the dark world of the Cotton Alley ,True
+40800,ACH_CHAR_HEADCRAB,I Have Crabs! ,Unlock the Head Crab (10 bandages) ,False
+40800,ACH_CHAR_MACH,Metal Head ,Unlock the Machinarium Robot (30 bandages) ,False
+40800,ACH_CHAR_NAIJA,I Smell something Fishy... ,Unlock Naija (50 bandages) ,False
+40800,ACH_CHAR_MINECRAFT,Accidental Arsonist  ,Unlock Mr. Minecraft (100 bandages) ,False
+40800,ACH_CHAR_RUNMAN,MS PAINT RULZ! ,Unlock RunMan (70 bandages) ,False
+40800,ACH_CHAR_V,Vx6 ,Unlock Captain Viridian (90 bandages) ,False
+40800,ACH_CHAR_CV,The Commander ,Unlock CommanderVideo ,False
+40800,ACH_CHAR_JILL,The Bootlicker ,Unlock Jill ,False
+40800,ACH_CHAR_OGMO,The Jump man ,Unlock Ogmo ,False
+40800,ACH_CHAR_FLY,The Fly guy ,Unlock Flywrench ,False
+40800,ACH_CHAR_KID,The Kid ,Unlock the Kid ,False
+40800,ACH_GLITCH_1,N#7*\u003c1!23 ,8*(@31^ ,False
+40800,ACH_GLITCH_2,\u0026*\u003e?1$ ,8*(@31^ ,False
+40800,ACH_GLITCH_3,(=+66\u00261$ ,8*(@31^ ,False
+40800,ACH_GLITCH_4,^**5%_=+12 ,8*(@31^ ,False
+40800,ACH_GLITCH_5,*|-0\u0026\u0026,8*(@31^ ,False
+40800,ACH_GLITCH_6,N\u00268^2^%$1`` ,8*(@31^ ,False
+40800,ACH_CHAR_TOFU,Well look at you!,You just changed the world!,True
+40800,ACH_IRONMAN_DARKFOREST,Squirrel Boy,Complete the Forest Dark World without dying ,False
+40800,ACH_IRONMAN_DARKHOSPITAL,Blood Clot Boy,Complete the Hospital Dark World without dying ,False
+40800,ACH_IRONMAN_DARKFACTORY,Missile Boy,Complete the Salt Factory Dark World without dying ,False
+40800,ACH_IRONMAN_DARKHELL,Demon Boy,Complete the Hell Dark World without dying.,False
+40800,ACH_IRONMAN_DARKRAPTURE,Zombie Boy,Complete the Rapture Dark World without dying,False
+40800,ACH_IRONMAN_DARKTHEEND,Dr.Fetus Boy,Complete The End Dark World without dying,False
+40800,ACH_IRONMAN_DARKCOTTONALLEY,Impossible Boy,Complete The Cotton Alley Dark World without dying,False
+40800,ACH_SUMMER_HELL,Medium Well,Spend as little time as possible in Hell,True
+40800,ACH_RARE,Rare,Spend as little time as possible in The Forest,True
+40800,ACH_MEDIUM,Medium,Spend as little time as possible in The Salt Factory,True
+40800,ACH_WELLDONE,Well Done,Spend as little time as possible in The Rapture,True
+40800,ACH_MEDIUMRARE,Medium Rare,Spend as little time as possible in The Hospital,True
+40800,kid_gift_1,The Kids Xmas!,"Complete a single level of ""The Kids Xmas"" chapter in super meat world",False
+40800,kid_gift_2,The Golden Gift!,"Complete all levels in ""The Kids Xmas"" chapter in super meat world IN ONE PLAY SESSION.",False
+240720,ASCENDED_ONCE,Got Over It.,You reached the top of the mountain.,False
+240720,ASCENDED_TWICE,"Got Over It, For Real This Time.",Reached the top of the mountain twice.,False
+240720,ASCENDED_LOTS,So Over It.,Reached the top of the mountain fifty times.,False
+1061090,FALL_100,Just the Beginning,If only you knew... (100 Falls),False
+1061090,FALL_1000,Thick Skull,Be happy you have a helmet. (1000 Falls),False
+1061090,JUMP_1000,Jump Squire,You have much to learn... (1000 Jumps),False
+1061090,JUMP_10000,Jump Knight,You are a seasoned jumper. (10 000 Jumps),False
+1061090,JUMP_100000,Jump Lord,My lord is a true veteran in the art of jumping! (20 000 Jumps),False
+1061090,TALK_OLDMAN_10,Talkative,You have heard a taste of the old man's wisdom. (Listen to Old Man 10 times),True
+1061090,TALK_OLDMAN_ALL,Apprentice of the Pond-Sage,You have heard all that the old man has to teach. (Listen to Old Man 40 times),True
+1061090,TALK_HERMIT_10,Meditations,Hear the advice of the hermit on the mountain. (Listen to Hermit 10 times),True
+1061090,TALK_MERCHANT_10,Barter,Each man has his price? (Talk to the merchant 4 times),True
+1061090,WIN,Jump King,Reach the top.,False
+1061090,WIN_TIME_60,Swift Jumper,Complete the game within 1 hour.,False
+1061090,WIN_TIME_15,Lightning-Speed Jumper,Complete the game within 15 minutes.,False
+1061090,WIN_WITH_CROWN,Double King,Finish the game wearing the crown.,True
+1061090,WIN_WITH_SHOES,Fashion King,Finish game wearing the special boots.,True
+1061090,WIN_TOUCH_CROW_2,Fool me Twice...,You seem to dislike birds?,False
+1061090,WIN_NO_FALLS,Godlike Jumper,Complete the game without falling.,False
+1061090,PURCHASE_SHOES,Fashionable,Own the special boots.,True
+1061090,PURCHASE_FOR_10,Big Spender,Only the finest for a King.,False
+1061090,CHASE_BIRD_PAST_SNOWSTORM,Fowler,That bird...,True
+1061090,REACH_CATHEDRAL,Fool's Paradise,Reach Chapel Perilous.,True
+1061090,GO_THOUGH_ILLUSORY_WALL,Detective,Enter through an illusory wall.,True
+1061090,FIND_IMP_ROOM,Off the Beaten Path,Find the room of The Imp.,True
+1061090,WIN_GIANTBOOTS_REGULAR,Giant Leaps,Complete game with giant boots.,True
+1061090,WIN_GIANTBOOTS_NBP,Giant Leaps+,Complete NB+ with giant boots.,True
+1061090,WIN_ICERING_REGULAR,Absolute Will,Complete the game with Snake Ring.,True
+1061090,WIN_ICERING_NPB,Absolute Will+,Complete NB+ with Snake Ring.,True
+1061090,WIN_NBP,New King+,Complete New Babe+.,False
+1061090,WIN_NBP_NO_FALLS,Mad King,Complete New Babe+ without falling.,False
+1061090,BUY_GIANTBOOTS,Large Feet,Purchase the Giant Boots.,True
+1061090,BUY_ICERING,Favour of a Higher Being,Recieve the Snake Ring,True
+1061090,REACH_SEA,Blue Ordeal,Reach Deep Ruin.,True
+1061090,FIND_NOSE,Archeologist,Find the hidden nose.,True
+1061090,WEAR_GIANTBOOTS_AND_ICERING,Deadly Outfit,Wear the Snake Ring and the giant boots at the same time.,True
+1061090,WIN_GIANTBOOTS_OWL,Giant Leaps Ghost,Complete Ghost of the Babe with giant boots.,True
+1061090,WIN_ICERING_OWL,Absolute Will Ghost,Complete Ghost of the Babe with Snake Ring.,True
+1061090,GET_OWLCAPE,Regal Attire,Recieve the King's Cape.,True
+1061090,WIN_OWL,Exorcist King,Complete Ghost of the Babe.,False
+1061090,WEAR_TUNIC_YELLOWSHOES_AND_GNOMEHAT,Gnomed Out,"Wear the tunic, yellow shoes and the green hat at the same time.",True
+1061090,WIN_OWL_2_FALL,Nobody's Perfect,Complete Ghost of the Babe with only 2 falls.,False
+1061090,GET_GNOME_HAT,Disciple of the Forest Scholar,How could anyone deny your intellect now?,True
+1061090,TIMESTOP_GARGOYLE_TALK,King \u0026 The Gang,Hang with the gang.,True
+1061090,PURCHASE_SCHOLAR_TUNIC,True Scholar,Become initiated amongst the forest scholars.,True
+1061090,PURCHASE_YELLOW_SHOES,Helping a Brother Out,"Many thanks, brother!",False
+1061090,WEAR_SHOES_RING_AND_OWLCAPE,Bird Outfit,Wear all garments of the most dedicated at once.,True
+1061090,CHASE_AWAY_BUG,King of the Flies,You lose!,True
+1061090,FIND_9TH_CAT,Cute Cat,Find the 9th cat.,False
+1061090,WIN_TIME_60_OWL,Haunted Jumper,Complete Ghost of the Babe within 1 hour.,False
+1061090,WIN_TIME_30_OWL,Possessed Jumper,Complete Ghost of the Babe within 30 minutes.,False
+413150,a0,Greenhorn,"Earn 15,000g",False
+413150,1,Cowpoke,"Earn 50,000g",False
+413150,2,Homesteader,"Earn 250,000g",False
+413150,3,Millionaire,"Earn 1,000,000g",False
+413150,4,Legend,"Earn 10,000,000g",True
+413150,5,A Complete Collection,Complete the museum collection.,False
+413150,6,A New Friend,Reach a 5-heart friend level with someone.,False
+413150,7,Best Friends,Reach a 10-heart friend level with someone.,False
+413150,9,The Beloved Farmer,Reach a 10-heart friend level with 8 people.,False
+413150,11,Cliques,Reach a 5-heart friend level with 4 people.,False
+413150,12,Networking,Reach a 5-heart friend level with 10 people.,False
+413150,13,Popular,Reach a 5-heart friend level with 20 people.,False
+413150,15,Cook,Cook 10 different recipes.,False
+413150,16,Sous Chef,Cook 25 different recipes.,False
+413150,17,Gourmet Chef,Cook every recipe.,False
+413150,18,Moving Up,Upgrade your house.,False
+413150,19,Living Large,Upgrade your house to the maximum size.,False
+413150,20,D.I.Y.,Craft 15 different items.,False
+413150,21,Artisan,Craft 30 different items.,False
+413150,22,Craft Master,Craft every item.,False
+413150,24,Fisherman,Catch 10 different fish.,False
+413150,25,Ol' Mariner,Catch 24 different fish.,False
+413150,26,Master Angler,Catch every fish.,False
+413150,27,Mother Catch,Catch 100 fish.,False
+413150,28,Treasure Trove,Donate 40 different items to the museum.,False
+413150,29,Gofer,Complete 10 'Help Wanted' requests.,False
+413150,30,A Big Help,Complete 40 'Help Wanted' requests.,False
+413150,31,Polyculture,Ship 15 of each crop.,False
+413150,32,Monoculture,Ship 300 of one crop.,False
+413150,34,Full Shipment,Ship every item.,False
+413150,Achievement_PrairieKing,Prairie King,Beat 'Journey Of The Prairie King'.,False
+413150,Achievement_TheBottom,The Bottom,Reach the lowest level of the mines.,False
+413150,Achievement_LocalLegend,Local Legend,Restore the Pelican Town Community Center.,False
+413150,Achievement_Joja,Joja Co. Member Of The Year,Become a Joja Co. member and purchase all the community development perks. ,False
+413150,Achievement_Stardrop,Mystery Of The Stardrops,Find every stardrop.,False
+413150,Achievement_FectorsChallenge,Fector's Challenge,Beat 'Journey Of The Prairie King' without dying.,True
+413150,Achievement_FullHouse,Full House,Get married and have two kids.,False
+413150,Achievement_SingularTalent,Singular Talent,Reach level 10 in a skill.,False
+413150,Achievement_MasterOfTheFiveWays,Master Of The Five Ways,Reach level 10 in every skill.,False
+413150,Achievement_KeeperOfTheMysticRings,Protector Of The Valley,Complete all of the Adventure Guild Monster Slayer goals.,False
+413150,35,Well-Read,Read every book.,False
+413150,36,Two Thumbs Up,See a movie.,False
+413150,37,Blue Ribbon,Get 1st place in the Stardew Valley Fair competition.,False
+413150,38,An Unforgettable Soup,Delight the Governor.,False
+413150,39,Good Neighbors,Help your forest neighbors grow their family.,False
+413150,41,Danger In The Deep,Reach the bottom of the 'dangerous' mines.,False
+413150,42,Infinite Power,Obtain the most powerful weapon.,False
+413150,44,Perfection,Reach the summit.,False
+413150,40,A Distant Shore,Reach Ginger Island.,False
+620,ACH.SURVIVE_CONTAINER_RIDE,Wake Up Call,Survive the manual override,False
+620,ACH.WAKE_UP,You Monster,Reunite with GLaDOS,False
+620,ACH.LASER,Undiscouraged,Complete the first Thermal Discouragement Beam test,False
+620,ACH.BRIDGE,Bridge Over Troubling Water,Complete the first Hard Light Bridge test,False
+620,ACH.BREAK_OUT,SaBOTour,Make a break for it,False
+620,ACH.STALEMATE_ASSOCIATE,Stalemate Associate,Press the button!,False
+620,ACH.ADDICTED_TO_SPUDS,Tater Tote,Carry science forward,False
+620,ACH.BLUE_GEL,Vertically Unchallenged,Master the Repulsion Gel,False
+620,ACH.ORANGE_GEL,Stranger Than Friction,Master the Propulsion Gel,False
+620,ACH.WHITE_GEL,White Out,Complete the first Conversion Gel test,False
+620,ACH.TRACTOR_BEAM,Tunnel of Funnel,Master the Excursion Funnel,False
+620,ACH.TRIVIAL_TEST,Dual Pit Experiment,Do the same test twice,False
+620,ACH.WHEATLEY_TRIES_TO,The Part Where He Kills You,This is that part,False
+620,ACH.SHOOT_THE_MOON,Lunacy,That just happened,False
+620,ACH.BOX_HOLE_IN_ONE,Drop Box,Place a cube on a button without touching the cube,False
+620,ACH.SPEED_RUN_LEVEL,Overclocker,Complete Test Chamber 10 in 70 seconds,False
+620,ACH.COMPLIANT,Pit Boss,Show that pit who's boss,False
+620,ACH.SAVE_CUBE,Preservation of Mass,Break the rules in Test Chamber 07,False
+620,ACH.LAUNCH_TURRET,Pturretdactyl,Use an Aerial Faith Plate to launch a turret,False
+620,ACH.CLEAN_UP,Final Transmission,Find the hidden signal in one of the Rat Man's dens,False
+620,ACH.REENTER_TEST_CHAMBERS,Good Listener,Take GLaDOS' escape advice,False
+620,ACH.NOT_THE_DROID,Scanned Alone,Stand in a defective turret detector,False
+620,ACH.SAVE_REDEMPTION_TURRET,No Hard Feelings,Save a turret from redemption,False
+620,ACH.CATCH_CRAZY_BOX,Schrodinger's Catch,Catch a blue-painted box before it touches the ground,False
+620,ACH.NO_BOAT,Ship Overboard,Discover the missing experiment,False
+620,ACH.A3_DOORS,Door Prize,Examine all the vitrified test chamber doors,False
+620,ACH.PORTRAIT,Portrait of a Lady,Find a hidden portrait,False
+620,ACH.DEFIANT,You Made Your Point,Refuse to solve the first test in Chapter 8,False
+620,ACH.BREAK_MONITORS,Smash TV,Break 11 test chamber monitors,False
+620,ACH.HI_FIVE_YOUR_PARTNER,High Five,Celebrate your cooperative calibration success,False
+620,ACH.TEAM_BUILDING,Team Building,Complete all test chambers in the Team Building co-op course,False
+620,ACH.MASS_AND_VELOCITY,Confidence Building,Complete all test chambers in the Mass and Velocity co-op course,False
+620,ACH.HUG_NAME,Bridge Building,Complete all test chambers in the Hard-Light Surfaces co-op course,False
+620,ACH.EXCURSION_FUNNELS,Obstacle Building,Complete all test chambers in the Excursion Funnels co-op course,False
+620,ACH.NEW_BLOOD,You Saved Science,Complete all test chambers in all courses of co-op,False
+620,ACH.NICE_CATCH,Iron Grip,Never lose a cube in Chamber 6 of the Mass and Velocity co-op course,False
+620,ACH.TAUNTS,Gesticul-8,Perform all 8 gestures of your own volition in co-op,False
+620,ACH.YOU_MONSTER,Can't Touch This,Dance in front of a turret blocked by a hard light bridge in co-op,False
+620,ACH.PARTNER_DROP,Empty Gesture,Drop your co-op partner in goo while they are gesturing by removing the bridge under them,False
+620,ACH.PARTY_OF_THREE,Party of Three,Find the hidden companion cube in co-op test chamber,False
+620,ACH.PORTAL_TAUNT,Narbacular Drop,Place a portal under your co-op partner while they are gesturing,False
+620,ACH.TEACHER,Professor Portal,"After completing co-op, complete Calibration Course online with a friend who hasn’t played before",False
+620,ACH.WITH_STYLE,Air Show,Perform 2 aerial gestures before touching the ground in co-op,False
+620,ACH.LIMITED_PORTALS,Portal Conservation Society,Complete Chamber 3 in the Hard-Light Surfaces co-op course using only 5 total portal placements,False
+620,ACH.FOUR_PORTALS,Four Ring Circus,Enter 4 different portals without touching the ground in co-op,False
+620,ACH.SPEED_RUN_COOP,Triple Crown,Solve 3 co-op chambers in the Mass and Velocity course in under 60 seconds each,False
+620,ACH.STAYING_ALIVE,Still Alive,Complete Course 4 with neither you nor your co-op partner dying,False
+620,ACH.TAUNT_CAMERA,Asking for Trouble,Taunt GLaDOS in front of a camera in each of the five co-op courses,False
+620,ACH.ROCK_CRUSHES_ROBOT,Rock Portal Scissors,Win 3 co-op games of rock-paper-scissors in a row,False
+620,ACH.SPREAD_THE_LOVE,Friends List With Benefits,"While playing co-op, hug 3 different people on your friends list",False
+620,ACH.SUMMER_SALE,Talent Show,Never lose a cube in Chamber 6 of the Mobility Gels co-op course,False
+1135690,initial,Make some memories,Found your camera.,True
+1135690,sticker_brain,Solve a puzzle,Solved the cube.,True
+1135690,sticker_music,Blast some tunes,Turned on a music player.,True
+1135690,sticker_star,Beginning,Unpacked 1997.,True
+1135690,sticker_dab,Strike a pose,Made the mannequin dab.,True
+1135690,sticker_cookie,A sometimes food,Put the cookie jar out of reach.,True
+1135690,sticker_skeleton,Electrical hazard,Put an electronic item somewhere dangerous.,True
+1135690,sticker_graduation,Get smart,Unpacked 2004.,True
+1135690,sticker_gaming,Game on,Turned on a game console.,True
+1135690,sticker_fashion,Hat on head,Found a head to wear the hat.,True
+1135690,sticker_roleplaying,Fellowship,Unpacked 2007.,True
+1135690,sticker_undies,Tidy whities,Tidied up his underwear drawer.,True
+1135690,sticker_coffee,Brew some coffee,Placed all the coffee-making equipment on the counter.,True
+1135690,sticker_guitar,Too cool,Unpacked 2010.,True
+1135690,sticker_dog,Rediscover childhood,Rescued a forgotten poster.,True
+1135690,sticker_returningHome,Home cooking,Unpacked 2012.,True
+1135690,sticker_microwave,12:00,Set the time on the microwave.,True
+1135690,sticker_lightbulb,Brilliantly solved,Wrote an equation with fridge magnets.,True
+1135690,sticker_independence,Independence,Unpacked 2013.,True
+1135690,sticker_plant,Green thumb,Found a place for every plant.,True
+1135690,sticker_love,Love,Unpacked 2015.,True
+1135690,sticker_blocks,Baby builder,Built a tower out of baby blocks.,True
+1135690,sticker_plushToys,Fuzzy friends,Put the tiger and pig side by side.,True
+1135690,sticker_toilet,Gotta flush 'em all,Flushed every toilet.,True
+1135690,sticker_house,No place like home,Unpacked 2018.,True

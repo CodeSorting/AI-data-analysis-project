@@ -1,8 +1,8 @@
 # 어려운 스팀 게임, 플레이어는 어디서 그만두는가?
 
-*AI and Data Analysis Practice (21501755)* 기말 튜토리얼.
+*AI and Data Analysis Practice (21501755)* 기말 튜토리얼입니다.
 
-**튜토리얼 보기:** `index.html` (노트북을 실행한 뒤 HTML로 내보낸 GitHub Pages 게시본)
+**튜토리얼 보기:** `index.html` (노트북의 설명, 코드, 실행 결과를 담은 GitHub Pages 게시본)
 
 ## 파일 구성
 
@@ -23,6 +23,6 @@ python collect.py --achievement-names  # 업적 이름 -> data/achievement_names
 jupyter notebook steam_hard_games.ipynb
 ```
 
-노트북은 `data/`의 CSV만으로 실행되므로 다시 수집할 필요는 없습니다. 리뷰는 계속 새로 올라오기 때문에
+분석에는 저장된 `data/`의 CSV를 사용하므로, 튜토리얼을 실행하기 위해 데이터를 다시 수집할 필요는 없습니다. 리뷰는 계속 새로 올라오기 때문에
 새로 수집하면 숫자가 조금씩 달라집니다. 그래프의 한글은 NanumGothic, 맑은 고딕(Windows), AppleGothic(macOS) 중
 설치된 폰트로 표시됩니다.

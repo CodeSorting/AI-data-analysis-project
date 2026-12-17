@@ -7847,7 +7847,7 @@ body.jp-Notebook > main { max-width: 1040px; margin: 0 auto; }
 <li><a href="#sec5">플레이어는 왜 그만두는가</a> — 불만 주제, 장시간 플레이어, 추천한 환불자, 거친 표현</li>
 <li><a href="#sec6">가격은 중요한가</a> — 가격과 환불, 작성한 리뷰 수와 평가</li>
 <li><a href="#sec7">부정 리뷰 예측</a></li>
-<li><a href="#sec8">분석 결과와 한계</a></li>
+<li><a href="#sec8">분석 결과</a></li>
 <li><a href="#sec9">참고 자료</a></li>
 </ol>
 <blockquote>
@@ -7922,7 +7922,7 @@ body.jp-Notebook > main { max-width: 1040px; margin: 0 auto; }
 </tbody>
 </table>
 <blockquote>
-<p><strong>주의.</strong> 업적 달성률이 떨어지는 구간은 <em>잠재적인</em> 이탈 지점입니다. 그 보스 때문에 그만뒀다는 직접 증거는 아닙니다. 또 비교한 게임이 16개뿐이라, 결과는 이 게임들에서 나타난 경향으로 읽어야 합니다(8.3).</p>
+<p><strong>주의.</strong> 업적 달성률이 떨어지는 구간은 <em>잠재적인</em> 이탈 지점입니다. 그 보스 때문에 그만뒀다는 직접 증거는 아닙니다. 또 비교한 게임이 16개뿐이라, 결과는 이 게임들에서 나타난 경향으로 읽어야 합니다.</p>
 </blockquote>
 </div>
 </div>
@@ -11788,7 +11788,7 @@ weighted avg       0.94      0.91      0.92     11760
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="sec8"></a></p>
-<h2 id="8.-%EB%B6%84%EC%84%9D-%EA%B2%B0%EA%B3%BC%EC%99%80-%ED%95%9C%EA%B3%84">8. 분석 결과와 한계<a class="anchor-link" href="#8.-%EB%B6%84%EC%84%9D-%EA%B2%B0%EA%B3%BC%EC%99%80-%ED%95%9C%EA%B3%84">¶</a></h2><h3 id="8.1-%EA%B0%80%EC%84%A4%EA%B3%BC-%EA%B2%B0%EA%B3%BC-%EB%B9%84%EA%B5%90">8.1 가설과 결과 비교<a class="anchor-link" href="#8.1-%EA%B0%80%EC%84%A4%EA%B3%BC-%EA%B2%B0%EA%B3%BC-%EB%B9%84%EA%B5%90">¶</a></h3><p>1장에서 세운 일곱 가지 가설을 검정 결과와 비교하면 다음과 같습니다. 표의 환불 비율은 모두 수집한 리뷰 작성자 중 환불 기록이 있는 비율입니다. H5는 5장의 토픽 분석과 같이 8단어 이상인 부정 리뷰를 사용했습니다.</p>
+<h2 id="8.-%EB%B6%84%EC%84%9D-%EA%B2%B0%EA%B3%BC">8. 분석 결과<a class="anchor-link" href="#8.-%EB%B6%84%EC%84%9D-%EA%B2%B0%EA%B3%BC">¶</a></h2><h3 id="8.1-%EA%B0%80%EC%84%A4%EA%B3%BC-%EA%B2%B0%EA%B3%BC-%EB%B9%84%EA%B5%90">8.1 가설과 결과 비교<a class="anchor-link" href="#8.1-%EA%B0%80%EC%84%A4%EA%B3%BC-%EA%B2%B0%EA%B3%BC-%EB%B9%84%EA%B5%90">¶</a></h3><p>1장에서 세운 일곱 가지 가설을 검정 결과와 비교하면 다음과 같습니다. 표의 환불 비율은 모두 수집한 리뷰 작성자 중 환불 기록이 있는 비율입니다. H5는 5장의 토픽 분석과 같이 8단어 이상인 부정 리뷰를 사용했습니다.</p>
 <table>
 <thead>
 <tr>
@@ -11856,20 +11856,6 @@ weighted avg       0.94      0.91      0.92     11760
 <p>다만 기준 확률 0.5에서 비추천 정밀도는 0.40이므로 잘못 분류한 추천 리뷰도 많습니다. 이 모델은 이미 작성된 글의 추천·비추천을 분류하며, 앞으로의 이탈을 예측하지는 않습니다.</p>
 <p>이 분석에서 얻은 가장 실용적인 결과는 불만을 하나의 원인으로 묶기보다 <strong>플레이 시간과 내용, 추천 여부를 함께 나누어 볼 필요가 있다</strong>는 점입니다.</p>
 <p>개발자라면 업적 달성률 차이가 큰 구간을 점검하고, 초반 부정 리뷰의 조작·설정 문제와 장시간 부정 리뷰의 밸런스·후반 콘텐츠 문제를 구분해 살펴볼 수 있습니다.</p>
-<h3 id="8.3-%ED%95%9C%EA%B3%84%EC%99%80-%ED%9B%84%EC%86%8D-%EB%B6%84%EC%84%9D">8.3 한계와 후속 분석<a class="anchor-link" href="#8.3-%ED%95%9C%EA%B3%84%EC%99%80-%ED%9B%84%EC%86%8D-%EB%B6%84%EC%84%9D">¶</a></h3><ul>
-<li><strong>리뷰 작성자만 포함합니다.</strong><br/>
-전체 구매자나 전체 환불자를 조사한 자료가 아닙니다. 영어로 분류된 최신 리뷰를 게임마다 3,000개씩 모았으므로, 출시 초기나 다른 언어권의 경험도 충분히 반영하지 못합니다.</li>
-<li><strong>게임은 16개입니다.</strong><br/>
-난이도 외에 장르, 출시 시점, 게임 규모도 다릅니다. 같은 게임의 리뷰끼리 연관될 수 있어 리뷰 단위 검정의 p값만으로 그룹 차이를 일반화하기는 어렵습니다. 게임을 하나씩 제외하거나 게임별 비율로 비교해 결과가 유지되는지 확인할 필요가 있습니다.</li>
-<li><strong>업적 달성률은 이탈률과 다릅니다.</strong><br/>
-선택 목표, 분기 경로, 아직 진행 중인 이용자가 섞여 있습니다. 가장 흔한 업적을 기준으로 나눈 보정값도 실제 시작자 중 완주한 비율은 아닙니다. 비슷한 진행 목표를 가진 게임끼리 비교하면 해석을 더 분명하게 할 수 있습니다.</li>
-<li><strong>추가 플레이를 관찰한 기간이 다릅니다.</strong><br/>
-리뷰 직후 수집된 기록과 오래된 리뷰를 같은 기준으로 비교했습니다. 리뷰 작성 후 30일 이상 지난 표본으로 다시 분석하면 관찰 기간의 영향을 줄일 수 있습니다.</li>
-<li><strong>정가와 작성한 리뷰 수를 사용했습니다.</strong><br/>
-가격은 각 이용자의 실제 구매가가 아니며, 작성한 리뷰 수는 게임 실력이나 총 플레이 경력을 뜻하지 않습니다. 실제 구매가와 구매 동기 자료가 있으면 가격 관계를 더 구체적으로 살펴볼 수 있습니다.</li>
-<li><strong>키워드와 분류 모델은 문맥을 완전히 반영하지 못합니다.</strong><br/>
-키워드 언급률은 불만 유형을 직접 판독한 결과가 아니며, 긴 리뷰에는 여러 범주의 단어가 들어가기 쉽습니다. 리뷰 길이를 보정하거나 일부 표본에 불만 유형을 직접 표시해 비교할 수 있습니다. 분류 모델은 같은 게임들의 리뷰를 무작위로 나눠 평가했으므로, 새로운 게임에 적용할 성능은 게임 단위 분할로 따로 확인해야 합니다.</li>
-</ul>
 <p><a id="sec9"></a></p>
 <h2 id="9.-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C">9. 참고 자료<a class="anchor-link" href="#9.-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C">¶</a></h2><ul>
 <li>Steam Web API: <a href="https://partner.steamgames.com/doc/webapi/IUserReviewsService">IUserReviewsService</a>, <a href="https://developer.valvesoftware.com/wiki/Steam_Web_API">Steam Web API 개요</a></li>

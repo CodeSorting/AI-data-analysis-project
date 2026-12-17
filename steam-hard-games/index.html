@@ -7793,7 +7793,20 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style type="text/css">
+/* 읽기 편한 본문 레이아웃 */
+body.jp-Notebook > main { max-width: 1040px; margin: 0 auto; }
+.jp-RenderedMarkdown p, .jp-RenderedMarkdown li { line-height: 1.85; font-size: 15.5px; word-break: keep-all; overflow-wrap: break-word; }
+.jp-RenderedMarkdown p { margin: 0 0 1em 0; }
+.jp-RenderedMarkdown li { margin-bottom: 0.45em; }
+.jp-RenderedMarkdown blockquote { border-left: 4px solid #5b8db8; background: #f4f8fb; padding: 0.7em 1.1em; margin: 1.2em 0; }
+.jp-RenderedMarkdown blockquote p:last-child { margin-bottom: 0; }
+.jp-RenderedMarkdown h2 { margin-top: 2.4em; padding-bottom: 0.3em; border-bottom: 1px solid #ddd; }
+.jp-RenderedMarkdown h3 { margin-top: 1.8em; }
+.jp-RenderedMarkdown table { margin: 1em 0; }
+.jp-RenderedMarkdown td, .jp-RenderedMarkdown th { line-height: 1.6; padding: 6px 10px; }
+</style>
+</head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <main>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fae30619">
@@ -7802,24 +7815,27 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="어려운-스팀-게임,-플레이어는-어디서-그만두는가?">어려운 스팀 게임, 플레이어는 어디서 그만두는가?<a class="anchor-link" href="#%EC%96%B4%EB%A0%A4%EC%9A%B4-%EC%8A%A4%ED%8C%80-%EA%B2%8C%EC%9E%84%2C-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EB%8A%94-%EC%96%B4%EB%94%94%EC%84%9C-%EA%B7%B8%EB%A7%8C%EB%91%90%EB%8A%94%EA%B0%80%3F">¶</a></h1>
-<h3 id="환불-기록과-리뷰,-업적으로-살펴본-플레이어-경험">환불 기록과 리뷰, 업적으로 살펴본 플레이어 경험<a class="anchor-link" href="#%ED%99%98%EB%B6%88-%EA%B8%B0%EB%A1%9D%EA%B3%BC-%EB%A6%AC%EB%B7%B0%2C-%EC%97%85%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%82%B4%ED%8E%B4%EB%B3%B8-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B2%BD%ED%97%98">¶</a></h3>
-<p><em>Where Do Players Quit? Refunds, Rage, and Boss Walls in Hard Steam Games</em></p>
+<h1 id="%EC%96%B4%EB%A0%A4%EC%9A%B4-%EC%8A%A4%ED%8C%80-%EA%B2%8C%EC%9E%84,-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EB%8A%94-%EC%96%B4%EB%94%94%EC%84%9C-%EA%B7%B8%EB%A7%8C%EB%91%90%EB%8A%94%EA%B0%80?">어려운 스팀 게임, 플레이어는 어디서 그만두는가?<a class="anchor-link" href="#%EC%96%B4%EB%A0%A4%EC%9A%B4-%EC%8A%A4%ED%8C%80-%EA%B2%8C%EC%9E%84,-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EB%8A%94-%EC%96%B4%EB%94%94%EC%84%9C-%EA%B7%B8%EB%A7%8C%EB%91%90%EB%8A%94%EA%B0%80?">¶</a></h1><h3 id="%ED%99%98%EB%B6%88-%EA%B8%B0%EB%A1%9D%EA%B3%BC-%EB%A6%AC%EB%B7%B0,-%EC%97%85%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%82%B4%ED%8E%B4%EB%B3%B8-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B2%BD%ED%97%98">환불 기록과 리뷰, 업적으로 살펴본 플레이어 경험<a class="anchor-link" href="#%ED%99%98%EB%B6%88-%EA%B8%B0%EB%A1%9D%EA%B3%BC-%EB%A6%AC%EB%B7%B0,-%EC%97%85%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%82%B4%ED%8E%B4%EB%B3%B8-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B2%BD%ED%97%98">¶</a></h3><p><em>Where Do Players Quit? Refunds, Rage, and Boss Walls in Hard Steam Games</em></p>
 <p><strong>작성자:</strong> 최종빈</p>
 <p><em>AI and Data Analysis Practice (21501755) — Final Tutorial</em></p>
-<hr>
-<p>어려운 게임을 하다 보면 같은 보스에게 여러 번 막히곤 합니다. 누군가는 공략을 찾아 다시 도전하고, 누군가는 게임을 끄거나 환불을 선택합니다. 스팀의 일반적인 환불 기준은 <strong>구매 후 14일 이내, 플레이 시간 2시간 미만</strong>입니다(<a href="https://store.steampowered.com/steam_refunds/">Steam 환불 정책</a>). 초반부터 높은 난이도를 마주하는 게임에서는 이 2시간 동안 어떤 경험을 했는지가 특히 궁금해집니다.</p>
-<p>이 튜토리얼에서는 어렵기로 알려진 게임 12개와 비교용 게임 4개의 리뷰 48,000개, 업적 달성률을 분석합니다. 리뷰 작성 당시의 플레이 시간으로 불만이 많은 구간을 살펴보고, 업적 데이터로 진행 구간을 비교한 뒤, 리뷰 본문에서 불만의 내용을 찾아봅니다. 이어서 가격과 리뷰 작성자의 특성을 살펴보고, 이 중 어떤 정보가 추천·비추천을 분류하는 데 도움이 되는지 확인합니다.</p>
+<hr/>
+<p>어려운 게임을 하다 보면 같은 보스에게 여러 번 막히곤 합니다. 누군가는 공략을 찾아 다시 도전하고, 누군가는 게임을 끄거나 환불을 선택합니다.</p>
+<p>스팀의 일반적인 환불 기준은 <strong>구매 후 14일 이내, 플레이 시간 2시간 미만</strong>입니다(<a href="https://store.steampowered.com/steam_refunds/">Steam 환불 정책</a>). 초반부터 높은 난이도를 마주하는 게임에서는 이 2시간 동안 어떤 경험을 했는지가 특히 궁금해집니다.</p>
+<p>이 튜토리얼에서는 어렵기로 알려진 게임 12개와 비교용 게임 4개의 리뷰 48,000개, 업적 달성률을 분석합니다. 리뷰 작성 당시의 플레이 시간으로 불만이 많은 구간을 살펴보고, 업적 데이터로 진행 구간을 비교한 뒤, 리뷰 본문에서 불만의 내용을 찾아봅니다.</p>
+<p>이어서 가격과 리뷰 작성자의 특성을 살펴보고, 이 중 어떤 정보가 추천·비추천을 분류하는 데 도움이 되는지 확인합니다.</p>
 <p>분석의 중심 질문은 다음 네 가지입니다.</p>
 <ol>
-<li><strong>불만과 환불은 어느 구간에서 두드러질까?</strong> 짧게 플레이한 리뷰와 오래 플레이한 리뷰는 평가가 어떻게 다르고, 업적 달성률은 어느 진행 구간에서 크게 낮아질까요?</li>
-<li><strong>플레이어는 무엇에 불만을 느낄까?</strong> 조작감, 난이도, 밸런스에 관한 이야기는 플레이 시간에 따라 어떻게 달라질까요?</li>
-<li><strong>가격과 작성 경험은 환불·평가와 어떤 관련이 있을까?</strong> 가격이 높은 게임에서 환불 기록이 더 자주 나타날까요? 리뷰를 많이 써 본 사람은 더 엄격하게 평가할까요?</li>
-<li><strong>리뷰의 추천·비추천을 예측할 수 있을까?</strong> 본문과 플레이 시간, 게임 그룹을 함께 쓰면 분류 성능이 얼마나 좋아질까요?</li>
+<li><strong>불만과 환불은 어느 구간에서 두드러질까?</strong><br/>
+짧게 플레이한 리뷰와 오래 플레이한 리뷰는 평가가 어떻게 다르고, 업적 달성률은 어느 진행 구간에서 크게 낮아질까요?</li>
+<li><strong>플레이어는 무엇에 불만을 느낄까?</strong><br/>
+조작감, 난이도, 밸런스에 관한 이야기는 플레이 시간에 따라 어떻게 달라질까요?</li>
+<li><strong>가격과 작성 경험은 환불·평가와 어떤 관련이 있을까?</strong><br/>
+가격이 높은 게임에서 환불 기록이 더 자주 나타날까요? 리뷰를 많이 써 본 사람은 더 엄격하게 평가할까요?</li>
+<li><strong>리뷰의 추천·비추천을 예측할 수 있을까?</strong><br/>
+본문과 플레이 시간, 게임 그룹을 함께 쓰면 분류 성능이 얼마나 좋아질까요?</li>
 </ol>
 <p>이 과정을 따라가며 데이터 수집과 정제, 탐색적 시각화, 가설검정, 로지스틱 회귀, NMF 토픽 모델링, 텍스트 분류를 다룹니다. 각 단계에서는 분석 방법뿐 아니라, 결과가 다음 질문으로 어떻게 이어지는지도 설명합니다.</p>
-<h3 id="목차">목차<a class="anchor-link" href="#%EB%AA%A9%EC%B0%A8">¶</a></h3>
-<ol>
+<h3 id="%EB%AA%A9%EC%B0%A8">목차<a class="anchor-link" href="#%EB%AA%A9%EC%B0%A8">¶</a></h3><ol>
 <li><a href="#sec1">서론</a> — 분석 목적과 가설</li>
 <li><a href="#sec2">데이터 수집</a></li>
 <li><a href="#sec3">데이터 정제와 탐색적 분석</a></li>
@@ -7844,11 +7860,13 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="sec1"></a></p>
-<h2 id="1.-서론:-왜-어려운-게임의-이탈을-보는가?">1. 서론: 왜 어려운 게임의 이탈을 보는가?<a class="anchor-link" href="#1.-%EC%84%9C%EB%A1%A0%3A-%EC%99%9C-%EC%96%B4%EB%A0%A4%EC%9A%B4-%EA%B2%8C%EC%9E%84%EC%9D%98-%EC%9D%B4%ED%83%88%EC%9D%84-%EB%B3%B4%EB%8A%94%EA%B0%80%3F">¶</a></h2>
-<p>어려운 게임에서 난이도는 매력이면서 불만의 원인이기도 합니다. 도전을 극복하는 재미를 기대하고 시작했더라도, 조작에 적응하기 전에 막히거나 실패의 이유를 이해하지 못하면 경험은 달라집니다. 개발자 입장에서는 플레이어가 어느 구간에서 어려움을 겪고, 무엇을 불편하게 느끼는지 알아야 개선할 부분을 찾을 수 있습니다.</p>
-<p>문제는 공개 데이터만으로 <strong>플레이어가 게임을 그만둔 순간을 직접 알 수 없다는 점</strong>입니다. 리뷰를 쓴 시점이 마지막 플레이 시점은 아니고, 특정 업적이 없다고 해서 게임을 접었다고 볼 수도 없습니다. 대신 리뷰 작성 당시의 플레이 시간, 수집 시점의 환불 여부, 업적 달성률을 함께 살펴보면 불만이 두드러지는 구간과 진행상의 차이를 찾을 수 있습니다. 이 튜토리얼은 이런 간접 지표로 무엇을 읽어낼 수 있는지 살펴보는 분석입니다. 게임 데이터 분석의 전반적인 배경은 <em>Game Analytics: Maximizing the Value of Player Data</em>(Seif El-Nasr, Drachen &amp; Canossa, Springer 2013)를 참고할 수 있습니다.</p>
-<h3 id="분석은-어떻게-이어지는가?">분석은 어떻게 이어지는가?<a class="anchor-link" href="#%EB%B6%84%EC%84%9D%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%9D%B4%EC%96%B4%EC%A7%80%EB%8A%94%EA%B0%80%3F">¶</a></h3>
-<p>먼저 플레이 시간이 짧은 리뷰에 부정 평가와 환불 기록이 많은지 확인합니다. 다만 리뷰에는 글을 남긴 사람의 경험만 담겨 있으므로, 다음으로 업적 달성률을 살펴봅니다. 이후 리뷰 본문으로 돌아와 불만의 내용을 비교하고, 가격과 작성한 리뷰 수를 더해 평가 차이를 설명합니다. 마지막에는 텍스트와 플레이 시간, 게임 그룹을 이용해 추천·비추천 분류 모델을 만듭니다.</p>
+<h2 id="1.-%EC%84%9C%EB%A1%A0:-%EC%99%9C-%EC%96%B4%EB%A0%A4%EC%9A%B4-%EA%B2%8C%EC%9E%84%EC%9D%98-%EC%9D%B4%ED%83%88%EC%9D%84-%EB%B3%B4%EB%8A%94%EA%B0%80?">1. 서론: 왜 어려운 게임의 이탈을 보는가?<a class="anchor-link" href="#1.-%EC%84%9C%EB%A1%A0:-%EC%99%9C-%EC%96%B4%EB%A0%A4%EC%9A%B4-%EA%B2%8C%EC%9E%84%EC%9D%98-%EC%9D%B4%ED%83%88%EC%9D%84-%EB%B3%B4%EB%8A%94%EA%B0%80?">¶</a></h2><p>어려운 게임에서 난이도는 매력이면서 불만의 원인이기도 합니다. 도전을 극복하는 재미를 기대하고 시작했더라도, 조작에 적응하기 전에 막히거나 실패의 이유를 이해하지 못하면 경험은 달라집니다.</p>
+<p>개발자 입장에서는 플레이어가 어느 구간에서 어려움을 겪고, 무엇을 불편하게 느끼는지 알아야 개선할 부분을 찾을 수 있습니다.</p>
+<p>문제는 공개 데이터만으로 <strong>플레이어가 게임을 그만둔 순간을 직접 알 수 없다는 점</strong>입니다. 리뷰를 쓴 시점이 마지막 플레이 시점은 아니고, 특정 업적이 없다고 해서 게임을 접었다고 볼 수도 없습니다.</p>
+<p>대신 리뷰 작성 당시의 플레이 시간, 수집 시점의 환불 여부, 업적 달성률을 함께 살펴보면 불만이 두드러지는 구간과 진행상의 차이를 찾을 수 있습니다. 이 튜토리얼은 이런 간접 지표로 무엇을 읽어낼 수 있는지 살펴보는 분석입니다.</p>
+<p>게임 데이터 분석의 전반적인 배경은 <em>Game Analytics: Maximizing the Value of Player Data</em>(Seif El-Nasr, Drachen &amp; Canossa, Springer 2013)를 참고할 수 있습니다.</p>
+<h3 id="%EB%B6%84%EC%84%9D%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%9D%B4%EC%96%B4%EC%A7%80%EB%8A%94%EA%B0%80?">분석은 어떻게 이어지는가?<a class="anchor-link" href="#%EB%B6%84%EC%84%9D%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%9D%B4%EC%96%B4%EC%A7%80%EB%8A%94%EA%B0%80?">¶</a></h3><p>먼저 플레이 시간이 짧은 리뷰에 부정 평가와 환불 기록이 많은지 확인합니다. 다만 리뷰에는 글을 남긴 사람의 경험만 담겨 있으므로, 다음으로 업적 달성률을 살펴봅니다.</p>
+<p>이후 리뷰 본문으로 돌아와 불만의 내용을 비교하고, 가격과 작성한 리뷰 수를 더해 평가 차이를 설명합니다. 마지막에는 텍스트와 플레이 시간, 게임 그룹을 이용해 추천·비추천 분류 모델을 만듭니다.</p>
 <table>
 <thead>
 <tr>
@@ -7857,7 +7875,8 @@ a.anchor-link {
 <th>사용하는 데이터와 방법</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>4.1–4.3</td>
 <td>플레이 시간에 따라 부정 리뷰 비율이 어떻게 다르며, 환불 기록은 어떤 리뷰에서 나타날까?</td>
 <td>리뷰 시점 플레이 시간, 환불 여부, 카이제곱 검정, Mann-Whitney U 검정</td>
@@ -7892,16 +7911,22 @@ a.anchor-link {
 <td>텍스트와 플레이 시간, 게임 그룹으로 부정 리뷰를 분류할 수 있을까?</td>
 <td>TF-IDF와 로지스틱 회귀</td>
 </tr>
-</tbody></table>
-<h3 id="검정할-가설">검정할 가설<a class="anchor-link" href="#%EA%B2%80%EC%A0%95%ED%95%A0-%EA%B0%80%EC%84%A4">¶</a></h3>
-<p>다음 일곱 가지 예상을 데이터로 확인합니다. 8장에서는 각 예상과 실제 결과를 비교합니다.</p>
+</tbody>
+</table>
+<h3 id="%EA%B2%80%EC%A0%95%ED%95%A0-%EA%B0%80%EC%84%A4">검정할 가설<a class="anchor-link" href="#%EA%B2%80%EC%A0%95%ED%95%A0-%EA%B0%80%EC%84%A4">¶</a></h3><p>다음 일곱 가지 예상을 데이터로 확인합니다. 8장에서는 각 예상과 실제 결과를 비교합니다.</p>
 <ul>
-<li><strong>H1</strong> 어려운 게임의 리뷰 작성자는 대조군보다 환불 기록이 있는 비율이 높을 것이다.</li>
-<li><strong>H2</strong> 리뷰 시점 플레이 시간이 2시간 이하일 때, 어려운 게임의 부정 리뷰 비율이 대조군보다 높을 것이다.</li>
-<li><strong>H3</strong> 어려운 게임에서 부정 리뷰 작성자는 긍정 리뷰 작성자보다 리뷰 이후 추가 플레이가 관측되지 않는 비율이 높을 것이다.</li>
-<li><strong>H4</strong> 환불 기록이 있는 리뷰 작성자는 그렇지 않은 사람보다 리뷰 시점 플레이 시간이 짧을 것이다.</li>
-<li><strong>H5</strong> 어려운 게임의 부정 리뷰에서 난이도에 관한 불만은 플레이 시간이 2시간 이하일 때 더 자주 나타날 것이다.</li>
-<li><strong>H6</strong> 가격이 높은 게임일수록 리뷰 작성자 중 환불 기록이 있는 비율이 높을 것이다.</li>
+<li><strong>H1</strong><br/>
+어려운 게임의 리뷰 작성자는 대조군보다 환불 기록이 있는 비율이 높을 것이다.</li>
+<li><strong>H2</strong><br/>
+리뷰 시점 플레이 시간이 2시간 이하일 때, 어려운 게임의 부정 리뷰 비율이 대조군보다 높을 것이다.</li>
+<li><strong>H3</strong><br/>
+어려운 게임에서 부정 리뷰 작성자는 긍정 리뷰 작성자보다 리뷰 이후 추가 플레이가 관측되지 않는 비율이 높을 것이다.</li>
+<li><strong>H4</strong><br/>
+환불 기록이 있는 리뷰 작성자는 그렇지 않은 사람보다 리뷰 시점 플레이 시간이 짧을 것이다.</li>
+<li><strong>H5</strong><br/>
+어려운 게임의 부정 리뷰에서 난이도에 관한 불만은 플레이 시간이 2시간 이하일 때 더 자주 나타날 것이다.</li>
+<li><strong>H6</strong><br/>
+가격이 높은 게임일수록 리뷰 작성자 중 환불 기록이 있는 비율이 높을 것이다.</li>
 <li><strong>H7</strong> 작성한 리뷰 수가 많은 사람일수록 부정 평가를 더 자주 남길 것이다.</li>
 </ul>
 </div>
@@ -7915,8 +7940,7 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="sec2"></a></p>
-<h2 id="2.-데이터-수집">2. 데이터 수집<a class="anchor-link" href="#2.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91">¶</a></h2>
-<p>이 프로젝트에서는 공개된 스팀 API와 업적 페이지에서 게임 정보, 리뷰, 업적 데이터를 수집했습니다. 수집 코드에서 사용하는 주소와 항목은 다음과 같습니다.</p>
+<h2 id="2.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91">2. 데이터 수집<a class="anchor-link" href="#2.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91">¶</a></h2><p>이 프로젝트에서는 공개된 스팀 API와 업적 페이지에서 게임 정보, 리뷰, 업적 데이터를 수집했습니다. 수집 코드에서 사용하는 주소와 항목은 다음과 같습니다.</p>
 <table>
 <thead>
 <tr>
@@ -7925,7 +7949,8 @@ a.anchor-link {
 <th>수집 항목</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>게임 정보</td>
 <td><code>store.steampowered.com/api/appdetails</code></td>
 <td>게임 이름, 장르, 가격, 메타크리틱 점수</td>
@@ -7945,15 +7970,21 @@ a.anchor-link {
 <td><code>steamcommunity.com/achievements/&lt;appid&gt;?l=english</code></td>
 <td>업적 제목과 설명</td>
 </tr>
-</tbody></table>
+</tbody>
+</table>
 <p>리뷰 수집 코드에서는 요청 조건을 <code>input_json</code> 문자열로 전달하고, 응답의 <code>refunded</code> 필드를 환불 여부로 사용합니다. 분석을 따라 할 때는 저장된 CSV를 불러오면 되므로 API를 다시 호출할 필요는 없습니다.</p>
-<p>게임 선정에는 난이도에 대한 평판과 <a href="https://steamdb.info/">SteamDB</a>의 게임 정보를 참고했습니다. 어려운 게임 그룹에는 소울라이크, 정밀한 조작을 요구하는 플랫포머, 반복적인 실패를 중심으로 설계된 게임을 포함했습니다. 비교 대상은 상대적으로 높은 난이도가 핵심 특징이 아닌 게임 네 개입니다.</p>
+<p>게임 선정에는 난이도에 대한 평판과 <a href="https://steamdb.info/">SteamDB</a>의 게임 정보를 참고했습니다. 어려운 게임 그룹에는 소울라이크, 정밀한 조작을 요구하는 플랫포머, 반복적인 실패를 중심으로 설계된 게임을 포함했습니다.</p>
+<p>비교 대상은 상대적으로 높은 난이도가 핵심 특징이 아닌 게임 네 개입니다.</p>
 <ul>
-<li><strong>어려운 게임 12개:</strong> Dark Souls III(다크소울 3), Sekiro(세키로), Elden Ring(엘든 링), Lies of P(P의 거짓), Nioh 2(인왕 2), Hollow Knight(할로우 나이트), Celeste(셀레스트), Cuphead(컵헤드), Dead Cells(데드 셀), Super Meat Boy(슈퍼 미트 보이), Getting Over It(항아리 게임), Jump King(점프 킹)</li>
-<li><strong>대조군 4개:</strong> Stardew Valley(스타듀 밸리), Portal 2(포탈 2), Undertale(언더테일), Unpacking(언패킹)</li>
+<li><strong>어려운 게임 12개:</strong><br/>
+Dark Souls III(다크소울 3), Sekiro(세키로), Elden Ring(엘든 링), Lies of P(P의 거짓), Nioh 2(인왕 2), Hollow Knight(할로우 나이트), Celeste(셀레스트), Cuphead(컵헤드), Dead Cells(데드 셀), Super Meat Boy(슈퍼 미트 보이), Getting Over It(항아리 게임), Jump King(점프 킹)</li>
+<li><strong>대조군 4개:</strong><br/>
+Stardew Valley(스타듀 밸리), Portal 2(포탈 2), Undertale(언더테일), Unpacking(언패킹)</li>
 </ul>
-<p>각 게임에서 <strong>스팀 직접 구매자의 최신 영어 리뷰 3,000개</strong>를 수집했습니다. 스팀을 통한 환불 기록을 비교하기 위해 구매 경로를 맞춘 것으로, 전체 16개 게임에서 48,000개 리뷰를 확보했습니다. 두 그룹은 장르와 출시 시점도 다르므로, 이후 비교는 선정한 게임들에서 나타난 차이로 해석합니다.</p>
-<p>전체 수집 코드는 <a href="collect.py"><code>collect.py</code></a>에 있습니다. 아래 코드는 그중 리뷰를 여러 페이지에 걸쳐 가져오는 부분입니다. 한 번의 응답으로 모든 리뷰를 받는 대신, 응답에 포함된 커서(cursor)를 다음 요청에 넘겨 이어서 수집합니다. 결과는 이미 CSV로 저장되어 있어 여기서는 수집 코드를 실행하지 않습니다.</p>
+<p>각 게임에서 <strong>스팀 직접 구매자의 최신 영어 리뷰 3,000개</strong>를 수집했습니다. 스팀을 통한 환불 기록을 비교하기 위해 구매 경로를 맞춘 것으로, 전체 16개 게임에서 48,000개 리뷰를 확보했습니다.</p>
+<p>두 그룹은 장르와 출시 시점도 다르므로, 이후 비교는 선정한 게임들에서 나타난 차이로 해석합니다.</p>
+<p>전체 수집 코드는 <a href="collect.py"><code>collect.py</code></a>에 있습니다. 아래 코드는 그중 리뷰를 여러 페이지에 걸쳐 가져오는 부분입니다. 한 번의 응답으로 모든 리뷰를 받는 대신, 응답에 포함된 커서(cursor)를 다음 요청에 넘겨 이어서 수집합니다.</p>
+<p>결과는 이미 CSV로 저장되어 있어 여기서는 수집 코드를 실행하지 않습니다.</p>
 </div>
 </div>
 </div>
@@ -8241,14 +8272,16 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="sec3"></a></p>
-<h2 id="3.-데이터-정제와-탐색적-분석">3. 데이터 정제와 탐색적 분석<a class="anchor-link" href="#3.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%95%EC%A0%9C%EC%99%80-%ED%83%90%EC%83%89%EC%A0%81-%EB%B6%84%EC%84%9D">¶</a></h2>
-<h3 id="3.1-정제와-변수-만들기">3.1 정제와 변수 만들기<a class="anchor-link" href="#3.1-%EC%A0%95%EC%A0%9C%EC%99%80-%EB%B3%80%EC%88%98-%EB%A7%8C%EB%93%A4%EA%B8%B0">¶</a></h3>
-<p>수집한 리뷰를 게임 정보와 합치고, 분석에 사용할 변수를 만듭니다.</p>
+<h2 id="3.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%95%EC%A0%9C%EC%99%80-%ED%83%90%EC%83%89%EC%A0%81-%EB%B6%84%EC%84%9D">3. 데이터 정제와 탐색적 분석<a class="anchor-link" href="#3.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%95%EC%A0%9C%EC%99%80-%ED%83%90%EC%83%89%EC%A0%81-%EB%B6%84%EC%84%9D">¶</a></h2><h3 id="3.1-%EC%A0%95%EC%A0%9C%EC%99%80-%EB%B3%80%EC%88%98-%EB%A7%8C%EB%93%A4%EA%B8%B0">3.1 정제와 변수 만들기<a class="anchor-link" href="#3.1-%EC%A0%95%EC%A0%9C%EC%99%80-%EB%B3%80%EC%88%98-%EB%A7%8C%EB%93%A4%EA%B8%B0">¶</a></h3><p>수집한 리뷰를 게임 정보와 합치고, 분석에 사용할 변수를 만듭니다.</p>
 <ul>
-<li><strong>게임 이름 정리:</strong> <code>Sekiro™: Shadows Die Twice - GOTY Edition</code>처럼 긴 상점 이름은 그래프에서 읽기 쉽도록 줄입니다.</li>
-<li><strong>텍스트 필터링:</strong> 영어로 분류된 리뷰에도 다른 언어가 섞여 있습니다. 아래 코드에서는 ASCII 문자 비율이 90% 미만인 리뷰를 제외합니다. 다만 이 규칙은 문자 구성을 기준으로 거르는 방식이므로, 영어와 다른 언어를 정확히 구분하지는 못합니다.</li>
-<li><strong>플레이 시간 변환:</strong> 분 단위를 시간 단위로 바꾸고, 리뷰 작성 당시 플레이 시간이 2시간 이하였는지 표시합니다. 코드에서는 120분 이하를 한 구간으로 묶습니다. 이는 분석용 구분이며, 구매 후 14일 조건까지 확인한 실제 환불 자격을 뜻하지는 않습니다.</li>
-<li><strong>리뷰 이후 추가 플레이 확인:</strong> 수집 시점의 누적 플레이 시간이 리뷰 작성 당시보다 늘지 않았다면 <code>stopped_playing</code>을 참으로 표시합니다. 본문에서는 이를 ‘추가 플레이 없음’으로 부릅니다. 최근 리뷰는 이후에 플레이할 시간이 적었을 수 있으므로, 영구적으로 게임을 그만뒀다는 뜻으로 해석하지 않습니다.</li>
+<li><strong>게임 이름 정리:</strong><br/>
+<code>Sekiro™: Shadows Die Twice - GOTY Edition</code>처럼 긴 상점 이름은 그래프에서 읽기 쉽도록 줄입니다.</li>
+<li><strong>텍스트 필터링:</strong><br/>
+영어로 분류된 리뷰에도 다른 언어가 섞여 있습니다. 아래 코드에서는 ASCII 문자 비율이 90% 미만인 리뷰를 제외합니다. 다만 이 규칙은 문자 구성을 기준으로 거르는 방식이므로, 영어와 다른 언어를 정확히 구분하지는 못합니다.</li>
+<li><strong>플레이 시간 변환:</strong><br/>
+분 단위를 시간 단위로 바꾸고, 리뷰 작성 당시 플레이 시간이 2시간 이하였는지 표시합니다. 코드에서는 120분 이하를 한 구간으로 묶습니다. 이는 분석용 구분이며, 구매 후 14일 조건까지 확인한 실제 환불 자격을 뜻하지는 않습니다.</li>
+<li><strong>리뷰 이후 추가 플레이 확인:</strong><br/>
+수집 시점의 누적 플레이 시간이 리뷰 작성 당시보다 늘지 않았다면 <code>stopped_playing</code>을 참으로 표시합니다. 본문에서는 이를 ‘추가 플레이 없음’으로 부릅니다. 최근 리뷰는 이후에 플레이할 시간이 적었을 수 있으므로, 영구적으로 게임을 그만뒀다는 뜻으로 해석하지 않습니다.</li>
 </ul>
 </div>
 </div>
@@ -8453,8 +8486,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="3.2-게임별-부정-리뷰와-환불-비율">3.2 게임별 부정 리뷰와 환불 비율<a class="anchor-link" href="#3.2-%EA%B2%8C%EC%9E%84%EB%B3%84-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0%EC%99%80-%ED%99%98%EB%B6%88-%EB%B9%84%EC%9C%A8">¶</a></h3>
-<p>먼저 게임마다 부정 리뷰와 환불한 리뷰어의 비율이 얼마나 다른지 살펴봅니다. 분석에 포함한 게임은 모두 스팀 전체 평가가 <em>매우 긍정적</em> 이상입니다. 따라서 아래 그래프는 전반적으로 좋은 평가를 받은 게임들 사이의 차이를 보여 줍니다.</p>
+<h3 id="3.2-%EA%B2%8C%EC%9E%84%EB%B3%84-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0%EC%99%80-%ED%99%98%EB%B6%88-%EB%B9%84%EC%9C%A8">3.2 게임별 부정 리뷰와 환불 비율<a class="anchor-link" href="#3.2-%EA%B2%8C%EC%9E%84%EB%B3%84-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0%EC%99%80-%ED%99%98%EB%B6%88-%EB%B9%84%EC%9C%A8">¶</a></h3><p>먼저 게임마다 부정 리뷰와 환불한 리뷰어의 비율이 얼마나 다른지 살펴봅니다. 분석에 포함한 게임은 모두 스팀 전체 평가가 <em>매우 긍정적</em> 이상입니다. 따라서 아래 그래프는 전반적으로 좋은 평가를 받은 게임들 사이의 차이를 보여 줍니다.</p>
 </div>
 </div>
 </div>
@@ -8678,13 +8710,14 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><em>Getting Over It</em>의 부정 리뷰 비율이 가장 높고, <em>Nioh 2</em>, <em>Lies of P</em>, <em>Jump King</em>이 그 뒤를 잇습니다. 대조군은 대체로 부정 리뷰가 적지만, <em>Unpacking</em>은 일부 어려운 게임보다 비율이 높습니다. 5장에서는 리뷰 본문을 읽어 이 차이가 무엇에서 비롯되는지 살펴봅니다.</p>
-<p>환불 표시가 있는 리뷰어는 많지 않습니다. 대부분의 게임에서 전체 리뷰어의 1% 미만이며, 가장 높은 <em>Getting Over It</em>도 1.35%입니다. 이 수치는 게임의 전체 환불률이 아니라 <strong>수집한 리뷰어 중 환불한 사람의 비율</strong>입니다. 환불 기록과 리뷰를 함께 볼 수 있다는 점에서, 환불한 이용자의 경험을 살펴보는 자료로 활용할 수 있습니다.</p>
+<p><em>Getting Over It</em>의 부정 리뷰 비율이 가장 높고, <em>Nioh 2</em>, <em>Lies of P</em>, <em>Jump King</em>이 그 뒤를 잇습니다. 대조군은 대체로 부정 리뷰가 적지만, <em>Unpacking</em>은 일부 어려운 게임보다 비율이 높습니다.</p>
+<p>5장에서는 리뷰 본문을 읽어 이 차이가 무엇에서 비롯되는지 살펴봅니다.</p>
+<p>환불 표시가 있는 리뷰어는 많지 않습니다. 대부분의 게임에서 전체 리뷰어의 1% 미만이며, 가장 높은 <em>Getting Over It</em>도 1.35%입니다. 이 수치는 게임의 전체 환불률이 아니라 <strong>수집한 리뷰어 중 환불한 사람의 비율</strong>입니다.</p>
+<p>환불 기록과 리뷰를 함께 볼 수 있다는 점에서, 환불한 이용자의 경험을 살펴보는 자료로 활용할 수 있습니다.</p>
 <p><a id="sec4"></a></p>
-<h2 id="4.-플레이어는-어디서-그만두는가">4. 플레이어는 어디서 그만두는가<a class="anchor-link" href="#4.-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EB%8A%94-%EC%96%B4%EB%94%94%EC%84%9C-%EA%B7%B8%EB%A7%8C%EB%91%90%EB%8A%94%EA%B0%80">¶</a></h2>
-<p>게임별 비율을 확인했으니, 이제 플레이 시간에 따라 평가가 어떻게 달라지는지 살펴봅니다. 먼저 리뷰를 작성할 때까지의 플레이 시간과 환불 여부를 비교하고, 그 차이를 검정합니다(4.1–4.3). 이어서 업적 달성률을 통해 리뷰 작성자 밖으로 분석 범위를 넓힙니다(4.4–4.6).</p>
-<h3 id="4.1-플레이-시간에-따라-부정-리뷰-비율은-어떻게-달라지는가?">4.1 플레이 시간에 따라 부정 리뷰 비율은 어떻게 달라지는가?<a class="anchor-link" href="#4.1-%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%8B%9C%EA%B0%84%EC%97%90-%EB%94%B0%EB%9D%BC-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0-%EB%B9%84%EC%9C%A8%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8B%AC%EB%9D%BC%EC%A7%80%EB%8A%94%EA%B0%80%3F">¶</a></h3>
-<p>플레이 시간은 짧은 쪽에 몰려 있고, 일부 리뷰어는 수천 시간 이상을 기록했습니다. 이런 분포를 한눈에 비교할 수 있도록 대략 로그 간격으로 구간을 나눈 뒤, 구간별 부정 리뷰 비율을 계산합니다.</p>
+<h2 id="4.-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EB%8A%94-%EC%96%B4%EB%94%94%EC%84%9C-%EA%B7%B8%EB%A7%8C%EB%91%90%EB%8A%94%EA%B0%80">4. 플레이어는 어디서 그만두는가<a class="anchor-link" href="#4.-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EB%8A%94-%EC%96%B4%EB%94%94%EC%84%9C-%EA%B7%B8%EB%A7%8C%EB%91%90%EB%8A%94%EA%B0%80">¶</a></h2><p>게임별 비율을 확인했으니, 이제 플레이 시간에 따라 평가가 어떻게 달라지는지 살펴봅니다.</p>
+<p>먼저 리뷰를 작성할 때까지의 플레이 시간과 환불 여부를 비교하고, 그 차이를 검정합니다(4.1–4.3). 이어서 업적 달성률을 통해 리뷰 작성자 밖으로 분석 범위를 넓힙니다(4.4–4.6).</p>
+<h3 id="4.1-%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%8B%9C%EA%B0%84%EC%97%90-%EB%94%B0%EB%9D%BC-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0-%EB%B9%84%EC%9C%A8%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8B%AC%EB%9D%BC%EC%A7%80%EB%8A%94%EA%B0%80?">4.1 플레이 시간에 따라 부정 리뷰 비율은 어떻게 달라지는가?<a class="anchor-link" href="#4.1-%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%8B%9C%EA%B0%84%EC%97%90-%EB%94%B0%EB%9D%BC-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0-%EB%B9%84%EC%9C%A8%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8B%AC%EB%9D%BC%EC%A7%80%EB%8A%94%EA%B0%80?">¶</a></h3><p>플레이 시간은 짧은 쪽에 몰려 있고, 일부 리뷰어는 수천 시간 이상을 기록했습니다. 이런 분포를 한눈에 비교할 수 있도록 대략 로그 간격으로 구간을 나눈 뒤, 구간별 부정 리뷰 비율을 계산합니다.</p>
 </div>
 </div>
 </div>
@@ -8737,9 +8770,9 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>두 그룹 모두 30분 미만으로 플레이한 뒤 작성한 리뷰에서 부정 비율이 가장 높습니다. 어려운 게임은 2시간을 넘겨 작성한 리뷰에서도 대조군보다 부정 비율이 높게 유지됩니다. 초반에 불만을 드러내는 이용자가 많다는 점과, 어려운 게임의 불만이 첫 두 시간에만 집중되지는 않는다는 점을 확인할 수 있습니다. 구체적으로 무엇이 불만인지는 5장의 리뷰 본문 분석에서 살펴봅니다.</p>
-<h3 id="4.2-환불한-사람들은-얼마나-플레이했는가?">4.2 환불한 사람들은 얼마나 플레이했는가?<a class="anchor-link" href="#4.2-%ED%99%98%EB%B6%88%ED%95%9C-%EC%82%AC%EB%9E%8C%EB%93%A4%EC%9D%80-%EC%96%BC%EB%A7%88%EB%82%98-%ED%94%8C%EB%A0%88%EC%9D%B4%ED%96%88%EB%8A%94%EA%B0%80%3F">¶</a></h3>
-<p>이번에는 <code>refunded</code> 필드에 환불한 것으로 표시된 리뷰어 약 190명의 플레이 시간과 추천 여부를 살펴봅니다.</p>
+<p>두 그룹 모두 30분 미만으로 플레이한 뒤 작성한 리뷰에서 부정 비율이 가장 높습니다. 어려운 게임은 2시간을 넘겨 작성한 리뷰에서도 대조군보다 부정 비율이 높게 유지됩니다.</p>
+<p>초반에 불만을 드러내는 이용자가 많다는 점과, 어려운 게임의 불만이 첫 두 시간에만 집중되지는 않는다는 점을 확인할 수 있습니다. 구체적으로 무엇이 불만인지는 5장의 리뷰 본문 분석에서 살펴봅니다.</p>
+<h3 id="4.2-%ED%99%98%EB%B6%88%ED%95%9C-%EC%82%AC%EB%9E%8C%EB%93%A4%EC%9D%80-%EC%96%BC%EB%A7%88%EB%82%98-%ED%94%8C%EB%A0%88%EC%9D%B4%ED%96%88%EB%8A%94%EA%B0%80?">4.2 환불한 사람들은 얼마나 플레이했는가?<a class="anchor-link" href="#4.2-%ED%99%98%EB%B6%88%ED%95%9C-%EC%82%AC%EB%9E%8C%EB%93%A4%EC%9D%80-%EC%96%BC%EB%A7%88%EB%82%98-%ED%94%8C%EB%A0%88%EC%9D%B4%ED%96%88%EB%8A%94%EA%B0%80?">¶</a></h3><p>이번에는 <code>refunded</code> 필드에 환불한 것으로 표시된 리뷰어 약 190명의 플레이 시간과 추천 여부를 살펴봅니다.</p>
 </div>
 </div>
 </div>
@@ -8811,10 +8844,11 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.3-관찰한-차이는-통계적으로-유의한가?">4.3 관찰한 차이는 통계적으로 유의한가?<a class="anchor-link" href="#4.3-%EA%B4%80%EC%B0%B0%ED%95%9C-%EC%B0%A8%EC%9D%B4%EB%8A%94-%ED%86%B5%EA%B3%84%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%9C%A0%EC%9D%98%ED%95%9C%EA%B0%80%3F">¶</a></h3>
-<p>4.1–4.2절의 결과를 바탕으로 네 가지 가설을 검정합니다. 검정마다 귀무가설 <span class="math">\(H_0\)</span>를 제시하고, 유의수준은 <span class="math">\(\alpha = 0.05\)</span>로 정합니다.</p>
-<p>이 절에서는 리뷰를 각각 독립된 표본으로 다룹니다. 그러나 같은 게임의 리뷰는 게임 특성과 이용자층을 공유하므로 서로 연관될 수 있습니다. 리뷰는 수만 개여도 분석에 포함된 게임은 16개입니다. 따라서 p값과 함께 비율의 차이도 살펴보겠습니다. 게임별로 묶인 자료의 특성을 반영하는 클러스터 강건 표준오차는 6.1절에서 사용합니다.</p>
-<p><strong>H1 — 환불.</strong> <span class="math">\(H_0\)</span>: 어려운 게임과 대조군에서 리뷰어의 환불 비율은 같다. 게임 그룹과 환불 여부가 모두 범주형 변수이므로 <strong>카이제곱 독립성 검정</strong>을 사용합니다(<a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy 문서</a>).</p>
+<h3 id="4.3-%EA%B4%80%EC%B0%B0%ED%95%9C-%EC%B0%A8%EC%9D%B4%EB%8A%94-%ED%86%B5%EA%B3%84%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%9C%A0%EC%9D%98%ED%95%9C%EA%B0%80?">4.3 관찰한 차이는 통계적으로 유의한가?<a class="anchor-link" href="#4.3-%EA%B4%80%EC%B0%B0%ED%95%9C-%EC%B0%A8%EC%9D%B4%EB%8A%94-%ED%86%B5%EA%B3%84%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%9C%A0%EC%9D%98%ED%95%9C%EA%B0%80?">¶</a></h3><p>4.1–4.2절의 결과를 바탕으로 네 가지 가설을 검정합니다. 검정마다 귀무가설 $H_0$를 제시하고, 유의수준은 $\alpha = 0.05$로 정합니다.</p>
+<p>이 절에서는 리뷰를 각각 독립된 표본으로 다룹니다. 그러나 같은 게임의 리뷰는 게임 특성과 이용자층을 공유하므로 서로 연관될 수 있습니다. 리뷰는 수만 개여도 분석에 포함된 게임은 16개입니다. 따라서 p값과 함께 비율의 차이도 살펴보겠습니다.</p>
+<p>게임별로 묶인 자료의 특성을 반영하는 클러스터 강건 표준오차는 6.1절에서 사용합니다.</p>
+<p><strong>H1 — 환불.</strong> $H_0$: 어려운 게임과 대조군에서 리뷰어의 환불 비율은 같다.</p>
+<p>게임 그룹과 환불 여부가 모두 범주형 변수이므로 <strong>카이제곱 독립성 검정</strong>을 사용합니다(<a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">SciPy 문서</a>).</p>
 </div>
 </div>
 </div>
@@ -8864,8 +8898,8 @@ chi2 = 27.9, dof = 1, p = 1.31e-07
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>귀무가설 <span class="math">\(H_0\)</span>는 기각됩니다. 어려운 게임 리뷰어의 환불 비율은 0.50%, 대조군은 0.14%로, 상대적으로는 약 3.7배 차이입니다. 두 비율의 차이는 0.36%p입니다. 즉, 통계적으로 유의한 차이가 있지만 두 그룹 모두 환불한 리뷰어 자체는 적습니다.</p>
-<p><strong>H2 — 초반 부정 리뷰.</strong> <span class="math">\(H_0\)</span>: 플레이 시간 2시간 이하에서 작성된 리뷰의 부정 비율은 어려운 게임과 대조군에서 같다.</p>
+<p>귀무가설 $H_0$는 기각됩니다. 어려운 게임 리뷰어의 환불 비율은 0.50%, 대조군은 0.14%로, 상대적으로는 약 3.7배 차이입니다. 두 비율의 차이는 0.36%p입니다. 즉, 통계적으로 유의한 차이가 있지만 두 그룹 모두 환불한 리뷰어 자체는 적습니다.</p>
+<p><strong>H2 — 초반 부정 리뷰.</strong> $H_0$: 플레이 시간 2시간 이하에서 작성된 리뷰의 부정 비율은 어려운 게임과 대조군에서 같다.</p>
 </div>
 </div>
 </div>
@@ -8913,7 +8947,7 @@ chi2 = 12.7, p = 3.71e-04
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>플레이 시간 2시간 이하에서 작성된 리뷰의 부정 비율은 어려운 게임 28.7%, 대조군 18.9%입니다. p값은 0.001보다 작아 두 그룹의 차이는 통계적으로 유의합니다.</p>
-<p><strong>H3 — 부정 리뷰 뒤의 추가 플레이.</strong> <span class="math">\(H_0\)</span>: 리뷰의 추천 여부와 리뷰 작성 후 추가 플레이가 관측되는지는 서로 독립이다. 어려운 게임 그룹 안에서 추천 리뷰와 부정 리뷰를 비교합니다.</p>
+<p><strong>H3 — 부정 리뷰 뒤의 추가 플레이.</strong> $H_0$: 리뷰의 추천 여부와 리뷰 작성 후 추가 플레이가 관측되는지는 서로 독립이다. 어려운 게임 그룹 안에서 추천 리뷰와 부정 리뷰를 비교합니다.</p>
 </div>
 </div>
 </div>
@@ -8960,8 +8994,10 @@ chi2 = 547.3, p = 4.80e-121
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>어려운 게임에서 리뷰 작성 후 수집 시점까지 추가 플레이가 없었던 비율은 부정 리뷰 작성자 46.6%, 추천 리뷰 작성자 25.8%입니다. 부정 리뷰를 쓴 쪽에서 추가 플레이가 없는 비율이 더 높습니다. 다만 최근에 리뷰를 쓴 사람은 다시 플레이할 시간도 짧았으므로, 이 지표는 수집 시점까지의 플레이 기록으로 해석합니다.</p>
-<p><strong>H4 — 환불자의 플레이 시간.</strong> <span class="math">\(H_0\)</span>: 환불한 리뷰어와 환불하지 않은 리뷰어의 리뷰 시점 플레이 시간 분포는 같다. 플레이 시간이 한쪽으로 크게 치우쳐 있어 <strong>Mann-Whitney U 검정</strong>을 사용하며, 환불한 쪽의 플레이 시간이 더 짧은지 단측검정으로 확인합니다.</p>
+<p>어려운 게임에서 리뷰 작성 후 수집 시점까지 추가 플레이가 없었던 비율은 부정 리뷰 작성자 46.6%, 추천 리뷰 작성자 25.8%입니다. 부정 리뷰를 쓴 쪽에서 추가 플레이가 없는 비율이 더 높습니다.</p>
+<p>다만 최근에 리뷰를 쓴 사람은 다시 플레이할 시간도 짧았으므로, 이 지표는 수집 시점까지의 플레이 기록으로 해석합니다.</p>
+<p><strong>H4 — 환불자의 플레이 시간.</strong> $H_0$: 환불한 리뷰어와 환불하지 않은 리뷰어의 리뷰 시점 플레이 시간 분포는 같다.</p>
+<p>플레이 시간이 한쪽으로 크게 치우쳐 있어 <strong>Mann-Whitney U 검정</strong>을 사용하며, 환불한 쪽의 플레이 시간이 더 짧은지 단측검정으로 확인합니다.</p>
 </div>
 </div>
 </div>
@@ -9004,11 +9040,12 @@ Mann-Whitney U = 426,208, p = 1.55e-104
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>리뷰 데이터에서는 어려운 게임의 환불 비율과 초반 부정 리뷰 비율이 대조군보다 높았습니다. 어려운 게임 안에서는 부정 리뷰 작성자에게서 추가 플레이가 없는 비율이 더 높았고, 전체 표본에서 환불자의 리뷰 시점 플레이 시간 중앙값은 0.76시간으로, 환불하지 않은 사람의 21시간보다 짧았습니다.</p>
+<p>리뷰 데이터에서는 어려운 게임의 환불 비율과 초반 부정 리뷰 비율이 대조군보다 높았습니다.</p>
+<p>어려운 게임 안에서는 부정 리뷰 작성자에게서 추가 플레이가 없는 비율이 더 높았고, 전체 표본에서 환불자의 리뷰 시점 플레이 시간 중앙값은 0.76시간으로, 환불하지 않은 사람의 21시간보다 짧았습니다.</p>
 <p>이 결과는 모두 <strong>리뷰를 작성한 사람들</strong>에 관한 것입니다. 리뷰를 쓰지 않은 이용자의 진행 상황도 살펴보기 위해, 이번에는 업적 달성률을 사용합니다.</p>
-<h3 id="4.4-게임별-업적-달성률은-어떻게-다른가?">4.4 게임별 업적 달성률은 어떻게 다른가?<a class="anchor-link" href="#4.4-%EA%B2%8C%EC%9E%84%EB%B3%84-%EC%97%85%EC%A0%81-%EB%8B%AC%EC%84%B1%EB%A5%A0%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8B%A4%EB%A5%B8%EA%B0%80%3F">¶</a></h3>
-<p>스팀은 각 업적의 전체 달성률을 제공합니다. 이를 달성률이 높은 순서로 정렬하면, 흔한 업적과 드문 업적 사이에 얼마나 큰 차이가 있는지 볼 수 있습니다. 여기서는 이 그래프를 <strong>상대 업적 달성률 곡선</strong>이라고 부릅니다.</p>
-<p>게임마다 업적 수가 다르므로 x축의 순위를 0~1로 맞추고, 각 업적의 달성률을 그 게임에서 가장 흔한 업적의 달성률로 나눕니다. 따라서 y축은 가장 흔한 업적을 100%로 놓았을 때의 상대 달성률입니다. x축은 플레이 시간이나 진행 순서가 아니며, 아래 그래프는 업적 달성률의 분포를 비교하는 데 사용합니다.</p>
+<h3 id="4.4-%EA%B2%8C%EC%9E%84%EB%B3%84-%EC%97%85%EC%A0%81-%EB%8B%AC%EC%84%B1%EB%A5%A0%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8B%A4%EB%A5%B8%EA%B0%80?">4.4 게임별 업적 달성률은 어떻게 다른가?<a class="anchor-link" href="#4.4-%EA%B2%8C%EC%9E%84%EB%B3%84-%EC%97%85%EC%A0%81-%EB%8B%AC%EC%84%B1%EB%A5%A0%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8B%A4%EB%A5%B8%EA%B0%80?">¶</a></h3><p>스팀은 각 업적의 전체 달성률을 제공합니다. 이를 달성률이 높은 순서로 정렬하면, 흔한 업적과 드문 업적 사이에 얼마나 큰 차이가 있는지 볼 수 있습니다. 여기서는 이 그래프를 <strong>상대 업적 달성률 곡선</strong>이라고 부릅니다.</p>
+<p>게임마다 업적 수가 다르므로 x축의 순위를 0~1로 맞추고, 각 업적의 달성률을 그 게임에서 가장 흔한 업적의 달성률로 나눕니다. 따라서 y축은 가장 흔한 업적을 100%로 놓았을 때의 상대 달성률입니다.</p>
+<p>x축은 플레이 시간이나 진행 순서가 아니며, 아래 그래프는 업적 달성률의 분포를 비교하는 데 사용합니다.</p>
 </div>
 </div>
 </div>
@@ -9234,7 +9271,9 @@ Mann-Whitney U = 426,208, p = 1.55e-104
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>median_retention</strong> 열은 각 게임의 업적 달성률 중앙값을 가장 높은 달성률로 나눈 값입니다. 가장 흔한 업적을 100%로 맞췄을 때, 업적 달성률의 중앙값이 어느 수준인지를 나타냅니다.</p>
-<p><em>Jump King</em>과 <em>Super Meat Boy</em>는 이 값이 낮습니다. 가장 흔한 업적과 나머지 업적의 달성률 차이가 큰 편입니다. 반면 <em>Dark Souls III</em>, <em>Elden Ring</em>, <em>Lies of P</em>는 상대적으로 높고, 대조군인 <em>Unpacking</em>도 높은 쪽에 있습니다. <em>Stardew Valley</em>는 대조군이지만 낮은 편입니다. 이처럼 곡선은 난이도뿐 아니라 메인 스토리, 수집, 장기 목표 등 업적의 구성에도 영향을 받습니다.</p>
+<p><em>Jump King</em>과 <em>Super Meat Boy</em>는 이 값이 낮습니다. 가장 흔한 업적과 나머지 업적의 달성률 차이가 큰 편입니다.</p>
+<p>반면 <em>Dark Souls III</em>, <em>Elden Ring</em>, <em>Lies of P</em>는 상대적으로 높고, 대조군인 <em>Unpacking</em>도 높은 쪽에 있습니다. <em>Stardew Valley</em>는 대조군이지만 낮은 편입니다.</p>
+<p>이처럼 곡선은 난이도뿐 아니라 메인 스토리, 수집, 장기 목표 등 업적의 구성에도 영향을 받습니다.</p>
 <p><em>Undertale</em>은 스팀 업적이 없고, <em>Getting Over It</em>은 업적이 3개뿐이어서 이 비교에서는 제외했습니다.</p>
 <p>다음으로 어려운 게임의 <code>median_retention</code>이 대조군보다 낮은지 <strong>Mann-Whitney U 검정</strong>으로 비교합니다. 게임 14개의 값을 순위로 비교하는 비모수 검정입니다.</p>
 </div>
@@ -9280,7 +9319,8 @@ Mann-Whitney U = 11.0, one-sided p = 0.228
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>어려운 게임과 대조군의 <code>median_retention</code> 중앙값은 각각 0.30과 0.33입니다. 단측 p값은 0.228로, 유의수준 0.05에서 두 그룹의 차이는 유의하지 않습니다.</p>
-<p>그룹별 차이보다 개별 게임의 차이가 눈에 띕니다. 정밀 플랫포머는 상대 달성률이 낮지만, 일부 소울라이크는 대조군과 비슷하거나 높습니다. 다만 대조군이 3개뿐이고 업적 구성도 게임마다 달라, 이 결과만으로 난이도와 달성률의 관계를 정리하기는 어렵습니다. 다음 절에서는 업적의 종류와 진행 순서를 구분해 더 구체적으로 비교합니다.</p>
+<p>그룹별 차이보다 개별 게임의 차이가 눈에 띕니다. 정밀 플랫포머는 상대 달성률이 낮지만, 일부 소울라이크는 대조군과 비슷하거나 높습니다. 다만 대조군이 3개뿐이고 업적 구성도 게임마다 달라, 이 결과만으로 난이도와 달성률의 관계를 정리하기는 어렵습니다.</p>
+<p>다음 절에서는 업적의 종류와 진행 순서를 구분해 더 구체적으로 비교합니다.</p>
 </div>
 </div>
 </div>
@@ -9291,9 +9331,11 @@ Mann-Whitney U = 11.0, one-sided p = 0.228
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.5-업적-달성률은-어느-보스에서-가장-크게-떨어지는가?">4.5 업적 달성률은 어느 보스에서 가장 크게 떨어지는가?<a class="anchor-link" href="#4.5-%EC%97%85%EC%A0%81-%EB%8B%AC%EC%84%B1%EB%A5%A0%EC%9D%80-%EC%96%B4%EB%8A%90-%EB%B3%B4%EC%8A%A4%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%ED%81%AC%EA%B2%8C-%EB%96%A8%EC%96%B4%EC%A7%80%EB%8A%94%EA%B0%80%3F">¶</a></h3>
-<p>달성률만으로는 각 업적이 어떤 보스나 챕터에 해당하는지 알기 어렵습니다. 이를 확인하려면 업적 이름과 설명이 필요합니다. 달성률 API는 <code>ACH05</code> 같은 내부 코드만 제공하고, Valve의 스키마 API에는 API 키가 필요합니다. 대신 공개 업적 페이지(<code>steamcommunity.com/achievements/&lt;appid&gt;?l=english</code>)에 포함된 JSON에서 숨겨진 업적을 포함한 이름과 설명을 가져왔습니다. <code>collect.py --achievement-names</code>를 실행하면 이 정보가 <code>achievement_names.csv</code>에 저장됩니다.</p>
-<p>모든 업적을 한꺼번에 비교하면 메인 스토리 진행과 반지 수집, 보스 무피격 처치 같은 선택 목표가 섞입니다. 이번에는 게임별로 <strong>메인 스토리의 주요 지점에 해당하는 업적을 골라 진행 순서대로</strong> 배치합니다. 그리고 앞 단계와 다음 단계의 달성률 차이가 가장 큰 구간을 이 튜토리얼에서 &quot;벽&quot;이라고 부릅니다.</p>
+<h3 id="4.5-%EC%97%85%EC%A0%81-%EB%8B%AC%EC%84%B1%EB%A5%A0%EC%9D%80-%EC%96%B4%EB%8A%90-%EB%B3%B4%EC%8A%A4%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%ED%81%AC%EA%B2%8C-%EB%96%A8%EC%96%B4%EC%A7%80%EB%8A%94%EA%B0%80?">4.5 업적 달성률은 어느 보스에서 가장 크게 떨어지는가?<a class="anchor-link" href="#4.5-%EC%97%85%EC%A0%81-%EB%8B%AC%EC%84%B1%EB%A5%A0%EC%9D%80-%EC%96%B4%EB%8A%90-%EB%B3%B4%EC%8A%A4%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%ED%81%AC%EA%B2%8C-%EB%96%A8%EC%96%B4%EC%A7%80%EB%8A%94%EA%B0%80?">¶</a></h3><p>달성률만으로는 각 업적이 어떤 보스나 챕터에 해당하는지 알기 어렵습니다. 이를 확인하려면 업적 이름과 설명이 필요합니다. 달성률 API는 <code>ACH05</code> 같은 내부 코드만 제공하고, Valve의 스키마 API에는 API 키가 필요합니다.</p>
+<p>대신 공개 업적 페이지(<code>steamcommunity.com/achievements/&lt;appid&gt;?l=english</code>)에 포함된 JSON에서 숨겨진 업적을 포함한 이름과 설명을 가져왔습니다.</p>
+<p><code>collect.py --achievement-names</code>를 실행하면 이 정보가 <code>achievement_names.csv</code>에 저장됩니다.</p>
+<p>모든 업적을 한꺼번에 비교하면 메인 스토리 진행과 반지 수집, 보스 무피격 처치 같은 선택 목표가 섞입니다. 이번에는 게임별로 <strong>메인 스토리의 주요 지점에 해당하는 업적을 골라 진행 순서대로</strong> 배치합니다.</p>
+<p>그리고 앞 단계와 다음 단계의 달성률 차이가 가장 큰 구간을 이 튜토리얼에서 "벽"이라고 부릅니다.</p>
 <p>이 차이는 앞선 지점에 비해 다음 업적의 달성률이 얼마나 낮은지 보여 줍니다. 아직 플레이 중인 사람과 중간에 그만둔 사람을 구분하지는 못하므로, 보스가 이탈을 일으켰다는 뜻으로 해석하지는 않습니다. 비교를 위해 대조군의 <em>Portal 2</em>도 함께 살펴봅니다.</p>
 </div>
 </div>
@@ -9489,7 +9531,8 @@ Mann-Whitney U = 11.0, one-sided p = 0.228
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>표에는 게임마다 업적 달성률이 가장 크게 떨어진 구간을 하나씩 정리했습니다. <code>before</code>는 앞선 업적의 달성률, <code>percent</code>는 다음 업적의 달성률입니다. <code>share_of_total_drop</code>은 첫 업적과 마지막 업적 사이의 달성률 차이에서 해당 구간이 차지하는 비중입니다.</p>
+<p>표에는 게임마다 업적 달성률이 가장 크게 떨어진 구간을 하나씩 정리했습니다. <code>before</code>는 앞선 업적의 달성률, <code>percent</code>는 다음 업적의 달성률입니다.</p>
+<p><code>share_of_total_drop</code>은 첫 업적과 마지막 업적 사이의 달성률 차이에서 해당 구간이 차지하는 비중입니다.</p>
 <p>다음 그래프에서는 선택한 업적들을 진행 순서에 따라 나열합니다. 빨간 막대는 바로 앞 업적과 비교했을 때 달성률 차이가 가장 큰 지점을 나타냅니다.</p>
 </div>
 </div>
@@ -9564,10 +9607,12 @@ Mann-Whitney U = 11.0, one-sided p = 0.228
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.6-주요-목표를-달성한-사람이-많으면-평가도-좋을까?">4.6 주요 목표를 달성한 사람이 많으면 평가도 좋을까?<a class="anchor-link" href="#4.6-%EC%A3%BC%EC%9A%94-%EB%AA%A9%ED%91%9C%EB%A5%BC-%EB%8B%AC%EC%84%B1%ED%95%9C-%EC%82%AC%EB%9E%8C%EC%9D%B4-%EB%A7%8E%EC%9C%BC%EB%A9%B4-%ED%8F%89%EA%B0%80%EB%8F%84-%EC%A2%8B%EC%9D%84%EA%B9%8C%3F">¶</a></h3>
-<p>앞에서는 게임 후반의 업적일수록 달성률이 낮아지는 모습을 보았습니다. 그렇다면 마지막까지 진행한 사람이 적은 게임은 평가도 낮을까요? 게임마다 <strong>엔딩 또는 주요 목표에 해당하는 업적의 달성률</strong>을 골라, <strong>전체 기간의 긍정 리뷰 비율</strong>과 비교합니다.</p>
-<p>게임별로 고른 업적은 아래 코드의 <code>FINAL_ACHIEVEMENT</code>에 정리했습니다. 최종 보스 처치, 정상 도달, 마지막 집 정리처럼 주요 진행 목표를 나타내는 업적을 사용합니다. <em>Stardew Valley</em>처럼 명확한 엔딩이 없는 게임은 회관 복구 업적을 쓰고, 엔딩이 여러 개인 <em>Dark Souls III</em>와 <em>Elden Ring</em>은 가장 많이 달성된 엔딩 업적 하나를 사용합니다. 따라서 이 지표에는 모든 플레이 경로나 엔딩 달성자가 포함되지는 않습니다.</p>
-<p>게임마다 업적의 기준도 다르므로, 선택한 업적의 달성률을 그 게임에서 가장 흔한 업적의 달성률로 나눕니다. 이 값을 여기서는 <strong>보정 달성률</strong>로 부릅니다. 실제로 게임을 시작한 사람 중 몇 명이 완주했는지를 직접 측정한 값은 아니지만, 게임별 진행 정도를 비교하는 지표로 사용합니다.</p>
+<h3 id="4.6-%EC%A3%BC%EC%9A%94-%EB%AA%A9%ED%91%9C%EB%A5%BC-%EB%8B%AC%EC%84%B1%ED%95%9C-%EC%82%AC%EB%9E%8C%EC%9D%B4-%EB%A7%8E%EC%9C%BC%EB%A9%B4-%ED%8F%89%EA%B0%80%EB%8F%84-%EC%A2%8B%EC%9D%84%EA%B9%8C?">4.6 주요 목표를 달성한 사람이 많으면 평가도 좋을까?<a class="anchor-link" href="#4.6-%EC%A3%BC%EC%9A%94-%EB%AA%A9%ED%91%9C%EB%A5%BC-%EB%8B%AC%EC%84%B1%ED%95%9C-%EC%82%AC%EB%9E%8C%EC%9D%B4-%EB%A7%8E%EC%9C%BC%EB%A9%B4-%ED%8F%89%EA%B0%80%EB%8F%84-%EC%A2%8B%EC%9D%84%EA%B9%8C?">¶</a></h3><p>앞에서는 게임 후반의 업적일수록 달성률이 낮아지는 모습을 보았습니다. 그렇다면 마지막까지 진행한 사람이 적은 게임은 평가도 낮을까요? 게임마다 <strong>엔딩 또는 주요 목표에 해당하는 업적의 달성률</strong>을 골라, <strong>전체 기간의 긍정 리뷰 비율</strong>과 비교합니다.</p>
+<p>게임별로 고른 업적은 아래 코드의 <code>FINAL_ACHIEVEMENT</code>에 정리했습니다. 최종 보스 처치, 정상 도달, 마지막 집 정리처럼 주요 진행 목표를 나타내는 업적을 사용합니다.</p>
+<p><em>Stardew Valley</em>처럼 명확한 엔딩이 없는 게임은 회관 복구 업적을 쓰고, 엔딩이 여러 개인 <em>Dark Souls III</em>와 <em>Elden Ring</em>은 가장 많이 달성된 엔딩 업적 하나를 사용합니다.</p>
+<p>따라서 이 지표에는 모든 플레이 경로나 엔딩 달성자가 포함되지는 않습니다.</p>
+<p>게임마다 업적의 기준도 다르므로, 선택한 업적의 달성률을 그 게임에서 가장 흔한 업적의 달성률로 나눕니다. 이 값을 여기서는 <strong>보정 달성률</strong>로 부릅니다.</p>
+<p>실제로 게임을 시작한 사람 중 몇 명이 완주했는지를 직접 측정한 값은 아니지만, 게임별 진행 정도를 비교하는 지표로 사용합니다.</p>
 <p><em>Undertale</em>은 업적이 없고, <em>Getting Over It</em>은 가장 흔한 업적이 곧 엔딩 업적이어서 제외합니다. 비교 대상은 총 <strong>14개 게임</strong>입니다. 두 지표의 순위가 함께 높아지는지 확인하기 위해 Spearman 순위 상관계수를 계산합니다.</p>
 </div>
 </div>
@@ -9777,9 +9822,9 @@ Mann-Whitney U = 11.0, one-sided p = 0.228
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="sec5"></a></p>
-<h2 id="5.-플레이어는-왜-그만두는가">5. 플레이어는 왜 그만두는가<a class="anchor-link" href="#5.-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EB%8A%94-%EC%99%9C-%EA%B7%B8%EB%A7%8C%EB%91%90%EB%8A%94%EA%B0%80">¶</a></h2>
-<h3 id="5.1-부정-리뷰는-무엇을-이야기하는가?-토픽-모델링">5.1 부정 리뷰는 무엇을 이야기하는가? 토픽 모델링<a class="anchor-link" href="#5.1-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%84-%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EB%8A%94%EA%B0%80%3F-%ED%86%A0%ED%94%BD-%EB%AA%A8%EB%8D%B8%EB%A7%81">¶</a></h3>
-<p>플레이어가 직접 남긴 글에서 불만의 내용을 찾아보겠습니다. 먼저 부정 리뷰에 반복해서 등장하는 주제를 파악하기 위해 TF-IDF로 표현한 텍스트에 **비음수 행렬 분해(NMF)**를 적용합니다(<a href="https://scikit-learn.org/stable/modules/decomposition.html#nmf">scikit-learn 가이드</a>). NMF는 리뷰와 단어의 관계를 몇 개의 주제, 즉 토픽으로 요약합니다. 각 토픽에는 자주 함께 나타나는 단어들이 높은 가중치를 갖고, 리뷰 하나에는 여러 토픽이 섞여 있을 수 있습니다.</p>
+<h2 id="5.-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EB%8A%94-%EC%99%9C-%EA%B7%B8%EB%A7%8C%EB%91%90%EB%8A%94%EA%B0%80">5. 플레이어는 왜 그만두는가<a class="anchor-link" href="#5.-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EB%8A%94-%EC%99%9C-%EA%B7%B8%EB%A7%8C%EB%91%90%EB%8A%94%EA%B0%80">¶</a></h2><h3 id="5.1-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%84-%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EB%8A%94%EA%B0%80?-%ED%86%A0%ED%94%BD-%EB%AA%A8%EB%8D%B8%EB%A7%81">5.1 부정 리뷰는 무엇을 이야기하는가? 토픽 모델링<a class="anchor-link" href="#5.1-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%84-%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EB%8A%94%EA%B0%80?-%ED%86%A0%ED%94%BD-%EB%AA%A8%EB%8D%B8%EB%A7%81">¶</a></h3><p>플레이어가 직접 남긴 글에서 불만의 내용을 찾아보겠습니다.</p>
+<p>먼저 부정 리뷰에 반복해서 등장하는 주제를 파악하기 위해 TF-IDF로 표현한 텍스트에 **비음수 행렬 분해(NMF)**를 적용합니다(<a href="https://scikit-learn.org/stable/modules/decomposition.html#nmf">scikit-learn 가이드</a>). NMF는 리뷰와 단어의 관계를 몇 개의 주제, 즉 토픽으로 요약합니다.</p>
+<p>각 토픽에는 자주 함께 나타나는 단어들이 높은 가중치를 갖고, 리뷰 하나에는 여러 토픽이 섞여 있을 수 있습니다.</p>
 <p>주제를 구분하기 쉽도록 분석 대상을 다음과 같이 정리합니다.</p>
 <ul>
 <li><strong>8단어 이상인 부정 리뷰</strong>만 사용합니다. 한두 단어로 된 평가는 어떤 내용을 이야기하는지 파악하기 어렵기 때문입니다.</li>
@@ -9849,7 +9894,8 @@ Topic 6: ai, support, generative, use, dlc, art, neowiz, gen, recommend, negativ
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>각 토픽의 상위 단어와 실제 리뷰를 함께 읽고 주제 이름을 붙입니다. 같은 단어도 문맥에 따라 뜻이 달라지므로, 상위 단어만 보고 이름을 정하기보다 <code>neg[neg.topic == k].review.sample(5)</code>로 예시를 확인하는 편이 좋습니다. 아래 코드는 리뷰마다 가중치가 가장 큰 토픽 하나를 대표 주제로 지정한 뒤, 두 그룹의 주제 비중을 비교합니다.</p>
+<p>각 토픽의 상위 단어와 실제 리뷰를 함께 읽고 주제 이름을 붙입니다. 같은 단어도 문맥에 따라 뜻이 달라지므로, 상위 단어만 보고 이름을 정하기보다 <code>neg[neg.topic == k].review.sample(5)</code>로 예시를 확인하는 편이 좋습니다.</p>
+<p>아래 코드는 리뷰마다 가중치가 가장 큰 토픽 하나를 대표 주제로 지정한 뒤, 두 그룹의 주제 비중을 비교합니다.</p>
 </div>
 </div>
 </div>
@@ -9928,11 +9974,13 @@ Topic 6: ai, support, generative, use, dlc, art, neowiz, gen, recommend, negativ
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>두 그룹은 부정 리뷰에서 다루는 주제부터 다릅니다. 어려운 게임에서는 적, 보스, 공격, 레벨 디자인을 다루는 <strong>전투·보스 설계</strong> 토픽이 거의 절반을 차지합니다. 대조군에서는 <strong>가격 대비 분량</strong> 토픽이 약 절반으로, 주로 <em>Unpacking</em>의 가격과 짧은 플레이 분량을 이야기합니다.</p>
-<p>게임의 난이도와 직접 관련이 없는 <strong>개발사·AI 논란</strong> 토픽도 나타납니다. 여기에 속한 예시 리뷰들은 개발사의 생성형 AI 사용이나 채용 공고를 비판합니다. 부정 평가의 이유를 이해하려면 조작이나 전투뿐 아니라 개발사에 대한 반응도 함께 읽어야 한다는 점을 보여 줍니다.</p>
-<h3 id="5.2-2시간-전후로-불만의-내용이-달라질까?">5.2 2시간 전후로 불만의 내용이 달라질까?<a class="anchor-link" href="#5.2-2%EC%8B%9C%EA%B0%84-%EC%A0%84%ED%9B%84%EB%A1%9C-%EB%B6%88%EB%A7%8C%EC%9D%98-%EB%82%B4%EC%9A%A9%EC%9D%B4-%EB%8B%AC%EB%9D%BC%EC%A7%88%EA%B9%8C%3F">¶</a></h3>
-<p>어려운 게임의 부정 리뷰에는 전투와 보스 이야기가 많았습니다. 그렇다면 이런 불만은 플레이 초반부터 나타날까요, 아니면 어느 정도 진행한 뒤에 늘어날까요? 앞에서 사용한 2시간 기준으로 리뷰를 나누고, 내용의 차이를 비교합니다.</p>
-<p>앞 절과 같은 8단어 이상인 부정 리뷰를 대상으로, 난이도, 조작, 성능, 가격·분량, 지루함의 다섯 범주를 키워드로 정의합니다. 토픽 모델이 찾아낸 주제를 그대로 쓰는 대신, 각 리뷰에 해당 단어가 들어 있는지를 같은 규칙으로 셉니다. 한 리뷰가 여러 범주에 동시에 포함될 수 있으며, 여기서 세는 값은 <strong>관련 키워드의 언급률</strong>입니다.</p>
+<p>두 그룹은 부정 리뷰에서 다루는 주제부터 다릅니다. 어려운 게임에서는 적, 보스, 공격, 레벨 디자인을 다루는 <strong>전투·보스 설계</strong> 토픽이 거의 절반을 차지합니다.</p>
+<p>대조군에서는 <strong>가격 대비 분량</strong> 토픽이 약 절반으로, 주로 <em>Unpacking</em>의 가격과 짧은 플레이 분량을 이야기합니다.</p>
+<p>게임의 난이도와 직접 관련이 없는 <strong>개발사·AI 논란</strong> 토픽도 나타납니다. 여기에 속한 예시 리뷰들은 개발사의 생성형 AI 사용이나 채용 공고를 비판합니다.</p>
+<p>부정 평가의 이유를 이해하려면 조작이나 전투뿐 아니라 개발사에 대한 반응도 함께 읽어야 한다는 점을 보여 줍니다.</p>
+<h3 id="5.2-2%EC%8B%9C%EA%B0%84-%EC%A0%84%ED%9B%84%EB%A1%9C-%EB%B6%88%EB%A7%8C%EC%9D%98-%EB%82%B4%EC%9A%A9%EC%9D%B4-%EB%8B%AC%EB%9D%BC%EC%A7%88%EA%B9%8C?">5.2 2시간 전후로 불만의 내용이 달라질까?<a class="anchor-link" href="#5.2-2%EC%8B%9C%EA%B0%84-%EC%A0%84%ED%9B%84%EB%A1%9C-%EB%B6%88%EB%A7%8C%EC%9D%98-%EB%82%B4%EC%9A%A9%EC%9D%B4-%EB%8B%AC%EB%9D%BC%EC%A7%88%EA%B9%8C?">¶</a></h3><p>어려운 게임의 부정 리뷰에는 전투와 보스 이야기가 많았습니다. 그렇다면 이런 불만은 플레이 초반부터 나타날까요, 아니면 어느 정도 진행한 뒤에 늘어날까요? 앞에서 사용한 2시간 기준으로 리뷰를 나누고, 내용의 차이를 비교합니다.</p>
+<p>앞 절과 같은 8단어 이상인 부정 리뷰를 대상으로, 난이도, 조작, 성능, 가격·분량, 지루함의 다섯 범주를 키워드로 정의합니다. 토픽 모델이 찾아낸 주제를 그대로 쓰는 대신, 각 리뷰에 해당 단어가 들어 있는지를 같은 규칙으로 셉니다.</p>
+<p>한 리뷰가 여러 범주에 동시에 포함될 수 있으며, 여기서 세는 값은 <strong>관련 키워드의 언급률</strong>입니다.</p>
 </div>
 </div>
 </div>
@@ -10041,7 +10089,8 @@ Topic 6: ai, support, generative, use, dlc, art, neowiz, gen, recommend, negativ
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>H5 — 난이도 불만은 언제 나오는가?</strong> 처음에는 어려운 게임에 적응하기 힘들어 초반부터 난이도 불만이 많을 것으로 예상했습니다. 이를 확인하기 위해, 어려운 게임의 부정 리뷰에서 난이도 관련 키워드의 언급률을 비교합니다. 귀무가설 <span class="math">\(H_0\)</span>는 <strong>플레이 시간이 2시간 이하인 리뷰와 2시간을 넘긴 리뷰의 언급률이 같다</strong>는 것입니다.</p>
+<p><strong>H5 — 난이도 불만은 언제 나오는가?</strong> 처음에는 어려운 게임에 적응하기 힘들어 초반부터 난이도 불만이 많을 것으로 예상했습니다. 이를 확인하기 위해, 어려운 게임의 부정 리뷰에서 난이도 관련 키워드의 언급률을 비교합니다.</p>
+<p>귀무가설 $H_0$는 <strong>플레이 시간이 2시간 이하인 리뷰와 2시간을 넘긴 리뷰의 언급률이 같다</strong>는 것입니다.</p>
 </div>
 </div>
 </div>
@@ -10085,8 +10134,10 @@ Topic 6: ai, support, generative, use, dlc, art, neowiz, gen, recommend, negativ
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>결과는 예상과 반대였습니다. 어려운 게임의 부정 리뷰에서 **난이도 관련 키워드의 언급률은 2시간 이하일 때 20.8%, 2시간을 넘겼을 때 32.8%**였습니다(p &lt; 0.001). 반면 조작 관련 키워드는 각각 21.1%와 19.0%로 비슷했고, 통계적으로 유의한 차이는 없었습니다(p = 0.411).</p>
-<p>즉, 초반에 적응하지 못한 사람만 난이도를 이야기하는 것은 아닙니다. 2시간을 넘겨 플레이한 사람의 부정 리뷰에서 난이도 관련 표현이 더 자주 나왔고, 조작 문제는 두 구간 모두에서 꾸준히 언급됐습니다. 게임을 오래 할수록 불만의 내용도 달라지는지 확인하기 위해, 다음 절에서는 플레이 시간을 더 세분화해 보겠습니다.</p>
+<p>결과는 예상과 반대였습니다.</p>
+<p>어려운 게임의 부정 리뷰에서 **난이도 관련 키워드의 언급률은 2시간 이하일 때 20.8%, 2시간을 넘겼을 때 32.8%**였습니다(p &lt; 0.001). 반면 조작 관련 키워드는 각각 21.1%와 19.0%로 비슷했고, 통계적으로 유의한 차이는 없었습니다(p = 0.411).</p>
+<p>즉, 초반에 적응하지 못한 사람만 난이도를 이야기하는 것은 아닙니다. 2시간을 넘겨 플레이한 사람의 부정 리뷰에서 난이도 관련 표현이 더 자주 나왔고, 조작 문제는 두 구간 모두에서 꾸준히 언급됐습니다.</p>
+<p>게임을 오래 할수록 불만의 내용도 달라지는지 확인하기 위해, 다음 절에서는 플레이 시간을 더 세분화해 보겠습니다.</p>
 </div>
 </div>
 </div>
@@ -10097,8 +10148,7 @@ Topic 6: ai, support, generative, use, dlc, art, neowiz, gen, recommend, negativ
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="5.3-50시간-넘게-플레이하고도-추천하지-않는-이유">5.3 50시간 넘게 플레이하고도 추천하지 않는 이유<a class="anchor-link" href="#5.3-50%EC%8B%9C%EA%B0%84-%EB%84%98%EA%B2%8C-%ED%94%8C%EB%A0%88%EC%9D%B4%ED%95%98%EA%B3%A0%EB%8F%84-%EC%B6%94%EC%B2%9C%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%9C%A0">¶</a></h3>
-<p>2시간 이후의 리뷰에서 난이도 언급이 더 많다면, 수십 시간 이상 플레이한 사람은 어떤 점을 비판할까요? 짧게 플레이하고 남긴 부정 리뷰와 오래 플레이한 뒤의 부정 리뷰를 비교해 보겠습니다.</p>
+<h3 id="5.3-50%EC%8B%9C%EA%B0%84-%EB%84%98%EA%B2%8C-%ED%94%8C%EB%A0%88%EC%9D%B4%ED%95%98%EA%B3%A0%EB%8F%84-%EC%B6%94%EC%B2%9C%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%9C%A0">5.3 50시간 넘게 플레이하고도 추천하지 않는 이유<a class="anchor-link" href="#5.3-50%EC%8B%9C%EA%B0%84-%EB%84%98%EA%B2%8C-%ED%94%8C%EB%A0%88%EC%9D%B4%ED%95%98%EA%B3%A0%EB%8F%84-%EC%B6%94%EC%B2%9C%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%9C%A0">¶</a></h3><p>2시간 이후의 리뷰에서 난이도 언급이 더 많다면, 수십 시간 이상 플레이한 사람은 어떤 점을 비판할까요? 짧게 플레이하고 남긴 부정 리뷰와 오래 플레이한 뒤의 부정 리뷰를 비교해 보겠습니다.</p>
 <p>부정 리뷰 작성 시점의 플레이 시간은 중앙값이 약 7시간이고, 상위 10%의 경계는 약 58시간입니다. 긴 시간까지 이어지는 분포를 비교하기 위해 다음 세 구간으로 나눕니다.</p>
 <ul>
 <li><strong>초반:</strong> 2시간 이하</li>
@@ -10274,9 +10324,12 @@ Topic 6: ai, support, generative, use, dlc, art, neowiz, gen, recommend, negativ
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>장시간 플레이 후 작성한 부정 리뷰는 초반 리뷰보다 <strong>길이가 거의 두 배</strong>입니다. 단어 수 중앙값이 초반에는 12개, 장시간 구간에서는 22개였습니다. 또한 장시간 구간에서 리뷰 작성 후 추가 플레이가 관측되지 않은 비율은 약 38%로, 초반의 약 66%보다 낮았습니다. 오래 플레이한 사람의 비추천이 곧 플레이 중단으로 이어지는 것은 아닙니다.</p>
+<p>장시간 플레이 후 작성한 부정 리뷰는 초반 리뷰보다 <strong>길이가 거의 두 배</strong>입니다. 단어 수 중앙값이 초반에는 12개, 장시간 구간에서는 22개였습니다.</p>
+<p>또한 장시간 구간에서 리뷰 작성 후 추가 플레이가 관측되지 않은 비율은 약 38%로, 초반의 약 66%보다 낮았습니다. 오래 플레이한 사람의 비추천이 곧 플레이 중단으로 이어지는 것은 아닙니다.</p>
 <p>이런 리뷰가 많은 게임은 <em>Nioh 2</em>, <em>Dark Souls III</em>, <em>Lies of P</em> 같은 소울라이크입니다. <em>Elden Ring</em>에서는 수집한 부정 리뷰의 거의 절반이 50시간을 넘겨 플레이한 사람에게서 나왔습니다.</p>
-<p>다음으로 두 구간의 리뷰에 자주 나오는 단어를 비교합니다. 단어마다 **로그 비율비(log rate ratio)**를 계산하는데, 장시간 리뷰에서 그 단어가 나온 비율을 초반 리뷰의 비율로 나눈 뒤 로그를 취한 값입니다. 드물게 나온 단어가 지나치게 큰 값을 갖지 않도록 각 단어의 리뷰 수에 1을 더합니다. 값이 양수이면 장시간 리뷰에서, 음수이면 초반 리뷰에서 상대적으로 자주 쓰인 단어입니다. 이 비교는 <a href="https://doi.org/10.1093/pan/mpn018">Monroe, Colaresi &amp; Quinn (2008)</a>의 어휘 비교 방법인 &quot;fightin&#39; words&quot;에서 아이디어를 얻어 단순화한 것입니다.</p>
+<p>다음으로 두 구간의 리뷰에 자주 나오는 단어를 비교합니다. 단어마다 **로그 비율비(log rate ratio)**를 계산하는데, 장시간 리뷰에서 그 단어가 나온 비율을 초반 리뷰의 비율로 나눈 뒤 로그를 취한 값입니다.</p>
+<p>드물게 나온 단어가 지나치게 큰 값을 갖지 않도록 각 단어의 리뷰 수에 1을 더합니다. 값이 양수이면 장시간 리뷰에서, 음수이면 초반 리뷰에서 상대적으로 자주 쓰인 단어입니다.</p>
+<p>이 비교는 <a href="https://doi.org/10.1093/pan/mpn018">Monroe, Colaresi &amp; Quinn (2008)</a>의 어휘 비교 방법인 "fightin' words"에서 아이디어를 얻어 단순화한 것입니다.</p>
 </div>
 </div>
 </div>
@@ -10469,9 +10522,12 @@ Topic 6: ai, support, generative, use, dlc, art, neowiz, gen, recommend, negativ
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>장시간 플레이한 사람의 부정 리뷰에서는 <strong>밸런스와 빌드</strong>, <strong>엔드게임과 멀티플레이</strong>, <strong>속편과 개발사</strong>가 초반 리뷰보다 약 3~8배 자주 언급됩니다. 카이제곱 검정에서도 이 차이가 나타납니다. 난이도와 지루함에 관한 언급도 더 많지만, <strong>조작</strong>과 <strong>가격·분량</strong>은 두 구간에서 비슷합니다.</p>
-<p>장시간 플레이한 사람의 리뷰는 길이도 약 두 배여서 키워드가 포함될 가능성이 더 큽니다. 리뷰 길이를 따로 보정하지 않았으므로 이 점을 함께 고려해야 합니다. 그래도 모든 범주의 비율이 똑같이 높아지는 것은 아닙니다. 초반의 조작 경험을 개선하는 일과 오래 즐긴 사람을 위한 밸런스·후반 콘텐츠를 관리하는 일을 나누어 살펴볼 만합니다.</p>
-<p>키워드만으로 놓치는 내용도 있으니, 장시간 부정 리뷰 중 &quot;도움이 됨&quot; 투표를 많이 받은 글을 직접 읽어봅니다. 아래에는 지역별 가격 인상, 클라우드 저장 미지원, 개발사의 생성형 AI 사용에 관한 글도 있습니다. 오래 플레이한 사람의 비추천에는 게임 내용뿐 아니라 서비스와 개발사에 대한 평가도 담겨 있습니다.</p>
+<p>장시간 플레이한 사람의 부정 리뷰에서는 <strong>밸런스와 빌드</strong>, <strong>엔드게임과 멀티플레이</strong>, <strong>속편과 개발사</strong>가 초반 리뷰보다 약 3~8배 자주 언급됩니다. 카이제곱 검정에서도 이 차이가 나타납니다.</p>
+<p>난이도와 지루함에 관한 언급도 더 많지만, <strong>조작</strong>과 <strong>가격·분량</strong>은 두 구간에서 비슷합니다.</p>
+<p>장시간 플레이한 사람의 리뷰는 길이도 약 두 배여서 키워드가 포함될 가능성이 더 큽니다. 리뷰 길이를 따로 보정하지 않았으므로 이 점을 함께 고려해야 합니다. 그래도 모든 범주의 비율이 똑같이 높아지는 것은 아닙니다.</p>
+<p>초반의 조작 경험을 개선하는 일과 오래 즐긴 사람을 위한 밸런스·후반 콘텐츠를 관리하는 일을 나누어 살펴볼 만합니다.</p>
+<p>키워드만으로 놓치는 내용도 있으니, 장시간 부정 리뷰 중 "도움이 됨" 투표를 많이 받은 글을 직접 읽어봅니다. 아래에는 지역별 가격 인상, 클라우드 저장 미지원, 개발사의 생성형 AI 사용에 관한 글도 있습니다.</p>
+<p>오래 플레이한 사람의 비추천에는 게임 내용뿐 아니라 서비스와 개발사에 대한 평가도 담겨 있습니다.</p>
 </div>
 </div>
 </div>
@@ -10525,8 +10581,7 @@ Topic 6: ai, support, generative, use, dlc, art, neowiz, gen, recommend, negativ
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="5.4-환불하고도-추천한-사람들">5.4 환불하고도 추천한 사람들<a class="anchor-link" href="#5.4-%ED%99%98%EB%B6%88%ED%95%98%EA%B3%A0%EB%8F%84-%EC%B6%94%EC%B2%9C%ED%95%9C-%EC%82%AC%EB%9E%8C%EB%93%A4">¶</a></h3>
-<p>지금까지 비추천 리뷰를 중심으로 불만을 살펴봤습니다. 하지만 추천 여부만으로 플레이어의 경험을 설명하기는 어렵습니다. 4.2절에서는 환불자의 절반 이상이 게임을 추천했습니다.</p>
+<h3 id="5.4-%ED%99%98%EB%B6%88%ED%95%98%EA%B3%A0%EB%8F%84-%EC%B6%94%EC%B2%9C%ED%95%9C-%EC%82%AC%EB%9E%8C%EB%93%A4">5.4 환불하고도 추천한 사람들<a class="anchor-link" href="#5.4-%ED%99%98%EB%B6%88%ED%95%98%EA%B3%A0%EB%8F%84-%EC%B6%94%EC%B2%9C%ED%95%9C-%EC%82%AC%EB%9E%8C%EB%93%A4">¶</a></h3><p>지금까지 비추천 리뷰를 중심으로 불만을 살펴봤습니다. 하지만 추천 여부만으로 플레이어의 경험을 설명하기는 어렵습니다. 4.2절에서는 환불자의 절반 이상이 게임을 추천했습니다.</p>
 <p>환불하면서도 추천한 이유를 알아보기 위해 해당 리뷰 약 110개를 살펴봅니다. 먼저 리뷰 길이와 자주 등장하는 주제를 비교한 뒤, 실제 문장을 읽어봅니다.</p>
 </div>
 </div>
@@ -10720,11 +10775,15 @@ Sekiro              6
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>환불하고도 추천한 사람의 리뷰는 중앙값이 약 <strong>6단어</strong>로 짧습니다. 절반 이상이 <em>Getting Over It</em>, <em>Super Meat Boy</em>, <em>Cuphead</em>, <em>Jump King</em>에서 나왔습니다. 비교적 저렴하면서 난이도가 높은 게임들입니다. 리뷰에는 다음과 같은 내용이 보입니다.</p>
+<p>환불하고도 추천한 사람의 리뷰는 중앙값이 약 <strong>6단어</strong>로 짧습니다. 절반 이상이 <em>Getting Over It</em>, <em>Super Meat Boy</em>, <em>Cuphead</em>, <em>Jump King</em>에서 나왔습니다. 비교적 저렴하면서 난이도가 높은 게임들입니다.</p>
+<p>리뷰에는 다음과 같은 내용이 보입니다.</p>
 <ul>
-<li><strong>게임은 좋지만 나에게는 어렵다는 평가:</strong> <em>Cuphead</em>의 &quot;Its toooo hard for me&quot;처럼 자신의 실력이나 취향과 맞지 않는다는 반응입니다.</li>
-<li><strong>농담 섞인 반응:</strong> <em>Getting Over It</em>의 &quot;Mouse Breaking Game :)&quot;처럼 거친 표현과 추천이 함께 나타납니다.</li>
-<li><strong>플레이 환경의 문제:</strong> 낮은 FPS나 조작 장치에 관한 언급입니다. 기술 관련 키워드는 추천한 환불자의 9%, 비추천한 환불자의 5%에서 나옵니다. 반대로 가격 관련 키워드는 비추천한 환불자에게서 더 자주 나옵니다.</li>
+<li><strong>게임은 좋지만 나에게는 어렵다는 평가:</strong><br/>
+<em>Cuphead</em>의 "Its toooo hard for me"처럼 자신의 실력이나 취향과 맞지 않는다는 반응입니다.</li>
+<li><strong>농담 섞인 반응:</strong><br/>
+<em>Getting Over It</em>의 "Mouse Breaking Game :)"처럼 거친 표현과 추천이 함께 나타납니다.</li>
+<li><strong>플레이 환경의 문제:</strong><br/>
+낮은 FPS나 조작 장치에 관한 언급입니다. 기술 관련 키워드는 추천한 환불자의 9%, 비추천한 환불자의 5%에서 나옵니다. 반대로 가격 관련 키워드는 비추천한 환불자에게서 더 자주 나옵니다.</li>
 </ul>
 <p>같은 환불이라도 게임에 대한 평가와 이유는 다릅니다. 환불 여부와 추천 여부를 함께 보고 본문까지 읽어야 그 차이가 드러납니다.</p>
 </div>
@@ -10737,9 +10796,10 @@ Sekiro              6
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="5.5-거친-표현은-비추천을-뜻할까?">5.5 거친 표현은 비추천을 뜻할까?<a class="anchor-link" href="#5.5-%EA%B1%B0%EC%B9%9C-%ED%91%9C%ED%98%84%EC%9D%80-%EB%B9%84%EC%B6%94%EC%B2%9C%EC%9D%84-%EB%9C%BB%ED%95%A0%EA%B9%8C%3F">¶</a></h3>
-<p>앞 절에서는 화가 난 듯한 표현을 쓰면서도 게임을 추천하는 리뷰를 봤습니다. 이런 표현과 추천 여부가 전체 데이터에서는 어떻게 연결되는지 살펴봅니다.</p>
-<p>욕설, 분노 관련 단어(<em>hate, rage, frustrating</em> 등), 대문자 위주의 문장, 느낌표 세 개 이상을 기준으로 <strong>감정 표현이 강한 리뷰</strong>를 구분합니다. 하나라도 해당하면 <code>intense</code>로 표시합니다. 실제 감정의 세기를 측정하는 척도라기보다 거친 어휘나 강조 표현을 찾는 간단한 규칙입니다. 어떤 표현을 세는지 코드에서 확인할 수 있고, 게임별·플레이 시간별 비교에도 같은 기준을 적용할 수 있습니다. 더 체계적인 사전 기반 분석 방법은 <a href="https://github.com/cjhutto/vaderSentiment">VADER</a>를 참고하세요.</p>
+<h3 id="5.5-%EA%B1%B0%EC%B9%9C-%ED%91%9C%ED%98%84%EC%9D%80-%EB%B9%84%EC%B6%94%EC%B2%9C%EC%9D%84-%EB%9C%BB%ED%95%A0%EA%B9%8C?">5.5 거친 표현은 비추천을 뜻할까?<a class="anchor-link" href="#5.5-%EA%B1%B0%EC%B9%9C-%ED%91%9C%ED%98%84%EC%9D%80-%EB%B9%84%EC%B6%94%EC%B2%9C%EC%9D%84-%EB%9C%BB%ED%95%A0%EA%B9%8C?">¶</a></h3><p>앞 절에서는 화가 난 듯한 표현을 쓰면서도 게임을 추천하는 리뷰를 봤습니다. 이런 표현과 추천 여부가 전체 데이터에서는 어떻게 연결되는지 살펴봅니다.</p>
+<p>욕설, 분노 관련 단어(<em>hate, rage, frustrating</em> 등), 대문자 위주의 문장, 느낌표 세 개 이상을 기준으로 <strong>감정 표현이 강한 리뷰</strong>를 구분합니다. 하나라도 해당하면 <code>intense</code>로 표시합니다.</p>
+<p>실제 감정의 세기를 측정하는 척도라기보다 거친 어휘나 강조 표현을 찾는 간단한 규칙입니다. 어떤 표현을 세는지 코드에서 확인할 수 있고, 게임별·플레이 시간별 비교에도 같은 기준을 적용할 수 있습니다.</p>
+<p>더 체계적인 사전 기반 분석 방법은 <a href="https://github.com/cjhutto/vaderSentiment">VADER</a>를 참고하세요.</p>
 </div>
 </div>
 </div>
@@ -10863,10 +10923,13 @@ Sekiro              6
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>감정 표현이 강한 리뷰의 비율은 <em>Getting Over It</em>에서 약 30%로 가장 높고, <em>Jump King</em>, <em>Super Meat Boy</em>, <em>Cuphead</em>가 뒤를 잇습니다. <em>Stardew Valley</em>, <em>Unpacking</em>, <em>Portal 2</em>에서는 상대적으로 낮습니다.</p>
-<p>거친 표현이 많다고 비추천이 많은 것은 아닙니다. 앞의 네 게임에서는 감정 표현이 강한 리뷰의 75<del>90%가 <strong>추천</strong>입니다. 플레이 시간별로 봐도 추천 리뷰에서는 초반 1시간에 이런 표현의 비율이 높고 이후 낮아지는 반면, 비추천 리뷰에서는 대체로 25</del>37% 수준입니다. 서로 다른 시간대에 작성된 리뷰를 비교한 결과이므로, 같은 사람이 시간이 지나며 진정했다는 뜻은 아닙니다.</p>
+<p>감정 표현이 강한 리뷰의 비율은 <em>Getting Over It</em>에서 약 30%로 가장 높고, <em>Jump King</em>, <em>Super Meat Boy</em>, <em>Cuphead</em>가 뒤를 잇습니다.</p>
+<p><em>Stardew Valley</em>, <em>Unpacking</em>, <em>Portal 2</em>에서는 상대적으로 낮습니다.</p>
+<p>거친 표현이 많다고 비추천이 많은 것은 아닙니다. 앞의 네 게임에서는 감정 표현이 강한 리뷰의 75~90%가 <strong>추천</strong>입니다.</p>
+<p>플레이 시간별로 봐도 추천 리뷰에서는 초반 1시간에 이런 표현의 비율이 높고 이후 낮아지는 반면, 비추천 리뷰에서는 대체로 25~37% 수준입니다. 서로 다른 시간대에 작성된 리뷰를 비교한 결과이므로, 같은 사람이 시간이 지나며 진정했다는 뜻은 아닙니다.</p>
 <p>따라서 <em>hate</em>나 <em>rage</em> 같은 단어 하나만 보고 비추천으로 분류하면 농담이나 과장된 칭찬을 놓칠 수 있습니다. 7장에서는 실제 추천·비추천 표시가 붙은 리뷰로 모델을 학습해 단어의 쓰임을 구분합니다.</p>
-<p>지금까지 살펴본 불만은 플레이 시간에 따라 달랐고, 거친 표현과 비추천도 항상 일치하지 않았습니다. 그 과정에서 <em>Getting Over It</em>, <em>Jump King</em>, <em>Super Meat Boy</em> 같은 저렴한 게임이 반복해서 등장했습니다. 다음 장에서는 게임의 가격과 환불 비율을 함께 살펴봅니다.</p>
+<p>지금까지 살펴본 불만은 플레이 시간에 따라 달랐고, 거친 표현과 비추천도 항상 일치하지 않았습니다. 그 과정에서 <em>Getting Over It</em>, <em>Jump King</em>, <em>Super Meat Boy</em> 같은 저렴한 게임이 반복해서 등장했습니다.</p>
+<p>다음 장에서는 게임의 가격과 환불 비율을 함께 살펴봅니다.</p>
 </div>
 </div>
 </div>
@@ -10878,14 +10941,14 @@ Sekiro              6
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="sec6"></a></p>
-<h2 id="6.-가격은-중요한가">6. 가격은 중요한가<a class="anchor-link" href="#6.-%EA%B0%80%EA%B2%A9%EC%9D%80-%EC%A4%91%EC%9A%94%ED%95%9C%EA%B0%80">¶</a></h2>
-<p>리뷰의 내용과 플레이 시간을 살펴봤으니, 이제 게임의 가격과 리뷰 작성자의 특성으로 범위를 넓혀봅니다. 먼저 가격과 환불의 관계를 분석하고, 이어서 리뷰를 많이 써 본 사람이 더 박하게 평가하는지 확인합니다.</p>
-<h3 id="6.1-가격과-환불">6.1 가격과 환불<a class="anchor-link" href="#6.1-%EA%B0%80%EA%B2%A9%EA%B3%BC-%ED%99%98%EB%B6%88">¶</a></h3>
-<p><strong>H6 — 가격과 환불.</strong> 비싼 게임을 샀다가 기대에 못 미치면 환불할 가능성도 높지 않을까요? 이를 확인하기 위한 귀무가설은 다음과 같습니다. <span class="math">\(H_0\)</span>: 게임 가격은 리뷰어의 환불 비율과 관계가 없다.</p>
+<h2 id="6.-%EA%B0%80%EA%B2%A9%EC%9D%80-%EC%A4%91%EC%9A%94%ED%95%9C%EA%B0%80">6. 가격은 중요한가<a class="anchor-link" href="#6.-%EA%B0%80%EA%B2%A9%EC%9D%80-%EC%A4%91%EC%9A%94%ED%95%9C%EA%B0%80">¶</a></h2><p>리뷰의 내용과 플레이 시간을 살펴봤으니, 이제 게임의 가격과 리뷰 작성자의 특성으로 범위를 넓혀봅니다. 먼저 가격과 환불의 관계를 분석하고, 이어서 리뷰를 많이 써 본 사람이 더 박하게 평가하는지 확인합니다.</p>
+<h3 id="6.1-%EA%B0%80%EA%B2%A9%EA%B3%BC-%ED%99%98%EB%B6%88">6.1 가격과 환불<a class="anchor-link" href="#6.1-%EA%B0%80%EA%B2%A9%EA%B3%BC-%ED%99%98%EB%B6%88">¶</a></h3><p><strong>H6 — 가격과 환불.</strong> 비싼 게임을 샀다가 기대에 못 미치면 환불할 가능성도 높지 않을까요? 이를 확인하기 위한 귀무가설은 다음과 같습니다. $H_0$: 게임 가격은 리뷰어의 환불 비율과 관계가 없다.</p>
 <p>가격은 두 단위로 나누어 분석합니다.</p>
 <ol>
-<li><strong>게임 단위:</strong> 게임 16개의 가격과 환불 비율을 산점도로 그리고 Spearman 순위 상관을 구합니다. 가격 외에도 장르와 게임 규모가 함께 다르므로, 우선 전체적인 분포를 살펴보는 분석입니다.</li>
-<li><strong>리뷰 단위:</strong> 약 47,000개 리뷰로 로지스틱 회귀를 적합합니다. 환불 여부를 종속변수로, <code>log(가격)</code>과 어려운 게임 그룹 여부를 설명변수로 사용합니다. 같은 게임의 리뷰는 가격과 게임 특성을 공유하므로 <strong>게임별 클러스터 강건 표준오차</strong>를 적용합니다. 리뷰가 많다는 이유로 가격에 관한 독립적인 정보도 그만큼 많다고 계산하는 문제를 줄이기 위해서입니다. <code>cov_type=&quot;cluster&quot;</code> 옵션은 <a href="https://www.statsmodels.org/stable/generated/statsmodels.discrete.discrete_model.Logit.fit.html">statsmodels 문서</a>에 설명되어 있습니다.</li>
+<li><strong>게임 단위:</strong><br/>
+게임 16개의 가격과 환불 비율을 산점도로 그리고 Spearman 순위 상관을 구합니다. 가격 외에도 장르와 게임 규모가 함께 다르므로, 우선 전체적인 분포를 살펴보는 분석입니다.</li>
+<li><strong>리뷰 단위:</strong><br/>
+약 47,000개 리뷰로 로지스틱 회귀를 적합합니다. 환불 여부를 종속변수로, <code>log(가격)</code>과 어려운 게임 그룹 여부를 설명변수로 사용합니다. 같은 게임의 리뷰는 가격과 게임 특성을 공유하므로 <strong>게임별 클러스터 강건 표준오차</strong>를 적용합니다. 리뷰가 많다는 이유로 가격에 관한 독립적인 정보도 그만큼 많다고 계산하는 문제를 줄이기 위해서입니다. <code>cov_type="cluster"</code> 옵션은 <a href="https://www.statsmodels.org/stable/generated/statsmodels.discrete.discrete_model.Logit.fit.html">statsmodels 문서</a>에 설명되어 있습니다.</li>
 </ol>
 <p>여기서 쓰는 가격은 <strong>수집 당시 정가</strong>입니다. 각 리뷰어가 할인 등을 적용받아 실제로 낸 금액과는 다릅니다.</p>
 </div>
@@ -11040,8 +11103,12 @@ Spearman rho (hard games only): -0.51, p = 0.090, n = 12
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>16개 게임 전체에서는 가격과 환불 비율의 뚜렷한 상관이 나타나지 않습니다(Spearman ρ ≈ 0). 저렴하면서 환불 비율도 낮은 대조군 게임이 포함되어 있기 때문입니다. 어려운 게임 12개만 보면 가격이 낮을수록 환불 비율이 높은 방향으로 나타나지만(ρ ≈ −0.5), p값은 약 0.09입니다. 산점도에서는 <em>Getting Over It</em>, <em>Jump King</em>, <em>Super Meat Boy</em> 같은 저렴한 게임이 환불 비율이 높은 쪽에 놓입니다.</p>
-<p>어려운 게임 그룹 여부를 통제한 회귀에서도 처음 예상과 반대 방향의 관계가 나옵니다. <code>log_price</code>의 오즈비는 약 0.63이며(p ≈ 0.035), 가격이 두 배일 때 환불 오즈가 약 27% 낮은 것에 해당합니다(0.63<sup>ln 2</sup> ≈ 0.73). 다만 비교한 게임은 16개이고 가격 외의 차이도 많습니다. 가격을 올리면 환불이 줄어든다는 의미로 해석해서는 안 됩니다.</p>
+<p>16개 게임 전체에서는 가격과 환불 비율의 뚜렷한 상관이 나타나지 않습니다(Spearman ρ ≈ 0). 저렴하면서 환불 비율도 낮은 대조군 게임이 포함되어 있기 때문입니다.</p>
+<p>어려운 게임 12개만 보면 가격이 낮을수록 환불 비율이 높은 방향으로 나타나지만(ρ ≈ −0.5), p값은 약 0.09입니다.</p>
+<p>산점도에서는 <em>Getting Over It</em>, <em>Jump King</em>, <em>Super Meat Boy</em> 같은 저렴한 게임이 환불 비율이 높은 쪽에 놓입니다.</p>
+<p>어려운 게임 그룹 여부를 통제한 회귀에서도 처음 예상과 반대 방향의 관계가 나옵니다.</p>
+<p><code>log_price</code>의 오즈비는 약 0.63이며(p ≈ 0.035), 가격이 두 배일 때 환불 오즈가 약 27% 낮은 것에 해당합니다(0.63<sup>ln 2</sup> ≈ 0.73). 다만 비교한 게임은 16개이고 가격 외의 차이도 많습니다.</p>
+<p>가격을 올리면 환불이 줄어든다는 의미로 해석해서는 안 됩니다.</p>
 <p>저렴한 게임은 가볍게 구매하고, 비싼 게임은 더 알아본 뒤 구매하는 차이가 있을 수도 있습니다. 구매 동기를 수집하지 않았으므로 이는 후속 분석에서 확인할 설명입니다. 여기서는 가격대에 따라 <strong>환불자의 리뷰 작성 시점 플레이 시간</strong>도 다른지 이어서 살펴봅니다.</p>
 </div>
 </div>
@@ -11107,8 +11174,10 @@ Kruskal-Wallis H = 16.75, p = 0.0002
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>환불자의 리뷰 작성 시점 플레이 시간은 정가 15달러 이하 게임에서 중앙값 34분, 15달러 초과 25달러 이하에서 42분, 25달러 초과 60달러 이하에서 82분입니다. 비싼 게임의 환불자는 리뷰를 쓰기 전까지 더 오래 플레이한 셈입니다. 이 시간은 실제 환불 요청 시점과는 구분해야 합니다.</p>
-<p>세 가격대의 분포를 비교하는 <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kruskal.html">Kruskal-Wallis 검정</a>에서도 차이가 나타납니다(H = 16.75, p = 0.0002). 다만 환불자는 약 190명이고, 분석에 사용한 가격은 실제 구매가가 아닌 정가입니다. 앞의 회귀와 함께 보면 이 표본에서는 가격대별 환불 양상이 다르다는 점을 확인할 수 있습니다.</p>
+<p>환불자의 리뷰 작성 시점 플레이 시간은 정가 15달러 이하 게임에서 중앙값 34분, 15달러 초과 25달러 이하에서 42분, 25달러 초과 60달러 이하에서 82분입니다. 비싼 게임의 환불자는 리뷰를 쓰기 전까지 더 오래 플레이한 셈입니다.</p>
+<p>이 시간은 실제 환불 요청 시점과는 구분해야 합니다.</p>
+<p>세 가격대의 분포를 비교하는 <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kruskal.html">Kruskal-Wallis 검정</a>에서도 차이가 나타납니다(H = 16.75, p = 0.0002). 다만 환불자는 약 190명이고, 분석에 사용한 가격은 실제 구매가가 아닌 정가입니다.</p>
+<p>앞의 회귀와 함께 보면 이 표본에서는 가격대별 환불 양상이 다르다는 점을 확인할 수 있습니다.</p>
 </div>
 </div>
 </div>
@@ -11119,10 +11188,11 @@ Kruskal-Wallis H = 16.75, p = 0.0002
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.2-가장-박한-리뷰는-누가-쓰는가?">6.2 가장 박한 리뷰는 누가 쓰는가?<a class="anchor-link" href="#6.2-%EA%B0%80%EC%9E%A5-%EB%B0%95%ED%95%9C-%EB%A6%AC%EB%B7%B0%EB%8A%94-%EB%88%84%EA%B0%80-%EC%93%B0%EB%8A%94%EA%B0%80%3F">¶</a></h3>
-<p>같은 난이도 그룹 안에서도 게임별 환불 비율은 달랐습니다. 평가는 게임의 특성뿐 아니라 리뷰를 쓰는 사람에 따라서도 달라질 수 있습니다. 이번에는 <strong>리뷰 작성 경험</strong>과 비추천 비율의 관계를 살펴봅니다.</p>
-<p><strong>H7 — 리뷰 작성 경험.</strong> 리뷰를 많이 써 본 사람일수록 더 박하게 평가할 것이라는 예상입니다. 수집 데이터에는 보유 게임 수(<code>num_games_owned</code>)가 없으므로 <strong>작성한 리뷰 수</strong>(<code>num_reviews</code>)를 사용합니다. 게임 실력이나 총 플레이 경력을 뜻하는 수치는 아니지만, 리뷰 작성 활동을 비교하는 기준은 됩니다. <span class="math">\(H_0\)</span>: 작성한 리뷰 수는 비추천 여부와 관계가 없다.</p>
-<p>리뷰를 많이 쓰는 사람과 처음 쓰는 사람의 플레이 시간이 다르면 비교 결과도 달라질 수 있습니다. 앞서 짧게 플레이한 리뷰에서 비추천 비율이 높았기 때문입니다. 이를 고려해 플레이 시간을 통제하고, <strong>게임별 고정효과</strong>(<code>C(appid)</code>)를 넣어 같은 게임 안에서 비교합니다.</p>
+<h3 id="6.2-%EA%B0%80%EC%9E%A5-%EB%B0%95%ED%95%9C-%EB%A6%AC%EB%B7%B0%EB%8A%94-%EB%88%84%EA%B0%80-%EC%93%B0%EB%8A%94%EA%B0%80?">6.2 가장 박한 리뷰는 누가 쓰는가?<a class="anchor-link" href="#6.2-%EA%B0%80%EC%9E%A5-%EB%B0%95%ED%95%9C-%EB%A6%AC%EB%B7%B0%EB%8A%94-%EB%88%84%EA%B0%80-%EC%93%B0%EB%8A%94%EA%B0%80?">¶</a></h3><p>같은 난이도 그룹 안에서도 게임별 환불 비율은 달랐습니다. 평가는 게임의 특성뿐 아니라 리뷰를 쓰는 사람에 따라서도 달라질 수 있습니다. 이번에는 <strong>리뷰 작성 경험</strong>과 비추천 비율의 관계를 살펴봅니다.</p>
+<p><strong>H7 — 리뷰 작성 경험.</strong> 리뷰를 많이 써 본 사람일수록 더 박하게 평가할 것이라는 예상입니다. 수집 데이터에는 보유 게임 수(<code>num_games_owned</code>)가 없으므로 <strong>작성한 리뷰 수</strong>(<code>num_reviews</code>)를 사용합니다.</p>
+<p>게임 실력이나 총 플레이 경력을 뜻하는 수치는 아니지만, 리뷰 작성 활동을 비교하는 기준은 됩니다. $H_0$: 작성한 리뷰 수는 비추천 여부와 관계가 없다.</p>
+<p>리뷰를 많이 쓰는 사람과 처음 쓰는 사람의 플레이 시간이 다르면 비교 결과도 달라질 수 있습니다. 앞서 짧게 플레이한 리뷰에서 비추천 비율이 높았기 때문입니다.</p>
+<p>이를 고려해 플레이 시간을 통제하고, <strong>게임별 고정효과</strong>(<code>C(appid)</code>)를 넣어 같은 게임 안에서 비교합니다.</p>
 </div>
 </div>
 </div>
@@ -11250,7 +11320,8 @@ Kruskal-Wallis H = 16.75, p = 0.0002
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>작성한 리뷰 수가 많을수록 비추천 비율도 높게 나타납니다. 첫 리뷰를 쓴 사람은 약 3%, 리뷰를 100개 넘게 쓴 사람은 약 16%로, 단순 집계에서는 약 다섯 배 차이입니다.</p>
-<p>플레이 시간과 게임별 차이를 통제한 회귀에서도 같은 방향의 관계가 남습니다. <code>log(1 + 리뷰 수)</code>가 1 증가할 때 비추천 오즈는 약 1.2배입니다(p &lt; 0.001). 앞의 다섯 배는 전체 집계에서 본 비율 차이이고, 이 오즈비는 다른 조건을 통제한 회귀 결과입니다.</p>
+<p>플레이 시간과 게임별 차이를 통제한 회귀에서도 같은 방향의 관계가 남습니다.</p>
+<p><code>log(1 + 리뷰 수)</code>가 1 증가할 때 비추천 오즈는 약 1.2배입니다(p &lt; 0.001). 앞의 다섯 배는 전체 집계에서 본 비율 차이이고, 이 오즈비는 다른 조건을 통제한 회귀 결과입니다.</p>
 <p>리뷰를 많이 쓴 사람은 더 많은 게임과 비교해 평가하거나, 처음 리뷰를 쓰는 사람은 특히 마음에 든 게임을 골라 글을 남길 수 있습니다. 어느 쪽인지는 이 데이터만으로 구분하기 어렵지만, 상점의 평가를 볼 때 작성자 구성도 함께 살펴볼 이유는 있습니다.</p>
 <p>여기까지 플레이 시간, 리뷰의 어휘, 작성한 리뷰 수와 비추천 여부의 관계를 살펴봤습니다. 마지막 장에서는 이 가운데 <strong>리뷰 본문과 플레이 시간, 게임 그룹</strong>을 입력으로 사용해 추천·비추천을 분류합니다.</p>
 </div>
@@ -11264,14 +11335,18 @@ Kruskal-Wallis H = 16.75, p = 0.0002
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="sec7"></a></p>
-<h2 id="7.-부정-리뷰-예측">7. 부정 리뷰 예측<a class="anchor-link" href="#7.-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0-%EC%98%88%EC%B8%A1">¶</a></h2>
-<p>리뷰 본문과 리뷰 작성 시점의 플레이 시간, 게임 그룹으로 <strong>추천·비추천을 분류하는 모델</strong>을 만듭니다. 5.5절에서 봤듯이 <em>hate</em>나 <em>rage</em> 같은 표현도 추천 리뷰에 쓰입니다. 따라서 정해진 감성 사전으로 판단하기보다, 실제 추천·비추천 표시가 붙은 리뷰에서 단어와 평가의 관계를 학습합니다.</p>
+<h2 id="7.-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0-%EC%98%88%EC%B8%A1">7. 부정 리뷰 예측<a class="anchor-link" href="#7.-%EB%B6%80%EC%A0%95-%EB%A6%AC%EB%B7%B0-%EC%98%88%EC%B8%A1">¶</a></h2><p>리뷰 본문과 리뷰 작성 시점의 플레이 시간, 게임 그룹으로 <strong>추천·비추천을 분류하는 모델</strong>을 만듭니다. 5.5절에서 봤듯이 <em>hate</em>나 <em>rage</em> 같은 표현도 추천 리뷰에 쓰입니다.</p>
+<p>따라서 정해진 감성 사전으로 판단하기보다, 실제 추천·비추천 표시가 붙은 리뷰에서 단어와 평가의 관계를 학습합니다.</p>
 <p>모델은 다음과 같이 구성합니다.</p>
 <ul>
-<li><strong>평가 지표:</strong> 비추천 리뷰는 약 6%입니다. 모두 추천으로 분류해도 정확도가 약 94%이므로 정확도만으로 성능을 평가하기 어렵습니다. <code>class_weight=&quot;balanced&quot;</code>로 클래스 비중을 보정하고, ROC-AUC와 **평균 정밀도(AP, 결과 표의 PR-AUC)**를 확인합니다.</li>
-<li><strong>입력 변수:</strong> 리뷰에서 단어 하나와 연속된 두 단어를 뽑아 TF-IDF로 변환합니다. 여기에 <code>log(1 + 플레이 시간)</code>과 어려운 게임 그룹 여부를 더합니다.</li>
-<li><strong>모델 비교:</strong> &quot;플레이 시간 + 그룹&quot;, &quot;텍스트만&quot;, &quot;텍스트 + 플레이 시간 + 그룹&quot;의 세 모델을 비교해 각 정보의 기여를 살펴봅니다.</li>
-<li><strong>학습과 검증:</strong> 추천·비추천 비율을 유지하며 데이터를 학습용 75%, 테스트용 25%로 나눕니다. 어휘 추출과 모델 학습은 학습용 데이터에서만 수행합니다.</li>
+<li><strong>평가 지표:</strong><br/>
+비추천 리뷰는 약 6%입니다. 모두 추천으로 분류해도 정확도가 약 94%이므로 정확도만으로 성능을 평가하기 어렵습니다. <code>class_weight="balanced"</code>로 클래스 비중을 보정하고, ROC-AUC와 **평균 정밀도(AP, 결과 표의 PR-AUC)**를 확인합니다.</li>
+<li><strong>입력 변수:</strong><br/>
+리뷰에서 단어 하나와 연속된 두 단어를 뽑아 TF-IDF로 변환합니다. 여기에 <code>log(1 + 플레이 시간)</code>과 어려운 게임 그룹 여부를 더합니다.</li>
+<li><strong>모델 비교:</strong><br/>
+"플레이 시간 + 그룹", "텍스트만", "텍스트 + 플레이 시간 + 그룹"의 세 모델을 비교해 각 정보의 기여를 살펴봅니다.</li>
+<li><strong>학습과 검증:</strong><br/>
+추천·비추천 비율을 유지하며 데이터를 학습용 75%, 테스트용 25%로 나눕니다. 어휘 추출과 모델 학습은 학습용 데이터에서만 수행합니다.</li>
 </ul>
 <p>이 분석의 대상은 <strong>이미 작성된 리뷰의 추천·비추천 여부</strong>입니다. 플레이어가 앞으로 게임을 그만둘지를 예측하는 분석과는 구분합니다.</p>
 </div>
@@ -11428,8 +11503,10 @@ weighted avg       0.94      0.91      0.92     11760
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>텍스트·플레이 시간·그룹을 함께 사용한 모델의 ROC-AUC는 약 0.93, PR-AUC로 표시한 평균 정밀도는 약 0.57입니다. 텍스트를 쓰지 않은 모델은 각각 0.725와 0.187, 텍스트만 쓴 모델은 0.922와 0.556입니다. 리뷰 본문이 분류 성능에 가장 크게 기여하고, 플레이 시간과 게임 그룹을 더했을 때 소폭 개선됩니다.</p>
-<p>비추천으로 분류할 확률 기준을 0.5로 두면 재현율은 0.74, 정밀도는 0.40입니다. 실제 비추천 리뷰의 약 74%를 찾아내지만, 비추천으로 분류한 리뷰 중 실제 비추천은 약 40%라는 뜻입니다. 따라서 점수 하나만 보기보다 놓친 비추천과 잘못 분류한 추천이 각각 얼마나 되는지 함께 봐야 합니다.</p>
+<p>텍스트·플레이 시간·그룹을 함께 사용한 모델의 ROC-AUC는 약 0.93, PR-AUC로 표시한 평균 정밀도는 약 0.57입니다. 텍스트를 쓰지 않은 모델은 각각 0.725와 0.187, 텍스트만 쓴 모델은 0.922와 0.556입니다.</p>
+<p>리뷰 본문이 분류 성능에 가장 크게 기여하고, 플레이 시간과 게임 그룹을 더했을 때 소폭 개선됩니다.</p>
+<p>비추천으로 분류할 확률 기준을 0.5로 두면 재현율은 0.74, 정밀도는 0.40입니다. 실제 비추천 리뷰의 약 74%를 찾아내지만, 비추천으로 분류한 리뷰 중 실제 비추천은 약 40%라는 뜻입니다.</p>
+<p>따라서 점수 하나만 보기보다 놓친 비추천과 잘못 분류한 추천이 각각 얼마나 되는지 함께 봐야 합니다.</p>
 <p>마지막으로 로지스틱 회귀의 계수를 확인합니다. 계수가 양수인 단어는 비추천 쪽으로, 음수인 단어는 추천 쪽으로 분류하는 데 기여합니다. 아래 그래프는 그중 영향이 큰 단어를 보여줍니다.</p>
 </div>
 </div>
@@ -11483,9 +11560,7 @@ weighted avg       0.94      0.91      0.92     11760
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><a id="sec8"></a></p>
-<h2 id="8.-분석-결과와-한계">8. 분석 결과와 한계<a class="anchor-link" href="#8.-%EB%B6%84%EC%84%9D-%EA%B2%B0%EA%B3%BC%EC%99%80-%ED%95%9C%EA%B3%84">¶</a></h2>
-<h3 id="8.1-가설과-결과-비교">8.1 가설과 결과 비교<a class="anchor-link" href="#8.1-%EA%B0%80%EC%84%A4%EA%B3%BC-%EA%B2%B0%EA%B3%BC-%EB%B9%84%EA%B5%90">¶</a></h3>
-<p>1장에서 세운 일곱 가지 가설을 검정 결과와 비교하면 다음과 같습니다. 표의 환불 비율은 모두 수집한 리뷰 작성자 중 환불 기록이 있는 비율입니다. H5는 5장의 토픽 분석과 같이 8단어 이상인 부정 리뷰를 사용했습니다.</p>
+<h2 id="8.-%EB%B6%84%EC%84%9D-%EA%B2%B0%EA%B3%BC%EC%99%80-%ED%95%9C%EA%B3%84">8. 분석 결과와 한계<a class="anchor-link" href="#8.-%EB%B6%84%EC%84%9D-%EA%B2%B0%EA%B3%BC%EC%99%80-%ED%95%9C%EA%B3%84">¶</a></h2><h3 id="8.1-%EA%B0%80%EC%84%A4%EA%B3%BC-%EA%B2%B0%EA%B3%BC-%EB%B9%84%EA%B5%90">8.1 가설과 결과 비교<a class="anchor-link" href="#8.1-%EA%B0%80%EC%84%A4%EA%B3%BC-%EA%B2%B0%EA%B3%BC-%EB%B9%84%EA%B5%90">¶</a></h3><p>1장에서 세운 일곱 가지 가설을 검정 결과와 비교하면 다음과 같습니다. 표의 환불 비율은 모두 수집한 리뷰 작성자 중 환불 기록이 있는 비율입니다. H5는 5장의 토픽 분석과 같이 8단어 이상인 부정 리뷰를 사용했습니다.</p>
 <table>
 <thead>
 <tr>
@@ -11495,7 +11570,8 @@ weighted avg       0.94      0.91      0.92     11760
 <th>예상과의 비교</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>H1 환불 비율</td>
 <td>어려운 게임이 대조군보다 높다</td>
 <td>0.50%와 0.14%. 약 3.7배 차이, 절대 차이 0.36%p(p &lt; 0.001)</td>
@@ -11537,26 +11613,37 @@ weighted avg       0.94      0.91      0.92     11760
 <td>첫 리뷰 3.3%, 100개 초과 16.2%. 게임과 플레이 시간을 통제한 회귀에서도 같은 방향(p &lt; 0.001)</td>
 <td>일치</td>
 </tr>
-</tbody></table>
-<p>H5와 H6은 처음 예상과 반대였습니다. 난이도 관련 표현은 2시간을 넘긴 부정 리뷰에서 더 자주 나왔고, 가격이 높은 게임의 환불 비율도 더 높지 않았습니다. 이 두 결과는 ‘초반에 어려워서 접는다’거나 ‘비싸서 환불한다’는 설명만으로는 리뷰의 차이를 충분히 설명하기 어렵다는 점을 보여 줍니다.</p>
-<h3 id="8.2-결과를-함께-읽으면">8.2 결과를 함께 읽으면<a class="anchor-link" href="#8.2-%EA%B2%B0%EA%B3%BC%EB%A5%BC-%ED%95%A8%EA%BB%98-%EC%9D%BD%EC%9C%BC%EB%A9%B4">¶</a></h3>
-<p><strong>짧게 플레이한 리뷰에서는 부정 평가가 두드러졌지만, 불만의 내용은 플레이 시간에 따라 달랐습니다.</strong> 두 그룹 모두 30분 미만 구간에서 부정 리뷰 비율이 가장 높았습니다. 초반 부정 리뷰의 어휘에는 조작 장치와 움직임, 화면 설정이 두드러졌고, 50시간을 넘긴 부정 리뷰에는 밸런스와 빌드, 반복 플레이, 멀티플레이 이야기가 더 자주 나왔습니다. 다만 조작 키워드의 언급률 자체는 비교 구간 사이에서 유의한 차이가 없었습니다. 초반 부정 리뷰에서 자주 쓰이는 어휘와, 초반에만 집중되는 불만을 구분해 읽어야 합니다.</p>
-<p><strong>업적 달성률은 더 살펴볼 진행 구간을 알려 줍니다.</strong> 선택한 업적 사이의 차이는 <em>Sekiro</em>의 교부, <em>Dark Souls III</em>의 보르드 같은 구간에서 컸습니다. 반면 주요 목표 업적의 보정 달성률과 전체 긍정 리뷰 비율 사이에는 뚜렷한 상관이 없었습니다. 낮은 달성률이 곧 나쁜 평가로 이어지는 모습은 이 표본에서 나타나지 않았습니다. 업적은 진행 상황의 차이를 보여 주고, 리뷰는 그 경험에 대한 평가를 보여 준다는 점에서 두 자료를 함께 볼 필요가 있습니다.</p>
-<p><strong>환불, 거친 표현, 비추천은 서로 다른 정보를 담고 있습니다.</strong> 환불자의 56.8%는 게임을 추천했고, 일부 어려운 게임에서는 감정 표현이 강한 리뷰의 대부분이 추천이었습니다. 농담이나 과장된 표현도 섞여 있어 단어 몇 개로 만족도를 판단하기는 어렵습니다. 가격과 작성한 리뷰 수도 환불·평가와 관련이 있었지만, 가격대별 구매 동기나 작성자의 평가 기준까지 직접 확인한 것은 아닙니다.</p>
-<p><strong>텍스트 분류 모델에서도 본문의 정보가 가장 크게 기여했습니다.</strong> 플레이 시간과 게임 그룹만 쓴 모델보다 텍스트를 쓴 모델의 성능이 좋았고, 세 정보를 함께 사용했을 때 ROC-AUC는 약 0.93이었습니다. 다만 기준 확률 0.5에서 비추천 정밀도는 0.40이므로 잘못 분류한 추천 리뷰도 많습니다. 이 모델은 이미 작성된 글의 추천·비추천을 분류하며, 앞으로의 이탈을 예측하지는 않습니다.</p>
-<p>이 분석에서 얻은 가장 실용적인 결과는 불만을 하나의 원인으로 묶기보다 <strong>플레이 시간과 내용, 추천 여부를 함께 나누어 볼 필요가 있다</strong>는 점입니다. 개발자라면 업적 달성률 차이가 큰 구간을 점검하고, 초반 부정 리뷰의 조작·설정 문제와 장시간 부정 리뷰의 밸런스·후반 콘텐츠 문제를 구분해 살펴볼 수 있습니다.</p>
-<h3 id="8.3-한계와-후속-분석">8.3 한계와 후속 분석<a class="anchor-link" href="#8.3-%ED%95%9C%EA%B3%84%EC%99%80-%ED%9B%84%EC%86%8D-%EB%B6%84%EC%84%9D">¶</a></h3>
-<ul>
-<li><strong>리뷰 작성자만 포함합니다.</strong> 전체 구매자나 전체 환불자를 조사한 자료가 아닙니다. 영어로 분류된 최신 리뷰를 게임마다 3,000개씩 모았으므로, 출시 초기나 다른 언어권의 경험도 충분히 반영하지 못합니다.</li>
-<li><strong>게임은 16개입니다.</strong> 난이도 외에 장르, 출시 시점, 게임 규모도 다릅니다. 같은 게임의 리뷰끼리 연관될 수 있어 리뷰 단위 검정의 p값만으로 그룹 차이를 일반화하기는 어렵습니다. 게임을 하나씩 제외하거나 게임별 비율로 비교해 결과가 유지되는지 확인할 필요가 있습니다.</li>
-<li><strong>업적 달성률은 이탈률과 다릅니다.</strong> 선택 목표, 분기 경로, 아직 진행 중인 이용자가 섞여 있습니다. 가장 흔한 업적을 기준으로 나눈 보정값도 실제 시작자 중 완주한 비율은 아닙니다. 비슷한 진행 목표를 가진 게임끼리 비교하면 해석을 더 분명하게 할 수 있습니다.</li>
-<li><strong>추가 플레이를 관찰한 기간이 다릅니다.</strong> 리뷰 직후 수집된 기록과 오래된 리뷰를 같은 기준으로 비교했습니다. 리뷰 작성 후 30일 이상 지난 표본으로 다시 분석하면 관찰 기간의 영향을 줄일 수 있습니다.</li>
-<li><strong>정가와 작성한 리뷰 수를 사용했습니다.</strong> 가격은 각 이용자의 실제 구매가가 아니며, 작성한 리뷰 수는 게임 실력이나 총 플레이 경력을 뜻하지 않습니다. 실제 구매가와 구매 동기 자료가 있으면 가격 관계를 더 구체적으로 살펴볼 수 있습니다.</li>
-<li><strong>키워드와 분류 모델은 문맥을 완전히 반영하지 못합니다.</strong> 키워드 언급률은 불만 유형을 직접 판독한 결과가 아니며, 긴 리뷰에는 여러 범주의 단어가 들어가기 쉽습니다. 리뷰 길이를 보정하거나 일부 표본에 불만 유형을 직접 표시해 비교할 수 있습니다. 분류 모델은 같은 게임들의 리뷰를 무작위로 나눠 평가했으므로, 새로운 게임에 적용할 성능은 게임 단위 분할로 따로 확인해야 합니다.</li>
+</tbody>
+</table>
+<p>H5와 H6은 처음 예상과 반대였습니다. 난이도 관련 표현은 2시간을 넘긴 부정 리뷰에서 더 자주 나왔고, 가격이 높은 게임의 환불 비율도 더 높지 않았습니다.</p>
+<p>이 두 결과는 ‘초반에 어려워서 접는다’거나 ‘비싸서 환불한다’는 설명만으로는 리뷰의 차이를 충분히 설명하기 어렵다는 점을 보여 줍니다.</p>
+<h3 id="8.2-%EA%B2%B0%EA%B3%BC%EB%A5%BC-%ED%95%A8%EA%BB%98-%EC%9D%BD%EC%9C%BC%EB%A9%B4">8.2 결과를 함께 읽으면<a class="anchor-link" href="#8.2-%EA%B2%B0%EA%B3%BC%EB%A5%BC-%ED%95%A8%EA%BB%98-%EC%9D%BD%EC%9C%BC%EB%A9%B4">¶</a></h3><p><strong>짧게 플레이한 리뷰에서는 부정 평가가 두드러졌지만, 불만의 내용은 플레이 시간에 따라 달랐습니다.</strong> 두 그룹 모두 30분 미만 구간에서 부정 리뷰 비율이 가장 높았습니다.</p>
+<p>초반 부정 리뷰의 어휘에는 조작 장치와 움직임, 화면 설정이 두드러졌고, 50시간을 넘긴 부정 리뷰에는 밸런스와 빌드, 반복 플레이, 멀티플레이 이야기가 더 자주 나왔습니다. 다만 조작 키워드의 언급률 자체는 비교 구간 사이에서 유의한 차이가 없었습니다.</p>
+<p>초반 부정 리뷰에서 자주 쓰이는 어휘와, 초반에만 집중되는 불만을 구분해 읽어야 합니다.</p>
+<p><strong>업적 달성률은 더 살펴볼 진행 구간을 알려 줍니다.</strong> 선택한 업적 사이의 차이는 <em>Sekiro</em>의 교부, <em>Dark Souls III</em>의 보르드 같은 구간에서 컸습니다. 반면 주요 목표 업적의 보정 달성률과 전체 긍정 리뷰 비율 사이에는 뚜렷한 상관이 없었습니다.</p>
+<p>낮은 달성률이 곧 나쁜 평가로 이어지는 모습은 이 표본에서 나타나지 않았습니다. 업적은 진행 상황의 차이를 보여 주고, 리뷰는 그 경험에 대한 평가를 보여 준다는 점에서 두 자료를 함께 볼 필요가 있습니다.</p>
+<p><strong>환불, 거친 표현, 비추천은 서로 다른 정보를 담고 있습니다.</strong> 환불자의 56.8%는 게임을 추천했고, 일부 어려운 게임에서는 감정 표현이 강한 리뷰의 대부분이 추천이었습니다. 농담이나 과장된 표현도 섞여 있어 단어 몇 개로 만족도를 판단하기는 어렵습니다.</p>
+<p>가격과 작성한 리뷰 수도 환불·평가와 관련이 있었지만, 가격대별 구매 동기나 작성자의 평가 기준까지 직접 확인한 것은 아닙니다.</p>
+<p><strong>텍스트 분류 모델에서도 본문의 정보가 가장 크게 기여했습니다.</strong> 플레이 시간과 게임 그룹만 쓴 모델보다 텍스트를 쓴 모델의 성능이 좋았고, 세 정보를 함께 사용했을 때 ROC-AUC는 약 0.93이었습니다.</p>
+<p>다만 기준 확률 0.5에서 비추천 정밀도는 0.40이므로 잘못 분류한 추천 리뷰도 많습니다. 이 모델은 이미 작성된 글의 추천·비추천을 분류하며, 앞으로의 이탈을 예측하지는 않습니다.</p>
+<p>이 분석에서 얻은 가장 실용적인 결과는 불만을 하나의 원인으로 묶기보다 <strong>플레이 시간과 내용, 추천 여부를 함께 나누어 볼 필요가 있다</strong>는 점입니다.</p>
+<p>개발자라면 업적 달성률 차이가 큰 구간을 점검하고, 초반 부정 리뷰의 조작·설정 문제와 장시간 부정 리뷰의 밸런스·후반 콘텐츠 문제를 구분해 살펴볼 수 있습니다.</p>
+<h3 id="8.3-%ED%95%9C%EA%B3%84%EC%99%80-%ED%9B%84%EC%86%8D-%EB%B6%84%EC%84%9D">8.3 한계와 후속 분석<a class="anchor-link" href="#8.3-%ED%95%9C%EA%B3%84%EC%99%80-%ED%9B%84%EC%86%8D-%EB%B6%84%EC%84%9D">¶</a></h3><ul>
+<li><strong>리뷰 작성자만 포함합니다.</strong><br/>
+전체 구매자나 전체 환불자를 조사한 자료가 아닙니다. 영어로 분류된 최신 리뷰를 게임마다 3,000개씩 모았으므로, 출시 초기나 다른 언어권의 경험도 충분히 반영하지 못합니다.</li>
+<li><strong>게임은 16개입니다.</strong><br/>
+난이도 외에 장르, 출시 시점, 게임 규모도 다릅니다. 같은 게임의 리뷰끼리 연관될 수 있어 리뷰 단위 검정의 p값만으로 그룹 차이를 일반화하기는 어렵습니다. 게임을 하나씩 제외하거나 게임별 비율로 비교해 결과가 유지되는지 확인할 필요가 있습니다.</li>
+<li><strong>업적 달성률은 이탈률과 다릅니다.</strong><br/>
+선택 목표, 분기 경로, 아직 진행 중인 이용자가 섞여 있습니다. 가장 흔한 업적을 기준으로 나눈 보정값도 실제 시작자 중 완주한 비율은 아닙니다. 비슷한 진행 목표를 가진 게임끼리 비교하면 해석을 더 분명하게 할 수 있습니다.</li>
+<li><strong>추가 플레이를 관찰한 기간이 다릅니다.</strong><br/>
+리뷰 직후 수집된 기록과 오래된 리뷰를 같은 기준으로 비교했습니다. 리뷰 작성 후 30일 이상 지난 표본으로 다시 분석하면 관찰 기간의 영향을 줄일 수 있습니다.</li>
+<li><strong>정가와 작성한 리뷰 수를 사용했습니다.</strong><br/>
+가격은 각 이용자의 실제 구매가가 아니며, 작성한 리뷰 수는 게임 실력이나 총 플레이 경력을 뜻하지 않습니다. 실제 구매가와 구매 동기 자료가 있으면 가격 관계를 더 구체적으로 살펴볼 수 있습니다.</li>
+<li><strong>키워드와 분류 모델은 문맥을 완전히 반영하지 못합니다.</strong><br/>
+키워드 언급률은 불만 유형을 직접 판독한 결과가 아니며, 긴 리뷰에는 여러 범주의 단어가 들어가기 쉽습니다. 리뷰 길이를 보정하거나 일부 표본에 불만 유형을 직접 표시해 비교할 수 있습니다. 분류 모델은 같은 게임들의 리뷰를 무작위로 나눠 평가했으므로, 새로운 게임에 적용할 성능은 게임 단위 분할로 따로 확인해야 합니다.</li>
 </ul>
 <p><a id="sec9"></a></p>
-<h2 id="9.-참고-자료">9. 참고 자료<a class="anchor-link" href="#9.-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C">¶</a></h2>
-<ul>
+<h2 id="9.-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C">9. 참고 자료<a class="anchor-link" href="#9.-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C">¶</a></h2><ul>
 <li>Steam Web API: <a href="https://partner.steamgames.com/doc/webapi/IUserReviewsService">IUserReviewsService</a>, <a href="https://developer.valvesoftware.com/wiki/Steam_Web_API">Steam Web API 개요</a></li>
 <li><a href="https://steamdb.info/">SteamDB</a> — 스팀 게임의 차트와 이력</li>
 <li><a href="https://store.steampowered.com/steam_refunds/">Steam 환불 정책</a> — 일반 환불 기준과 적용 범위</li>
@@ -11565,7 +11652,7 @@ weighted avg       0.94      0.91      0.92     11760
 <li>statsmodels: <a href="https://www.statsmodels.org/stable/generated/statsmodels.discrete.discrete_model.Logit.fit.html">Logit의 적합 및 공분산 옵션</a></li>
 <li>SciPy: <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html">카이제곱 검정</a>, <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.mannwhitneyu.html">Mann-Whitney U 검정</a></li>
 <li>scikit-learn <a href="https://scikit-learn.org/stable/auto_examples/model_selection/plot_precision_recall.html">정밀도·재현율 가이드</a> — 불균형 분류 평가</li>
-<li>Monroe, Colaresi &amp; Quinn (2008), <a href="https://doi.org/10.1093/pan/mpn018">Fightin&#39; Words: Lexical Feature Selection and Evaluation for Identifying the Content of Political Conflict</a></li>
+<li>Monroe, Colaresi &amp; Quinn (2008), <a href="https://doi.org/10.1093/pan/mpn018">Fightin' Words: Lexical Feature Selection and Evaluation for Identifying the Content of Political Conflict</a></li>
 <li><em>Game Analytics: Maximizing the Value of Player Data</em> — Seif El-Nasr, Drachen &amp; Canossa (Springer, 2013)</li>
 </ul>
 </div>

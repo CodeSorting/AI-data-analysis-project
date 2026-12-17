@@ -2,13 +2,16 @@
 
 *AI and Data Analysis Practice (21501755)* 기말 튜토리얼입니다.
 
-**튜토리얼 보기:** `index.html` (노트북의 설명, 코드, 실행 결과를 담은 GitHub Pages 게시본)
+**튜토리얼 보기:** https://codesorting.github.io/AI-data-analysis-project/steam-hard-games/
+
+**제출 파일:** [`steam_hard_games.ipynb`](steam_hard_games.ipynb) (Jupyter 노트북), [`steam_hard_games.html`](steam_hard_games.html) (HTML 내보내기)
 
 ## 파일 구성
 
 | 파일 | 내용 |
 |---|---|
-| `index.html` | 실행된 노트북의 HTML 내보내기 (튜토리얼 본문, 코드와 결과 포함) |
+| `steam_hard_games.html` | 실행된 노트북의 HTML 내보내기 (튜토리얼 본문, 코드와 결과 포함) |
+| `index.html` | GitHub Pages 게시본 (`steam_hard_games.html`과 같은 파일) |
 | `steam_hard_games.ipynb` | Jupyter 노트북 (설명 + 코드 + 출력) |
 | `collect.py` | 스팀 Web API 데이터 수집 스크립트 |
 | `data/` | 튜토리얼에 쓴 CSV 파일 (2026년 12월 수집) |

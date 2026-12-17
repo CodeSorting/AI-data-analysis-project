@@ -6,6 +6,8 @@
 
 **제출 파일:** [`steam_hard_games.ipynb`](steam_hard_games.ipynb) (Jupyter 노트북), [`steam_hard_games.html`](steam_hard_games.html) (HTML 내보내기)
 
+노트북만 받으면 실행에 필요한 `data/` 폴더가 빠집니다. 직접 실행하려면 [데이터가 포함된 전체 프로젝트 ZIP](https://github.com/CodeSorting/AI-data-analysis-project/archive/refs/heads/main.zip)을 내려받아 압축을 풀고, `steam-hard-games` 폴더에서 노트북을 여세요.
+
 ## 파일 구성
 
 | 파일 | 내용 |
